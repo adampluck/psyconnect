@@ -1,0 +1,27 @@
+# Social Landscapes events in London
+
+In-person gatherings hosted by Social Landscapes in London, collected on PsyConnect with the rest of what's on.
+
+One coming up — time, venue and tickets below.
+
+Their own site: https://www.sociallandscapes.co.uk/
+
+Page: https://psyconnect.london/o/social-landscapes/
+
+## Coming up
+
+### Saturday 23 January 2027
+
+- [We are nature - mindfulness, somatics, permaculture](https://psyconnect.london/e/we-are-nature-mindfulness-somatics-permaculture/) — 10:30 – 16:30 · Paper Garden · Free · somatic practice
+
+## Recently hosted
+
+- [We are nature - mindfulness, somatics, permaculture](https://psyconnect.london/e/we-are-nature-mindfulness-somatics-permaculture/) — Saturday 28 November, 10:30 – 16:30 · Paper Garden · somatic practice
+- [Heart Circle - a place to pause, reconnect & explore what it means to be alive in these changing times](https://psyconnect.london/e/heart-circle-a-place-to-pause-reconnect-explore-what-it-means-to-be-aliv/) — Friday 27 November, 18:00 – 20:00 · Paper Garden · somatic practice
+- [Heart Circle - a place to pause, reconnect & explore what it means to be alive in these changing times](https://psyconnect.london/e/heart-circle-a-place-to-pause-reconnect-explore-what-it-means-to-be-aliv-2026-10-16/) — Friday 16 October, 18:00 – 20:00 · Paper Garden · somatic practice
+- [Heart Circle - a place to pause, reconnect & explore what it means to be alive in these changing times](https://psyconnect.london/e/heart-circle-a-place-to-pause-reconnect-explore-what-it-means-to-be-aliv-2026-09-12/) — Saturday 12 September, 18:30 – 20:30 · Paper Garden · somatic practice
+- [Heart Circle - a place to pause, reconnect & explore what it means to be alive in these changing times](https://psyconnect.london/e/heart-circle-a-place-to-pause-reconnect-explore-what-it-means-to-be-aliv-2026-07-31/) — Friday 31 July, 18:00 – 20:00 · Paper Garden · somatic practice
+- [Heart Circle - a place to pause, reconnect & explore what it means to be alive in these changing times](https://psyconnect.london/e/heart-circle-a-place-to-pause-reconnect-explore-what-it-means-to-be-aliv-2026-06-19/) — Friday 19 June, 18:00 – 20:00 · Islington Ecology Centre · somatic practice
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

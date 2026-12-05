@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-15a17b8d-404e-4750-9d31-ee71022f84b4-2027-01-08@psyconnect
+ .london
+DTSTAMP:20261205T232405Z
+DTSTART:20270108T194500Z
+DTEND:20270108T203000Z
+SUMMARY:Whirling Dervish Slow Turning Practice
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Gentle Tuesday slow turning with the Whirling Dervish group at 
+ The Study Society\, ending with shared supper.\n\nTickets & details: https
+ ://www.studysociety.org/whats-on/?utm_source=psyconnect.london&utm_medium=
+ referral\n\nOn PsyConnect: https://psyconnect.london/e/whirling-dervish-sl
+ ow-turning-practice-2027-01-08/
+URL:https://www.studysociety.org/whats-on/
+END:VEVENT
+END:VCALENDAR

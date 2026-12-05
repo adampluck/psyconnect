@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-RqSuqXBmXd5J23A@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261209T191500Z
+DTEND:20261209T233000Z
+SUMMARY:The Winter Formal · London's Uni Boat Party
+LOCATION:Tower Millennium Pier\, Tower Millennium Pier\, Lower Thames St\, 
+ London EC3N 4DT\, UK
+DESCRIPTION:A yacht cruise down the Thames after dark\, with 300 guests in 
+ winter formal and a live dating show filmed on deck.\n\nTickets & details:
+  https://luma.com/pkazoqmf?utm_source=psyconnect.london&utm_medium=referra
+ l\n\nOn PsyConnect: https://psyconnect.london/e/the-winter-formal-london-s
+ -uni-boat-party/
+URL:https://luma.com/pkazoqmf
+END:VEVENT
+END:VCALENDAR

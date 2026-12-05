@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005689304702@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270208T180000Z
+DTEND:20270208T193000Z
+SUMMARY:Talks in the Pub: The Art of Loving Without Losing Yourself
+LOCATION:The Star By Liverpool Street\, 94 Middlesex Street\, London\, E1 7
+ EZ
+DESCRIPTION:A pub talk on the art of loving without losing yourself\, with 
+ a pint in hand and a room of curious minds.\n\nTickets & details: https://
+ www.eventbrite.co.uk/e/talks-in-the-pub-the-art-of-loving-without-losing-y
+ ourself-tickets-2005689304702?utm_source=psyconnect.london&utm_medium=refe
+ rral\n\nOn PsyConnect: https://psyconnect.london/e/talks-in-the-pub-the-ar
+ t-of-loving-without-losing-yourself/
+URL:https://www.eventbrite.co.uk/e/talks-in-the-pub-the-art-of-loving-witho
+ ut-losing-yourself-tickets-2005689304702
+END:VEVENT
+END:VCALENDAR

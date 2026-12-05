@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b12eb42a717187285dfc795@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261211T190000Z
+DTEND:20261211T221500Z
+SUMMARY:Cacao Dance Tribe - Friday Night Ecstatic Dance & Cacao Ceremony in
+  North London
+LOCATION:13 Minutes from Gospel Oak Station or 11 minutes from Tufnell Park
+  Station (VENUE ADDRESS in order CONFIRMATION EMAIL\, please SCROLL DOWN i
+ n the email to 'Additional Information')
+DESCRIPTION:A sober Friday night of Afro House and live percussion\, opened
+  with a raw cacao ceremony before the dancefloor takes over.\n\nTickets & 
+ details: https://dandelion.events/events/6b12eb42a717187285dfc795?utm_sour
+ ce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconn
+ ect.london/e/cacao-dance-tribe-friday-night-ecstatic-dance-cacao-ceremony-
+ in-north-lo/
+URL:https://dandelion.events/events/6b12eb42a717187285dfc795
+END:VEVENT
+END:VCALENDAR

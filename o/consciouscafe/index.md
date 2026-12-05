@@ -1,0 +1,20 @@
+# ConsciousCafe events in London
+
+In-person gatherings hosted by ConsciousCafe in London, collected on PsyConnect with the rest of what's on.
+
+Nothing on from ConsciousCafe right now — here's what they've hosted recently.
+
+Their own site: https://consciouscafe.org/
+
+Page: https://psyconnect.london/o/consciouscafe/
+
+## Recently hosted
+
+- [Hampstead and Highgate: November Meeting](https://psyconnect.london/e/hampstead-and-highgate-november-meeting/) — Monday 16 November, 18:30 – 20:45 · Lauderdale House, N6 5HG
+- [ConsciousCafe London Lunch](https://psyconnect.london/e/consciouscafe-london-lunch/) — Saturday 14 November, 12:30 – 15:30 · central London
+- [Hampstead & Highgate: Psychodrama – A Tool for Transformation](https://psyconnect.london/e/hampstead-highgate-psychodrama-a-tool-for-transformation/) — Monday 5 October, 18:15 – 20:45 · north London
+- [Hampstead and Highgate: September Meeting](https://psyconnect.london/e/hampstead-and-highgate-september-meeting/) — Monday 14 September, 18:30 – 20:45 · Lauderdale House, N6 5HG
+- [ConsciousCafe London Dinner](https://psyconnect.london/e/consciouscafe-london-dinner/) — Tuesday 8 September, 18:30 – 21:00 · central London
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

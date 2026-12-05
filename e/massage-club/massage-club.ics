@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005514864948@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261209T190000Z
+DTEND:20261209T210000Z
+SUMMARY:Massage Club
+LOCATION:Skylight Centre\, 49 Corsica Street\, London\, N5 1JT
+DESCRIPTION:Learn and practise massage hands-on at SoulMassageStudio\, expl
+ oring touch\, trust and body awareness together.\n\nTickets & details: htt
+ ps://www.eventbrite.co.uk/e/massage-club-tickets-2005514864948?utm_source=
+ psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect
+ .london/e/massage-club/
+URL:https://www.eventbrite.co.uk/e/massage-club-tickets-2005514864948
+END:VEVENT
+END:VCALENDAR

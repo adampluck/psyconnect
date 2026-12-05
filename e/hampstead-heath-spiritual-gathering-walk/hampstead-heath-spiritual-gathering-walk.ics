@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meetup-event_317640546-meetup.com@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261227T110000Z
+DTEND:20261227T140000Z
+SUMMARY:Hampstead Heath Spiritual Gathering & Walk
+LOCATION:Hampstead Heath Railway Station\, 4 South End Road\, London
+DESCRIPTION:A 50th Spiritual Creatives gathering: a winter walk and talk ac
+ ross Hampstead Heath\, ending with a loop to Parliament Hill.\n\nTickets &
+  details: https://www.meetup.com/spiritualcreatives/events/317640546/?utm_
+ source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psy
+ connect.london/e/hampstead-heath-spiritual-gathering-walk/
+URL:https://www.meetup.com/spiritualcreatives/events/317640546/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-MeRjmdHJOcYqPCk@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261215T180000Z
+DTEND:20261215T213000Z
+SUMMARY:ABRC Filmclub: The Holdovers
+LOCATION:Courthouse Hotel\, Courthouse Hotel\, 19-21 Great Marlborough St\,
+  London W1F 7HL\, UK
+DESCRIPTION:Stuck at a New England prep school over Christmas\, a grumpy te
+ acher and a grieving cook find each other. Then the group picks it apart.\
+ n\nTickets & details: https://luma.com/pkp97p0b?utm_source=psyconnect.lond
+ on&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/abrc-
+ filmclub-the-holdovers/
+URL:https://luma.com/pkp97p0b
+END:VEVENT
+END:VCALENDAR

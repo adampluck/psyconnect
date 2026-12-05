@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6a4f7e3c47ac7d0f90ecf248@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261210T193000Z
+DTEND:20261210T211500Z
+SUMMARY:Floating Sound Journey Gong Bath Meditation in Hammocks (EXTENDED 1
+ h 45 min session)
+LOCATION:Skylight Centre\, Corsica Street\, London\, UK
+DESCRIPTION:Extended gong bath in suspended hammocks designed to calm your 
+ nervous system through healing vibrations.\n\nTickets & details: https://d
+ andelion.events/events/6a4f7e3c47ac7d0f90ecf248?utm_source=psyconnect.lond
+ on&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/float
+ ing-sound-journey-gong-bath-meditation-in-hammocks-extended-1h-45-m/
+URL:https://dandelion.events/events/6a4f7e3c47ac7d0f90ecf248
+END:VEVENT
+END:VCALENDAR

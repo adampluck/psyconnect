@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe4">
+  <script>/* Light/dark boot + toggle for psyconnect.
+
+   build_site.py inlines this into the <head> of every page — the SPA shell
+   at its THEME-BOOT marker, the static /e/ /t/ pages in page() — so the
+   saved choice is on <html> before the first paint and there is no flash of
+   the wrong theme. It is deliberately tiny and dependency-free for that
+   reason; the rest of the theming is CSS (light-dark() in theme.css).
+
+   No stored choice means "follow the system", which is the default. */
+(function () {
+  var KEY = "psyconnect-theme";
+  var root = document.documentElement;
+  var media = window.matchMedia("(prefers-color-scheme: dark)");
+  // must match --dusk-0's two values in theme.css
+  var LIGHT = "#f6efe4";
+  var DARK = "#191310";
+
+  var saved = null;
+  try {
+    saved = localStorage.getItem(KEY);
+  } catch (e) {
+    /* private mode / storage disabled — system preference still works */
+  }
+  if (saved === "dark" || saved === "light") root.dataset.theme = saved;
+
+  function isDark() {
+    return root.dataset.theme ? root.dataset.theme === "dark" : media.matches;
+  }
+
+  function sync() {
+    var dark = isDark();
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? DARK : LIGHT);
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      btn.setAttribute(
+        "aria-label",
+        dark ? "Switch to light theme" : "Switch to dark theme"
+      );
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+    }
+  }
+
+  function toggle() {
+    var next = isDark() ? "light" : "dark";
+    root.dataset.theme = next;
+    try {
+      localStorage.setItem(KEY, next);
+    } catch (e) {
+      /* the theme still applies for this page view */
+    }
+    sync();
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = document.getElementById("theme-toggle");
+    if (btn) btn.addEventListener("click", toggle);
+    sync();
+  });
+
+  // while no explicit choice is stored we follow the system live
+  media.addEventListener("change", sync);
+
+  // the backdrop pattern loads once the page has (see .bg-ready in theme.css)
+  window.addEventListener("load", function () {
+    root.classList.add("bg-ready");
+  });
+})();
+</script>
+  <title>Plan a day out together in London — PsyConnect journeys</title>
+  <meta name="description" content="Spend a weekend day together across gatherings: a morning walk, an afternoon circle, a dance in the evening — near enough to get between, with lunch in the middle. Start from a suggested day, swap what you like, add your own stops and send it to your people.">
+  <link rel="canonical" href="https://psyconnect.london/journeys/">
+  
+  <link rel="stylesheet" href="../journeys.css?v=78314aefc7">
+  <link rel="alternate" type="text/markdown" href="https://psyconnect.london/journeys/index.md">
+  <meta property="og:site_name" content="PsyConnect">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Plan a day out together in London — PsyConnect journeys">
+  <meta property="og:description" content="Spend a weekend day together across gatherings: a morning walk, an afternoon circle, a dance in the evening — near enough to get between, with lunch in the middle. Start from a suggested day, swap what you like, add your own stops and send it to your people.">
+  <meta property="og:url" content="https://psyconnect.london/journeys/">
+  <meta property="og:image" content="https://psyconnect.london/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../icons/favicon.png">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../theme.css">
+  
+  <script data-goatcounter="https://psyconnect.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="static-page journey-page">
+  <div class="sky" aria-hidden="true"><div class="blob blob-a"></div><div class="blob blob-b"></div><div class="grain"></div></div>
+  <header class="topbar static-topbar">
+    <div>
+      <p class="site-title"><a class="home" href="https://psyconnect.london/" aria-label="PsyConnect home"><img src="../logo.png" alt="PsyConnect" class="static-logo"></a></p>
+      <p class="tagline">consciousness, connection, ceremony &amp; psychedelics — in person in london</p>
+    </div>
+    <div class="topbar-actions"><button class="theme-toggle signup-toggle" type="button" data-signup-open="header" aria-label="Get the weekly email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6.2L20.5 7"/></svg></button><a class="theme-toggle journeys-toggle" href="https://psyconnect.london/journeys/" aria-label="Journeys: plan a day out together" title="journeys" data-goatcounter-click="static/journeys"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8.2 18H14a3.5 3.5 0 0 0 0-7h-4a3.5 3.5 0 0 1 0-7h5.8"/></svg></a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button></div>
+  </header><script>(function(){try{var l=JSON.parse(localStorage.getItem("jr-mine")||"[]"),t=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/London"}).format(new Date()),n=l.filter(function(x){return x&&x.d>=t}).length;if(!n)return;document.querySelectorAll(".journeys-toggle").forEach(function(e){var b=document.createElement("span");b.className="jr-badge";b.textContent=n;e.appendChild(b);e.setAttribute("aria-label","Journeys: "+n+" saved")})}catch(e){}})();</script>
+  <main class="static-main">
+  
+  <header class="static-list-head jr-head">
+    <p class="static-kicker"><a href="https://psyconnect.london/">← all events</a> · journeys</p>
+    <h1 class="static-title">A day out, together</h1>
+    <div class="static-intro"><p class="static-lead">Spend a weekend day together across gatherings: a morning walk, an afternoon circle, a dance in the evening — near enough to get between, with lunch in the middle. Start from a suggested day, swap what you like, add your own stops and send it to your people.</p></div>
+  </header>
+  <section class="jr-mine" id="jr-mine" hidden></section>
+  <section class="jr-start"><div class="jr-start-text"><h2 class="jr-section-title">start your own day</h2><p>Pick a weekend day, add the gatherings you fancy and your own stops in between, then send it to your people.</p></div><a class="jr-cta jr-start-cta" href="https://psyconnect.london/journeys/2026-12-05/#d=2026-12-05&s=" data-goatcounter-click="journeys/start-own">start your own — Sat 5 Dec →</a><p class="jr-start-or">or pick a day</p><nav class="jr-days" aria-label="start on another day"><a class="jr-day" href="https://psyconnect.london/journeys/2026-12-05/#d=2026-12-05&s=" data-goatcounter-click="journeys/start-own"><span>Sat</span><strong>5</strong><span>Dec</span></a><a class="jr-day" href="https://psyconnect.london/journeys/2026-12-06/#d=2026-12-06&s=" data-goatcounter-click="journeys/start-own"><span>Sun</span><strong>6</strong><span>Dec</span></a><a class="jr-day" href="https://psyconnect.london/journeys/2026-12-12/#d=2026-12-12&s=" data-goatcounter-click="journeys/start-own"><span>Sat</span><strong>12</strong><span>Dec</span></a><a class="jr-day" href="https://psyconnect.london/journeys/2026-12-13/#d=2026-12-13&s=" data-goatcounter-click="journeys/start-own"><span>Sun</span><strong>13</strong><span>Dec</span></a><a class="jr-day" href="https://psyconnect.london/journeys/2026-12-19/#d=2026-12-19&s=" data-goatcounter-click="journeys/start-own"><span>Sat</span><strong>19</strong><span>Dec</span></a><a class="jr-day" href="https://psyconnect.london/journeys/2026-12-20/#d=2026-12-20&s=" data-goatcounter-click="journeys/start-own"><span>Sun</span><strong>20</strong><span>Dec</span></a></nav></section>
+  <h2 class="jr-section-title">or start from a suggested day</h2>
+  <div class="jr-daycards"><a class="jr-daycard" href="https://psyconnect.london/journeys/2026-12-06/"><p class="jr-daycard-day">Sunday 6 December</p><p class="jr-daycard-kinds">ecstatic dance → somatic</p><ol class="jr-mini"><li><span class="jr-mini-time">11:30</span>Sunday Mornings 5Rhythms Body Prayer</li><li><span class="jr-mini-time">16:30</span>Grief Circle | Somatic Voice, Dance Psychotherapeutic Movement, Nature Inspired</li></ol><p class="jr-daycard-foot">£18 · 6 more to swap in<span class="jr-daycard-go">open →</span></p></a><a class="jr-daycard" href="https://psyconnect.london/journeys/2026-12-12/"><p class="jr-daycard-day">Saturday 12 December</p><p class="jr-daycard-kinds">qigong → nature &amp; outdoors → ecstatic dance</p><ol class="jr-mini"><li><span class="jr-mini-time">10:00</span>Drop-In Tai Chi</li><li><span class="jr-mini-time">12:00</span>Vocal Ecologies: Grow Trees From Seeds | Vocal Improvisation and Nature Connection</li><li><span class="jr-mini-time">17:00</span>5Rhythms</li></ol><p class="jr-daycard-foot">£22 + 1 price to check · 12 more to swap in<span class="jr-daycard-go">open →</span></p></a><a class="jr-daycard" href="https://psyconnect.london/journeys/2026-12-13/"><p class="jr-daycard-day">Sunday 13 December</p><p class="jr-daycard-kinds">ecstatic dance → psychedelics → sound bath</p><ol class="jr-mini"><li><span class="jr-mini-time">11:30</span>Sunday Mornings 5Rhythms Body Prayer</li><li><span class="jr-mini-time">15:00</span>London Psychedelic Community – Sunday Social: Conversations, Curiosity &amp; Connection</li><li><span class="jr-mini-time">19:00</span>12/12 Portal: Manifest Your Next Chapter &amp; Soundbath Experience</li></ol><p class="jr-daycard-foot">£44.46 · 10 more to swap in<span class="jr-daycard-go">open →</span></p></a><a class="jr-daycard" href="https://psyconnect.london/journeys/2026-12-19/"><p class="jr-daycard-day">Saturday 19 December</p><p class="jr-daycard-kinds">spirituality &amp; ritual → sound bath → ecstatic dance</p><ol class="jr-mini"><li><span class="jr-mini-time">11:15</span>Kundalini Activation Process (KAP) Open Class in Wimbledon</li><li><span class="jr-mini-time">16:30</span>Echoes of the soul</li><li><span class="jr-mini-time">19:00</span>Ecstatic Dance London - Ecstatic Rave: Saturday Night Wellness Rave &amp; Cacao</li></ol><p class="jr-daycard-foot">£77.76 · 7 more to swap in<span class="jr-daycard-go">open →</span></p></a><a class="jr-daycard" href="https://psyconnect.london/journeys/2026-12-20/"><p class="jr-daycard-day">Sunday 20 December</p><p class="jr-daycard-kinds">breathwork → consciousness</p><ol class="jr-mini"><li><span class="jr-mini-time">13:00</span>Breathwork Session | Return of the Light: The Rebirth</li><li><span class="jr-mini-time">15:30</span>Kundalini Activation PRISM™ | Return of the Light: The Rebirth</li></ol><p class="jr-daycard-foot">£130 · 3 more to swap in<span class="jr-daycard-go">open →</span></p></a><a class="jr-daycard" href="https://psyconnect.london/journeys/2026-12-27/"><p class="jr-daycard-day">Sunday 27 December</p><p class="jr-daycard-kinds">spirituality &amp; ritual → family constellations</p><ol class="jr-mini"><li><span class="jr-mini-time">11:00</span>Hampstead Heath Spiritual Gathering &amp; Walk</li><li><span class="jr-mini-time">17:00</span>Breaking Generational Patterns, Family Constellations in West London</li></ol><p class="jr-daycard-foot">2 prices to check<span class="jr-daycard-go">open →</span></p></a><a class="jr-daycard" href="https://psyconnect.london/journeys/2027-01-09/"><p class="jr-daycard-day">Saturday 9 January</p><p class="jr-daycard-kinds">sound bath → tantra</p><ol class="jr-mini"><li><span class="jr-mini-time">11:00</span>THE SEED – A Winter Reset for Body, Gut &amp; Mind</li><li><span class="jr-mini-time">19:00</span>Tantric Slow Dating (over 40&#x27;s)</li></ol><p class="jr-daycard-foot">£133.38<span class="jr-daycard-go">open →</span></p></a><a class="jr-daycard" href="https://psyconnect.london/journeys/2027-01-17/"><p class="jr-daycard-day">Sunday 17 January</p><p class="jr-daycard-kinds">connection &amp; intimacy → somatic → sound bath</p><ol class="jr-mini"><li><span class="jr-mini-time">12:00</span>Listening Hour with coffee and cake</li><li><span class="jr-mini-time">15:00</span>Voice DNA: Individuation - Collaborative Vocal Improv Series with Uran Apak</li><li><span class="jr-mini-time">18:00</span>Restorative Breathwork &amp; Sound Bath</li></ol><p class="jr-daycard-foot">£54 + 1 price to check<span class="jr-daycard-go">open →</span></p></a></div>
+  
+  <section class="jr-how" aria-label="how journeys work">
+    <h2 class="jr-how-title">how it works</h2>
+    <ol>
+      <li><strong>Start from a suggestion</strong> — gatherings that fit one
+      day and sit close enough to get between.</li>
+      <li><strong>Make it yours</strong> — swap any event and add your own
+      stops: lunch, a café, a fire jam, an afternoon in someone's garden.</li>
+      <li><strong>Send it round</strong> — the whole plan lives in the link,
+      so friends see exactly what you made. Book each ticket from the list.</li>
+    </ol>
+  </section>
+  <p class="static-back"><a href="https://psyconnect.london/">← all of PsyConnect</a></p>
+  <script src="../journeys.js?v=b002b801c3" defer></script>
+  </main>
+  <footer class="static-footer">
+    <nav class="seo-nav" aria-label="topics"><a href="https://psyconnect.london/t/psychedelics/">psychedelics</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/consciousness/">consciousness</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/connection/">connection &amp; intimacy</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/healing/">healing &amp; wellbeing</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/spirituality/">spirituality &amp; ritual</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/ecstatic-dance/">ecstatic dance</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/5rhythms/">5Rhythms</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/sound-bath/">sound bath</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/cacao-ceremony/">cacao ceremony</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/breathwork/">breathwork</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/somatics/">somatic practice</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/qigong/">qigong</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/tantra/">tantra</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/family-constellations/">family constellations</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/authentic-relating/">authentic relating</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/contact-improvisation/">contact improvisation</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/bohm-dialogue/">Bohm dialogue</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/kirtan/">kirtan &amp; chanting</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/shamanic/">shamanic journeys</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/sufi-whirling/">Sufi whirling</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/psychedelic-integration/">psychedelic integration</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/o/">hosts</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/v/">venues</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/tonight/">tonight</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/this-weekend/">this weekend</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/journeys/">journeys</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/winter-solstice/">winter solstice</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/new-year/">New Year</a></nav>
+    <p class="static-footer-home"><a href="https://psyconnect.london/">PsyConnect</a> — consciousness, connection, ceremony &amp; psychedelics — in person in london · <a href="https://psyconnect.london/about/">about</a> · <a href="https://psyconnect.london/privacy/">privacy</a> · <a href="#signup" data-signup-open="footer">weekly email</a></p>
+    <p class="static-footer-home credit">Made by your friendly <a href="https://www.digitalhandyman.london" rel="noopener">digital handyman</a></p>
+  </footer>
+  <script src="../signup.js" data-kind="journeys" data-endpoint="https://psyconnect-subscribe.plucky101.workers.dev" data-sitekey="0x4AAAAAAEG-S32kYG1X6qMl" data-privacy="https://psyconnect.london/privacy/" defer></script>
+</body>
+</html>

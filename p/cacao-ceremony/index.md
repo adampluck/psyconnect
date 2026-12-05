@@ -1,0 +1,102 @@
+# Cacao ceremonies & cacao circles in London
+
+A cacao ceremony is a gathering where everyone drinks a cup of thick, bitter ceremonial cacao together and then sits, moves or shares for a couple of hours. The cacao is a mild heart opener, not a psychedelic: it lifts the mood, warms the chest and makes people a little more willing to be honest with each other.
+
+In London they usually run on a weekday evening or a Sunday afternoon, often paired with ecstatic dance, sound, breathwork or a sharing circle. Expect two to three hours, a room of twenty to eighty people, and no requirement to say anything at all.
+
+Free to browse, no account needed: several times a day PsyConnect gathers London's cacao ceremony listings from Dandelion, Eventbrite, Luma and Meetup, plus hosts' own websites, into this one page.
+
+15 on in the next 30 days — times, venues and tickets, refreshed several times a day.
+
+Page: https://psyconnect.london/p/cacao-ceremony/
+
+## Coming up
+
+### Tuesday 8 December
+
+- [Cacao Ceremony](https://psyconnect.london/e/cacao-ceremony/) — 19:00 – 20:30 · Colet House · cacao ceremony
+
+### Wednesday 9 December
+
+- [Breathwork, Harmonizing Sound and Sacred Cacao Ceremony](https://psyconnect.london/e/breathwork-harmonizing-sound-and-sacred-cacao-ceremony/) — 18:00 – 21:00 · Here + Now · £30–£38 · sound bath, cacao ceremony, breathwork
+
+### Friday 11 December
+
+- [Cacao Dance Tribe - Friday Night Ecstatic Dance & Cacao Ceremony in North London](https://psyconnect.london/e/cacao-dance-tribe-friday-night-ecstatic-dance-cacao-ceremony-in-north-lo/) — 19:00 – 22:15 · north London · £16.50–£26.50 · ecstatic dance, cacao ceremony
+
+### Saturday 12 December
+
+- [Ecstatic Rave: Saturday Night Wellness Rave & Cacao in North London (Different Music Genres Each Week)](https://psyconnect.london/e/ecstatic-rave-saturday-night-wellness-rave-cacao-in-north-london-differe/) — 19:00 – 22:15 · north London · £16.50–£26.50 · ecstatic dance, cacao ceremony
+- [CATHARSIS - Electronica and Psychedelic Trance - Ecstatic Dance London](https://psyconnect.london/e/catharsis-electronica-and-psychedelic-trance-ecstatic-dance-london/) — 19:00 – 22:00 · north London · £16.96–£27.80 · ecstatic dance, cacao ceremony
+
+### Tuesday 15 December
+
+- [Rapé, Sananga & Cacao Ceremony](https://psyconnect.london/e/rape-sananga-cacao-ceremony/) — 19:00 – 21:00 · flat 6, 4 Torriano Mews · £30.50–£48.38 · cacao ceremony
+
+### Friday 18 December
+
+- [Ecstatic Dance London - Cacao Dance Tribe: Friday Night Dance & Cacao](https://psyconnect.london/e/ecstatic-dance-london-cacao-dance-tribe-friday-night-dance-cacao/) — 19:00 – 22:15 · north London · £16.76–£27.54 · ecstatic dance, cacao ceremony
+
+### Saturday 19 December
+
+- [ENVISION 2027: Shape Your Vision, Ignite Your Path - Meditation & Playshop](https://psyconnect.london/e/envision-2027-shape-your-vision-ignite-your-path-meditation-playshop/) — 11:45 – 14:30 · north London · £33.22 · ecstatic dance, cacao ceremony
+- [Winter Solstice Gathering: Envision + Ritual + Ecstatic Dance & Cacao](https://psyconnect.london/e/winter-solstice-gathering-envision-ritual-ecstatic-dance-cacao/) — 11:45 – 22:00 · north London · £16.96–£71.13 · ecstatic dance, cacao ceremony
+- [THE GATHERING: A Winter Solstice Human Connection Ritual & Breathwork](https://psyconnect.london/e/the-gathering-a-winter-solstice-human-connection-ritual-breathwork/) — 15:30 – 17:45 · north London · £22.38–£33.22 · ecstatic dance, cacao ceremony, breathwork
+- [Ecstatic Dance London - Ecstatic Rave: Saturday Night Wellness Rave & Cacao](https://psyconnect.london/e/ecstatic-dance-london-ecstatic-rave-saturday-night-wellness-rave-cacao/) — 19:00 – 22:15 · north London · £16.76–£27.54 · ecstatic dance, cacao ceremony
+- [MEDICINA: Winter Solstice Ecstatic Dance Gathering](https://psyconnect.london/e/medicina-winter-solstice-ecstatic-dance-gathering/) — 19:00 – 22:00 · north London · £16.96–£71.13 · ecstatic dance, cacao ceremony
+
+### Sunday 20 December
+
+- [Dance with Your Grief - Winter Solstice Edition](https://psyconnect.london/e/dance-with-your-grief-winter-solstice-edition/) — 11:00 – 13:00 · Jacksons Lane · £12–£25 · ecstatic dance, cacao ceremony, somatic practice
+
+### Saturday 2 January 2027
+
+- [Ecstatic Dance London - Ecstatic Rave: Saturday Night Wellness Rave & Cacao](https://psyconnect.london/e/ecstatic-dance-london-ecstatic-rave-saturday-night-wellness-rave-cacao-2027-01-02/) — 19:00 – 22:15 · north London · £16.76–£27.54 · ecstatic dance, cacao ceremony
+- [MY Ecstatic Odyssey: Euphoric House & Heart-Opening EDM - Ecstatic Dance](https://psyconnect.london/e/my-ecstatic-odyssey-euphoric-house-heart-opening-edm-ecstatic-dance/) — 19:00 – 22:15 · north London · £16.96–£27.80 · ecstatic dance, cacao ceremony
+
+## Further ahead
+
+- [Ecstatic Dance London - Cacao Dance Tribe: Friday Night Dance & Cacao](https://psyconnect.london/e/ecstatic-dance-london-cacao-dance-tribe-friday-night-dance-cacao-2027-01-08/) — Friday 8 January 2027, 19:00 – 22:15 · north London · £16.76–£27.54 · ecstatic dance, cacao ceremony
+- [Breathwork, Harmonizing Sound and Sacred Cacao Ceremony](https://psyconnect.london/e/breathwork-harmonizing-sound-and-sacred-cacao-ceremony-2027-01-15/) — Friday 15 January 2027, 18:00 – 21:00 · Here + Now · £30–£38 · sound bath, cacao ceremony, breathwork
+- [Sound Healing Facilitation Training London](https://psyconnect.london/e/sound-healing-facilitation-training-london/) — Saturday 16 January 2027, 10:00 – 17:00 · Here + Now · £350–£500 · sound bath, cacao ceremony, breathwork
+
+## Common questions
+
+### What happens at a cacao ceremony?
+
+You arrive, sit in a circle and are handed a cup of ceremonial cacao — thick, dark and unsweetened. The facilitator usually opens with an intention or a short meditation while the cacao takes effect over twenty minutes or so, then leads whatever the evening is built around: dance, sound, breathwork, journalling or open sharing. Most end with a closing circle.
+
+### Is cacao a drug, and is it safe?
+
+Ceremonial cacao is food, not a drug — it's unprocessed cacao with theobromine and a little caffeine, so it feels like a strong coffee with a warmer edge. It's worth telling the facilitator beforehand if you take antidepressants (particularly MAOIs), have a heart condition, or are pregnant, as they will often serve a smaller dose.
+
+### Can I go to a cacao ceremony on my own?
+
+Yes — most people there came alone. Facilitators build in introductions and pairs, and nobody is made to speak or touch anyone. Arriving ten minutes early makes the first circle easier.
+
+### What is ceremonial cacao?
+
+Whole cacao beans, fermented, roasted, shelled and ground into a paste with nothing taken out — unlike cocoa powder, which has the fat removed, or chocolate, which is mostly sugar. A ceremonial cup is about 20–40g melted into hot water, sometimes with chilli, cinnamon or a little sweetener. Most London facilitators source it from Guatemala, Peru or Ecuador.
+
+### What should I do before a cacao ceremony?
+
+Eat lightly beforehand — cacao is rich and sits better on a half-empty stomach — and skip coffee that day, as the two together can feel jittery. Wear something comfortable you can sit on the floor or dance in, and bring water.
+
+### Where can I find a cacao ceremony near me in London?
+
+There's one somewhere in London most days of the week, in yoga studios, community halls, churches and wellbeing centres. North London has the most, around Tufnell Park and Kentish Town, where Ecstatic Dance London and Numinity run regular nights; east London has Om Being's frequent circles; in west London, Moon Haven at the Millers Way Project and The Study Society at Colet House host them often. The area links above narrow this page to your side of the city.
+
+### Is a cacao circle different from a cacao ceremony?
+
+Mostly in tone rather than substance. Both start with a shared cup of ceremonial cacao. A ceremony tends to be more ritual — an altar, an opening invocation, a journey with sound or breathwork — while a circle leans towards sitting together and sharing, closer to a talking circle. Hosts use the two words loosely, so the listing's description is the better guide.
+
+### What's a cacao and ecstatic dance night?
+
+The most common format in London: the evening opens with a short cacao ceremony in a circle, then the lights go down and it becomes a sober ecstatic dance for two or three hours, ending lying down. Friday and Saturday nights in north London are the busiest. You can usually skip the cacao and just dance — tell the host at the door.
+
+### How much does a cacao ceremony cost in London?
+
+Across the 66 cacao ceremony listings in London we've seen over the last three months and coming up, the typical ticket is £24, and most cost between £17 and £33.
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

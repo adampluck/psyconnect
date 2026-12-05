@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6ae3360d3f8dd18fa4cf0d27@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261208T190000Z
+DTEND:20261208T201500Z
+SUMMARY:Aerial Relaxation Pods® Floating Sound Journey Gong Bath Meditatio
+ n in Hammocks or on Padded Floor Mats (1h 15 min session 1pm-2:15pm)
+LOCATION:Skylight Centre\, Corsica Street\, London\, UK
+DESCRIPTION:Lie in a sky-blue hammock while gongs and crystal bowls sway th
+ e day's stress out of you\, with herbal tea after.\n\nTickets & details: h
+ ttps://dandelion.events/events/6ae3360d3f8dd18fa4cf0d27?utm_source=psyconn
+ ect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london
+ /e/aerial-relaxation-pods-floating-sound-journey-gong-bath-meditation-in-h
+ a/
+URL:https://dandelion.events/events/6ae3360d3f8dd18fa4cf0d27
+END:VEVENT
+END:VCALENDAR

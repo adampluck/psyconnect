@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-eacc1b6b-26bf-4ee8-85b3-56bd5a071f04@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270124T140000Z
+DTEND:20270124T200000Z
+SUMMARY:Healing Arts Tantric Massage Workshop
+LOCATION:Here + Now\, 231 Stoke Newington Church Street\, London N16 9HP
+DESCRIPTION:Seven workshops in\, Healing Arts guides couples through consci
+ ous tantric touch in a Stoke Newington studio\, one afternoon at a time.\n
+ \nTickets & details: https://soullinkhub.com/event/eacc1b6b-26bf-4ee8-85b3
+ -56bd5a071f04?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCo
+ nnect: https://psyconnect.london/e/healing-arts-tantric-massage-workshop/
+URL:https://soullinkhub.com/event/eacc1b6b-26bf-4ee8-85b3-56bd5a071f04
+END:VEVENT
+END:VCALENDAR

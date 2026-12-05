@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005471364838@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270211T190000Z
+DTEND:20270211T213000Z
+SUMMARY:Reinventing Your Life: 21 Questions to Unlock Your True Self
+LOCATION:Cecil Sharp House\, 2 Regent's Park Road\, London\, NW1 7AY
+DESCRIPTION:A Seed Talks evening at Cecil Sharp House on 21 questions that 
+ expose what's holding you back\, with Q&A to follow.\n\nTickets & details:
+  https://www.eventbrite.co.uk/e/reinventing-your-life-21-questions-to-unlo
+ ck-your-true-self-tickets-2005471364838?utm_source=psyconnect.london&utm_m
+ edium=referral\n\nOn PsyConnect: https://psyconnect.london/e/reinventing-y
+ our-life-21-questions-to-unlock-your-true-self/
+URL:https://www.eventbrite.co.uk/e/reinventing-your-life-21-questions-to-un
+ lock-your-true-self-tickets-2005471364838
+END:VEVENT
+END:VCALENDAR

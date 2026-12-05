@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b12da42a717187285df9b7e@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20270108T190000Z
+DTEND:20270108T201000Z
+SUMMARY:Gong Bath Healing Circle
+LOCATION:Prana Voice - Holistic Well-Being\, Orsman Road\, London\, UK
+DESCRIPTION:Geraldine Emmanuelle's gong bath circle pairs deep gong vibrati
+ ons with Reiki and intention-setting for an evening of real release.\n\nTi
+ ckets & details: https://dandelion.events/events/6b12da42a717187285df9b7e?
+ utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https:/
+ /psyconnect.london/e/gong-bath-healing-circle-2027-01-08/
+URL:https://dandelion.events/events/6b12da42a717187285df9b7e
+END:VEVENT
+END:VCALENDAR

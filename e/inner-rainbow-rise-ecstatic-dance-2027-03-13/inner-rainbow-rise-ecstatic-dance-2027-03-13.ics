@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b13f87278b573010ac14f17@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270313T130000Z
+DTEND:20270313T153000Z
+SUMMARY:Inner Rainbow Rise Ecstatic Dance
+LOCATION:North London\, UK- TBC
+DESCRIPTION:A barefoot\, non-verbal ecstatic dance in Wood Green led by fac
+ ilitator Nadia Glebovetsa\, with a DJ and optional ceremonial cacao.\n\nTi
+ ckets & details: https://dandelion.events/events/6b13f87278b573010ac14f17?
+ utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https:/
+ /psyconnect.london/e/inner-rainbow-rise-ecstatic-dance-2027-03-13/
+URL:https://dandelion.events/events/6b13f87278b573010ac14f17
+END:VEVENT
+END:VCALENDAR

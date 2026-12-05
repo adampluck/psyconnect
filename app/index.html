@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe4">
+  <script>/* Light/dark boot + toggle for psyconnect.
+
+   build_site.py inlines this into the <head> of every page — the SPA shell
+   at its THEME-BOOT marker, the static /e/ /t/ pages in page() — so the
+   saved choice is on <html> before the first paint and there is no flash of
+   the wrong theme. It is deliberately tiny and dependency-free for that
+   reason; the rest of the theming is CSS (light-dark() in theme.css).
+
+   No stored choice means "follow the system", which is the default. */
+(function () {
+  var KEY = "psyconnect-theme";
+  var root = document.documentElement;
+  var media = window.matchMedia("(prefers-color-scheme: dark)");
+  // must match --dusk-0's two values in theme.css
+  var LIGHT = "#f6efe4";
+  var DARK = "#191310";
+
+  var saved = null;
+  try {
+    saved = localStorage.getItem(KEY);
+  } catch (e) {
+    /* private mode / storage disabled — system preference still works */
+  }
+  if (saved === "dark" || saved === "light") root.dataset.theme = saved;
+
+  function isDark() {
+    return root.dataset.theme ? root.dataset.theme === "dark" : media.matches;
+  }
+
+  function sync() {
+    var dark = isDark();
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? DARK : LIGHT);
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      btn.setAttribute(
+        "aria-label",
+        dark ? "Switch to light theme" : "Switch to dark theme"
+      );
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+    }
+  }
+
+  function toggle() {
+    var next = isDark() ? "light" : "dark";
+    root.dataset.theme = next;
+    try {
+      localStorage.setItem(KEY, next);
+    } catch (e) {
+      /* the theme still applies for this page view */
+    }
+    sync();
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = document.getElementById("theme-toggle");
+    if (btn) btn.addEventListener("click", toggle);
+    sync();
+  });
+
+  // while no explicit choice is stored we follow the system live
+  media.addEventListener("change", sync);
+
+  // the backdrop pattern loads once the page has (see .bg-ready in theme.css)
+  window.addEventListener("load", function () {
+    root.classList.add("bg-ready");
+  });
+})();
+</script>
+  <title>iPhone app — PsyConnect</title>
+  <meta name="description" content="PsyConnect for iPhone puts London&#x27;s in-person consciousness, ceremony, breathwork, ecstatic dance and connection events in your pocket: the same listings as…">
+  <link rel="canonical" href="https://psyconnect.london/app/">
+  
+  <meta name="robots" content="noindex">
+  <meta property="og:site_name" content="PsyConnect">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="iPhone app — PsyConnect">
+  <meta property="og:description" content="PsyConnect for iPhone puts London&#x27;s in-person consciousness, ceremony, breathwork, ecstatic dance and connection events in your pocket: the same listings as…">
+  <meta property="og:url" content="https://psyconnect.london/app/">
+  <meta property="og:image" content="https://psyconnect.london/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../icons/favicon.png">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../theme.css">
+  
+  <script data-goatcounter="https://psyconnect.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="static-page">
+  <div class="sky" aria-hidden="true"><div class="blob blob-a"></div><div class="blob blob-b"></div><div class="grain"></div></div>
+  <header class="topbar static-topbar">
+    <div>
+      <p class="site-title"><a class="home" href="https://psyconnect.london/" aria-label="PsyConnect home"><img src="../logo.png" alt="PsyConnect" class="static-logo"></a></p>
+      <p class="tagline">consciousness, connection, ceremony &amp; psychedelics — in person in london</p>
+    </div>
+    <div class="topbar-actions"><a class="theme-toggle journeys-toggle" href="https://psyconnect.london/journeys/" aria-label="Journeys: plan a day out together" title="journeys" data-goatcounter-click="static/journeys"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8.2 18H14a3.5 3.5 0 0 0 0-7h-4a3.5 3.5 0 0 1 0-7h5.8"/></svg></a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button></div>
+  </header><script>(function(){try{var l=JSON.parse(localStorage.getItem("jr-mine")||"[]"),t=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/London"}).format(new Date()),n=l.filter(function(x){return x&&x.d>=t}).length;if(!n)return;document.querySelectorAll(".journeys-toggle").forEach(function(e){var b=document.createElement("span");b.className="jr-badge";b.textContent=n;e.appendChild(b);e.setAttribute("aria-label","Journeys: "+n+" saved")})}catch(e){}})();</script>
+  <main class="static-main">
+  
+  <nav class="static-crumbs" aria-label="breadcrumb">
+    <a href="https://psyconnect.london/">PsyConnect</a>
+    <span aria-hidden="true">/</span>
+    <span>iPhone app</span>
+  </nav>
+  <header class="static-list-head">
+    <p class="static-kicker">iPhone app</p>
+    <h1 class="static-title">PsyConnect for iPhone</h1>
+    <div class="static-intro static-app">
+      <p class="static-lead">PsyConnect for iPhone puts London&#x27;s in-person consciousness, ceremony, breathwork, ecstatic dance and connection events in your pocket: the same listings as this site, built for the phone.</p><p class="static-lead">It&#x27;s free. No account, no ads, no in-app purchases, and it doesn&#x27;t collect any personal data.</p>
+      
+      <div class="app-shots"><figure class="app-shot"><img class="app-shot-light" src="../screens/app-list-light.jpg" alt="The events list: top picks, a day picker, practice chips and tomorrow&#x27;s events" width="560" height="1217" loading="eager"><img class="app-shot-dark" src="../screens/app-list-dark.jpg" alt="The events list: top picks, a day picker, practice chips and tomorrow&#x27;s events" width="560" height="1217" loading="lazy"></figure><figure class="app-shot"><img class="app-shot-light" src="../screens/app-detail-light.jpg" alt="An event page with save, remind me, add to calendar and get tickets" width="560" height="1217" loading="lazy"><img class="app-shot-dark" src="../screens/app-detail-dark.jpg" alt="An event page with save, remind me, add to calendar and get tickets" width="560" height="1217" loading="lazy"></figure><figure class="app-shot"><img class="app-shot-light" src="../screens/app-guide-light.jpg" alt="The ecstatic dance guide, with a follow button and upcoming sessions" width="560" height="1217" loading="lazy"><img class="app-shot-dark" src="../screens/app-guide-dark.jpg" alt="The ecstatic dance guide, with a follow button and upcoming sessions" width="560" height="1217" loading="lazy"></figure></div>
+      <h2 class="static-lead-head">what it does</h2>
+      <ul class="static-lead static-app-list"><li>Browse the next 30 days by day, practice, vibe, area or price.</li><li>See everything on a map of London.</li><li>Save events and get a reminder before they start.</li><li>Follow a practice or a host to hear when they list something new.</li><li>Add events to your calendar, or ask Siri what&#x27;s on tonight.</li><li>Short guides to each practice, from cacao to contact improv.</li><li>Your saved events still work offline.</li></ul>
+      <h2 class="static-lead-head">help and support</h2>
+      <h3 class="static-faq-q">Where do the listings come from?</h3><p class="static-lead">From organisers&#x27; own pages and ticketing platforms, checked several times a day. Tickets are bought from the organiser; nothing is sold in the app, and nothing is sponsored.</p><h3 class="static-faq-q">An event is wrong or missing.</h3><p class="static-lead">The listing comes from the organiser&#x27;s own page, so that&#x27;s the quickest fix. Otherwise email us and we&#x27;ll look into it.</p><h3 class="static-faq-q">Reminders aren&#x27;t arriving.</h3><p class="static-lead">Check Settings → Notifications → PsyConnect on your iPhone and make sure notifications are allowed.</p><h3 class="static-faq-q">What about my data?</h3><p class="static-lead">Everything you save stays on your iPhone. The privacy policy has the details.</p>
+      <h2 class="static-lead-head">contact</h2>
+      <p class="static-lead">Questions, problems or ideas: email
+        <a href="mailto:hello@psyconnect.london">hello@psyconnect.london</a>. We usually reply within a couple of days.</p>
+      <p class="static-lead"><a href="https://psyconnect.london/privacy/">Privacy policy</a></p>
+    </div>
+  </header>
+  <p class="static-back">
+    <a href="https://psyconnect.london/">← all of PsyConnect</a>
+  </p>
+  </main>
+  <footer class="static-footer">
+    <nav class="seo-nav" aria-label="topics"><a href="https://psyconnect.london/t/psychedelics/">psychedelics</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/consciousness/">consciousness</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/connection/">connection &amp; intimacy</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/healing/">healing &amp; wellbeing</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/spirituality/">spirituality &amp; ritual</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/ecstatic-dance/">ecstatic dance</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/5rhythms/">5Rhythms</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/sound-bath/">sound bath</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/cacao-ceremony/">cacao ceremony</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/breathwork/">breathwork</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/somatics/">somatic practice</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/qigong/">qigong</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/tantra/">tantra</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/family-constellations/">family constellations</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/authentic-relating/">authentic relating</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/contact-improvisation/">contact improvisation</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/bohm-dialogue/">Bohm dialogue</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/kirtan/">kirtan &amp; chanting</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/shamanic/">shamanic journeys</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/sufi-whirling/">Sufi whirling</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/psychedelic-integration/">psychedelic integration</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/o/">hosts</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/v/">venues</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/tonight/">tonight</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/this-weekend/">this weekend</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/journeys/">journeys</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/winter-solstice/">winter solstice</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/new-year/">New Year</a></nav>
+    <p class="static-footer-home"><a href="https://psyconnect.london/">PsyConnect</a> — consciousness, connection, ceremony &amp; psychedelics — in person in london · <a href="https://psyconnect.london/about/">about</a> · <a href="https://psyconnect.london/privacy/">privacy</a></p>
+    <p class="static-footer-home credit">Made by your friendly <a href="https://www.digitalhandyman.london" rel="noopener">digital handyman</a></p>
+  </footer>
+  </body>
+</html>

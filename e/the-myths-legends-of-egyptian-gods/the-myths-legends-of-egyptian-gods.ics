@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005782733149@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270203T190000Z
+DTEND:20270203T213000Z
+SUMMARY:The Myths & Legends of Egyptian Gods
+LOCATION:21 Soho\, 3-5 Sutton Row\, London W1D 4NR\, London\, W1D 4NR
+DESCRIPTION:Trace how Ancient Egyptians pictured the universe\, death and e
+ ternal life through the gods' own myths\, with a Q&A to follow.\n\nTickets
+  & details: https://www.eventbrite.co.uk/e/the-myths-legends-of-egyptian-g
+ ods-tickets-2005782733149?utm_source=psyconnect.london&utm_medium=referral
+ \n\nOn PsyConnect: https://psyconnect.london/e/the-myths-legends-of-egypti
+ an-gods/
+URL:https://www.eventbrite.co.uk/e/the-myths-legends-of-egyptian-gods-ticke
+ ts-2005782733149
+END:VEVENT
+END:VCALENDAR

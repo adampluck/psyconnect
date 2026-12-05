@@ -1,0 +1,71 @@
+# Seed Talks events in London
+
+In-person gatherings hosted by Seed Talks in London, collected on PsyConnect with the rest of what's on.
+
+10 coming up — times, venues and tickets, refreshed several times a day.
+
+Their own site: https://www.eventbrite.co.uk/o/36463428713
+
+Page: https://psyconnect.london/o/seed-talks/
+
+## Coming up
+
+### Monday 7 December
+
+- [The Psychology of Abandonment](https://psyconnect.london/e/the-psychology-of-abandonment/) — 19:00 – 21:30 · 21Soho · £15–£35
+
+### Wednesday 16 December
+
+- [The Dark Origins of Christmas: Demons, witches & Twelfth Night](https://psyconnect.london/e/the-dark-origins-of-christmas-demons-witches-twelfth-night/) — 19:00 – 21:30 · 21 Soho · £15–£35
+
+### Monday 11 January 2027
+
+- [Choice, Fate & Change: How to live the life you want - Talks in the Pub](https://psyconnect.london/e/choice-fate-change-how-to-live-the-life-you-want-talks-in-the-pub/) — 18:00 – 19:30 · The Star By Liverpool Street · £14–£32.55
+
+### Monday 18 January 2027
+
+- [An Evening of Winter Folklore](https://psyconnect.london/e/an-evening-of-winter-folklore/) — 19:00 – 21:30 · 21 Soho · £13–£36
+
+### Saturday 30 January 2027
+
+- [The Holistic ADHD Summit](https://psyconnect.london/e/the-holistic-adhd-summit/) — 10:00 – 17:30 · Woolwich Works · £50–£59
+
+### Tuesday 2 February 2027
+
+- [The Psychology of Limerence](https://psyconnect.london/e/the-psychology-of-limerence/) — 19:00 – 21:30 · The Blues Kitchen Brixton · £13–£36
+
+### Wednesday 3 February 2027
+
+- [The Myths & Legends of Egyptian Gods](https://psyconnect.london/e/the-myths-legends-of-egyptian-gods/) — 19:00 – 21:30 · 21 Soho · £13–£36
+
+### Monday 8 February 2027
+
+- [Talks in the Pub: The Art of Loving Without Losing Yourself](https://psyconnect.london/e/talks-in-the-pub-the-art-of-loving-without-losing-yourself/) — 18:00 – 19:30 · The Star By Liverpool Street · £14–£17
+- [Talks in the Pub: Attachment Styles & Breaking Bad Habits in Relationships](https://psyconnect.london/e/talks-in-the-pub-attachment-styles-breaking-bad-habits-in-relationships/) — 20:00 – 21:30 · The Star By Liverpool Street · £14–£17
+
+### Thursday 11 February 2027
+
+- [Reinventing Your Life: 21 Questions to Unlock Your True Self](https://psyconnect.london/e/reinventing-your-life-21-questions-to-unlock-your-true-self/) — 19:00 – 21:30 · Cecil Sharp House · £14–£38
+
+## Recently hosted
+
+- [Seed Talks' Big Birthday Bash](https://psyconnect.london/e/seed-talks-big-birthday-bash/) — Monday 30 November, 18:45 – 21:30 · 21Soho
+- [Autism, ADHD & The Inner Critic](https://psyconnect.london/e/autism-adhd-the-inner-critic/) — Wednesday 25 November, 19:00 – 21:30 · The Blues Kitchen Brixton
+- [Shroomshop Pro: Full Day Advanced Mushroom Cultivation](https://psyconnect.london/e/shroomshop-pro-full-day-advanced-mushroom-cultivation/) — Sunday 22 November, 11:15 – 17:30 · Haggerston Community Centre
+- [The Gothic History of Demonology: Does evil lurk within us?](https://psyconnect.london/e/the-gothic-history-of-demonology-does-evil-lurk-within-us/) — Tuesday 17 November, 19:00 – 21:30 · central London
+- [The History of Witchcraft & Women: Magic, rituals and the patriarchy](https://psyconnect.london/e/the-history-of-witchcraft-women-magic-rituals-and-the-patriarchy/) — Monday 9 November, 19:00 – 21:30 · 21Soho
+- [The Shroomshop: Mushroom Cultivation for Beginners](https://psyconnect.london/e/the-shroomshop-mushroom-cultivation-for-beginners/) — Sunday 8 November, 13:00 – 17:00 · THE NEW BLXCK
+- [Folklore, Female Aging & The Hag](https://psyconnect.london/e/folklore-female-aging-the-hag/) — Monday 2 November, 19:00 – 21:30 · 21 Soho
+- [The ADHD & Women Summit - London 2026](https://psyconnect.london/e/the-adhd-women-summit-london-2026/) — Saturday 17 October, 10:00 – 18:30 · Woolwich Works
+- [The Psychology of Attachment, Love & Heartbreak](https://psyconnect.london/e/the-psychology-of-attachment-love-heartbreak/) — Tuesday 6 October, 19:00 – 21:30 · Cecil Sharp House
+- [The Lost Mythology of Celtic Goddesses: Candlelight History Talks](https://psyconnect.london/e/the-lost-mythology-of-celtic-goddesses-candlelight-history-talks/) — Thursday 24 September, 20:00 – 21:30 · The Guild Church of St Katharine Cree
+- [The Psychology of Alan Watts: Finding meaning in an anxious age](https://psyconnect.london/e/the-psychology-of-alan-watts-finding-meaning-in-an-anxious-age/) — Tuesday 4 August, 19:00 – 21:30 · The Blues Kitchen Brixton
+- [10 Things I’ve Learned about ADHD](https://psyconnect.london/e/10-things-i-ve-learned-about-adhd/) — Monday 13 July, 19:00 – 21:30 · 21Soho
+- [Why You Keep Snapping: When exhaustion becomes rage](https://psyconnect.london/e/why-you-keep-snapping-when-exhaustion-becomes-rage/) — Monday 29 June, 19:00 – 21:30 · 21Soho
+- [Exploring Power, Play & Pleasure with Dr Lori Beth Bisbey](https://psyconnect.london/e/exploring-power-play-pleasure-with-dr-lori-beth-bisbey/) — Sunday 28 June, 18:30 – 21:00 · 21Soho
+- [The ADHD Gut-Brain Connection](https://psyconnect.london/e/the-adhd-gut-brain-connection/) — Monday 22 June, 19:00 – 21:30 · 21Soho
+- [The Psychology of People Pleasing](https://psyconnect.london/e/the-psychology-of-people-pleasing/) — Thursday 18 June, 19:00 – 21:30 · The Blues Kitchen Brixton
+- [How What You Eat is Reshaping Your Biology](https://psyconnect.london/e/how-what-you-eat-is-reshaping-your-biology/) — Monday 15 June, 19:00 – 21:30 · 21Soho
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-c2f7a1ed-bfb4-4b5e-855c-1fcc5b7fc8db@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261221T183000Z
+DTEND:20261221T213000Z
+SUMMARY:Alignment: 5Rhythms® Winter Solstice – Dance\, Ritual & Sound Ba
+ th
+LOCATION:Copin Hall\, La Sainte Union School\, entrance opposite 12–14 Cr
+ oftdown Road\, London NW5 1RP.
+DESCRIPTION:Ruth Hirst guides a 5Rhythms solstice night: dance through the 
+ year's turning\, then settle into a closing sound bath.\n\nTickets & detai
+ ls: https://soullinkhub.com/event/c2f7a1ed-bfb4-4b5e-855c-1fcc5b7fc8db?utm
+ _source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://ps
+ yconnect.london/e/alignment-5rhythms-winter-solstice-dance-ritual-sound-ba
+ th/
+URL:https://soullinkhub.com/event/c2f7a1ed-bfb4-4b5e-855c-1fcc5b7fc8db
+END:VEVENT
+END:VCALENDAR

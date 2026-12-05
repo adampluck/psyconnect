@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-556e4af5-9bb6-44a4-b5c6-7edac3491f88@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261211T190000Z
+DTEND:20261211T213000Z
+SUMMARY:Somatic Movement with Felix Oram
+LOCATION:Old School Rooms\, 2a Powerscroft Rd\, Lower Clapton\, London E5 0
+ PU\, UK
+DESCRIPTION:A soft floor\, gentle music and no choreography to follow\, Fel
+ ix Oram's weekly somatic space invites you back into your body.\n\nTickets
+  & details: https://soullinkhub.com/event/556e4af5-9bb6-44a4-b5c6-7edac349
+ 1f88?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: ht
+ tps://psyconnect.london/e/somatic-movement-with-felix-oram/
+URL:https://soullinkhub.com/event/556e4af5-9bb6-44a4-b5c6-7edac3491f88
+END:VEVENT
+END:VCALENDAR

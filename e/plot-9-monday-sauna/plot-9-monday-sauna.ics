@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b11e33ccd393cfc344f952a@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261207T173000Z
+DTEND:20261207T190000Z
+SUMMARY:Plot 9 Monday Sauna
+LOCATION:Plot 9\, Restell Close\, London\, UK
+DESCRIPTION:A £5 Monday evening sauna at Plot 9\, then pizza at The Pelton
+  with the regulars afterwards.\n\nTickets & details: https://dandelion.eve
+ nts/events/6b11e33ccd393cfc344f952a?utm_source=psyconnect.london&utm_mediu
+ m=referral\n\nOn PsyConnect: https://psyconnect.london/e/plot-9-monday-sau
+ na/
+URL:https://dandelion.events/events/6b11e33ccd393cfc344f952a
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b0b334a5a63e7a95246668e@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261213T120000Z
+DTEND:20261213T140000Z
+SUMMARY:Foraging Club | Seasonal Foraging & Ecosomatics
+LOCATION:Hampstead Heath
+DESCRIPTION:Learn to identify and harvest four wild plants per month on Ham
+ pstead Heath\, paired with ecosomatic movement through the trees.\n\nTicke
+ ts & details: https://dandelion.events/events/6b0b334a5a63e7a95246668e?utm
+ _source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://ps
+ yconnect.london/e/foraging-club-seasonal-foraging-ecosomatics/
+URL:https://dandelion.events/events/6b0b334a5a63e7a95246668e
+END:VEVENT
+END:VCALENDAR

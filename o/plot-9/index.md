@@ -1,0 +1,25 @@
+# Plot 9 events in London
+
+In-person gatherings hosted by Plot 9 in London, collected on PsyConnect with the rest of what's on.
+
+One coming up — time, venue and tickets below.
+
+Their own site: https://www.greenwichsky.com/plot9
+
+Page: https://psyconnect.london/o/plot-9/
+
+## Coming up
+
+### Monday 7 December
+
+- [Plot 9 Monday Sauna](https://psyconnect.london/e/plot-9-monday-sauna/) — 17:30 – 19:00 · Plot 9 · £5
+
+## Recently hosted
+
+- [IKE - live album playthrough @ Plot 9](https://psyconnect.london/e/ike-live-album-playthrough-plot-9/) — Sunday 22 November, 18:00 – 21:00 · Plot 9
+- [Song Circle @ Plot 9](https://psyconnect.london/e/song-circle-plot-9/) — Sunday 15 November, 15:00 – 17:00 · Plot 9
+- [Full Moon Gathering](https://psyconnect.london/e/full-moon-gathering/) — Sunday 25 October, 16:30 – 19:30 · Plot 9
+- [Song Circle @ Plot 9](https://psyconnect.london/e/song-circle-plot-9-2026-10-04/) — Sunday 4 October, 15:00 – 17:00 · Plot 9
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-c2KJgRIX2OQYxfq@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261209T183000Z
+DTEND:20261209T220000Z
+SUMMARY:Can AI Have Motivations? – Ben Henke
+LOCATION:London\, United Kingdom
+DESCRIPTION:Ben Henke takes apart the folk-psychology shortcut of asking wh
+ ether AI can feel pain\, and looks for a neutral test of motivation instea
+ d.\n\nTickets & details: https://luma.com/k02e2v5f?utm_source=psyconnect.l
+ ondon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/ca
+ n-ai-have-motivations-ben-henke/
+URL:https://luma.com/k02e2v5f
+END:VEVENT
+END:VCALENDAR

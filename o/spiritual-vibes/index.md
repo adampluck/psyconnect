@@ -1,0 +1,27 @@
+# Spiritual Vibes events in London
+
+In-person gatherings hosted by Spiritual Vibes in London, collected on PsyConnect with the rest of what's on.
+
+One coming up — time, venue and tickets below.
+
+Their own site: https://www.meetup.com/spiritual-vibes/
+
+Page: https://psyconnect.london/o/spiritual-vibes/
+
+## Coming up
+
+### Monday 7 December
+
+- [Systemic & Family Constellations Workshop](https://psyconnect.london/e/systemic-family-constellations-workshop/) — 18:30 – 21:45 · 6 Violet Hill · family constellations
+
+## Recently hosted
+
+- [London Unique Combined Process Retreat](https://psyconnect.london/e/london-unique-combined-process-retreat/) — Thursday 3 December, 10:00 – 16:00 · family constellations
+- [Unique Combined Process Retreat](https://psyconnect.london/e/unique-combined-process-retreat/) — Friday 20 November, 09:00 – 16:00 · family constellations
+- [Unique Combined Process Retreat](https://psyconnect.london/e/unique-combined-process-retreat-2026-10-15/) — Thursday 15 October, 09:00 – 16:00 · family constellations
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop with Illi Adato](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-with-illi-ada/) — Sunday 11 October, 10:00 – 18:00 · Kailash Centre · family constellations
+- [Unique Combined Process Retreat](https://psyconnect.london/e/unique-combined-process-retreat-2026-09-25/) — Friday 25 September, 09:00 – 16:00 · family constellations
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop with Illi Adato](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-with-illi-ada-2026-09-13/) — Sunday 13 September, 10:00 – 18:00 · Kailash Centre · family constellations
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

@@ -1,0 +1,55 @@
+# 5Rhythms classes in west London
+
+Every 5Rhythms listing we can find in west London, from West Kensington and Kew, with times, prices and tickets.
+
+7 on in the next 30 days, refreshed several times a day.
+
+Page: https://psyconnect.london/p/5rhythms/west/
+
+## Coming up
+
+### Wednesday 9 December
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+### Friday 11 December
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+### Wednesday 16 December
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2026-12-16/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+### Friday 18 December
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2026-12-18/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+### Wednesday 23 December
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2026-12-23/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+### Wednesday 30 December
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2026-12-30/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+### Thursday 31 December
+
+- [NEW YEAR'S EVE - 5Rhythms Extended Dance With Irem Luqman & LIVE Rhythms (Live Band) - Dance Kew](https://psyconnect.london/e/new-year-s-eve-5rhythms-extended-dance-with-irem-luqman-live-rhythms-liv/) — 20:30 – 00:30 · west London · £22–£35 · ecstatic dance, 5Rhythms
+
+## Further ahead
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2027-01-06/) — Wednesday 6 January 2027, 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-01-08/) — Friday 8 January 2027, 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-01-15/) — Friday 15 January 2027, 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+- [5 Rhythms - a KC DC dance](https://psyconnect.london/e/5-rhythms-a-kc-dc-dance/) — Monday 25 January 2027, 20:15 – 22:15 · west London · £15–£20 · ecstatic dance, 5Rhythms
+- [Music Is the Healing Force of the Universe](https://psyconnect.london/e/music-is-the-healing-force-of-the-universe/) — Saturday 20 February 2027, 14:00 – 21:00 · west London · ecstatic dance, 5Rhythms
+- [5 Rhythms - a KC DC dance](https://psyconnect.london/e/5-rhythms-a-kc-dc-dance-2027-02-22/) — Monday 22 February 2027, 20:15 – 22:15 · west London · £15–£20 · ecstatic dance, 5Rhythms
+
+## Common questions
+
+### How much does 5Rhythms cost in west London?
+
+Across the 40 5Rhythms listings in west London we've seen over the last three months and coming up, the typical ticket is £7, and most cost between £6 and £10.
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

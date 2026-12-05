@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005596671634@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261219T114500Z
+DTEND:20261219T143000Z
+SUMMARY:ENVISION 2027: Shape Your Vision\, Ignite Your Path - Meditation & 
+ Playshop
+LOCATION:13 Minutes from Gospel Oak Station or 11 minutes from Tufnell Park
+  Station (VENUE ADDRESS in order CONFIRMATION EMAIL\, please SCROLL DOWN i
+ n the email to 'Additional Information')\, Between 51 & 53 Croftdown Road\
+ , London\, NW5 1RP
+DESCRIPTION:Set your intentions for 2027 in a solstice cacao ceremony and m
+ editation playshop with Ecstatic Dance London.\n\nTickets & details: https
+ ://www.eventbrite.co.uk/e/envision-2027-shape-your-vision-ignite-your-path
+ -meditation-playshop-tickets-2005596671634?utm_source=psyconnect.london&ut
+ m_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/envision-2
+ 027-shape-your-vision-ignite-your-path-meditation-playshop/
+URL:https://www.eventbrite.co.uk/e/envision-2027-shape-your-vision-ignite-y
+ our-path-meditation-playshop-tickets-2005596671634
+END:VEVENT
+END:VCALENDAR

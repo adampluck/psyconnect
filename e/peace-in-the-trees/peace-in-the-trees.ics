@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b0bfb4c5a63e7a952477955@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261212T110000Z
+DTEND:20261212T121500Z
+SUMMARY:Peace in the Trees
+LOCATION:Hollow Ponds Row Boat Hire\, Whipps Cross Road\, London\, UK
+DESCRIPTION:A gently guided moving meditation through the woods at Hollow P
+ onds\, tuned to nature and the present moment\, with groups kept very smal
+ l.\n\nTickets & details: https://dandelion.events/events/6b0bfb4c5a63e7a95
+ 2477955?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect:
+  https://psyconnect.london/e/peace-in-the-trees/
+URL:https://dandelion.events/events/6b0bfb4c5a63e7a952477955
+END:VEVENT
+END:VCALENDAR

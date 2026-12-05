@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-7FtT5TAMxdvrMST@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261206T183000Z
+DTEND:20261206T230000Z
+SUMMARY:Social 005: Dinner and Dilemmas Social
+LOCATION:London\, United Kingdom
+DESCRIPTION:A shared three-course Asian-inspired supper cooked by Yasin\, s
+ erved family-style with wine\, for a New Year's Eve-style send-off to 2026
+ .\n\nTickets & details: https://luma.com/sck4tr7s?utm_source=psyconnect.lo
+ ndon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/soc
+ ial-005-dinner-and-dilemmas-social/
+URL:https://luma.com/sck4tr7s
+END:VEVENT
+END:VCALENDAR

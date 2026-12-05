@@ -1,0 +1,19 @@
+# Healing Soundbath with Reiki
+
+> Let vibrational sound and reiki guide your nervous system out of overdrive and back into balance.
+
+- **When:** Thursday 10 December, 19:00 – 20:00 (London time)
+- **Where:** [Millers Way Project](https://psyconnect.london/v/millers-way-project/), Miller's Way, London, W6 7NH
+- **Price:** £24.54–£38.62
+- **Host:** [Moon Haven](https://psyconnect.london/o/moon-haven/)
+- **Kind:** [sound bath](https://psyconnect.london/p/sound-bath/)
+- **Tickets & details:** https://www.eventbrite.co.uk/e/healing-soundbath-with-reiki-tickets-2003849928077
+- **Add to calendar:** https://psyconnect.london/e/healing-soundbath-with-reiki/healing-soundbath-with-reiki.ics
+- **Page:** https://psyconnect.london/e/healing-soundbath-with-reiki/
+
+## About
+
+you’ll be guided into a deeply relaxed state where the nervous system can unwind and the body can return to balance
+
+---
+Listed on [PsyConnect](https://psyconnect.london/), consciousness, connection, ceremony & psychedelics — in person in london. Details come from the host's own listing; check the ticket page before travelling.

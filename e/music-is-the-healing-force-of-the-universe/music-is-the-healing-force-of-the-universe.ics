@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-920e75af-550f-4bc7-b822-d33a90edb41c@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270220T140000Z
+DTEND:20270220T210000Z
+SUMMARY:Music Is the Healing Force of the Universe
+LOCATION:The Amadeus\, 50 Shirland Rd\, London W9 2JA\, UK
+DESCRIPTION:Christian de Sousa\, 20 years of DJing and 5Rhythms teaching\, 
+ leads a two-hour music-led ritual dance journey through genres and eras.\n
+ \nTickets & details: https://soullinkhub.com/event/920e75af-550f-4bc7-b822
+ -d33a90edb41c?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCo
+ nnect: https://psyconnect.london/e/music-is-the-healing-force-of-the-unive
+ rse/
+URL:https://soullinkhub.com/event/920e75af-550f-4bc7-b822-d33a90edb41c
+END:VEVENT
+END:VCALENDAR

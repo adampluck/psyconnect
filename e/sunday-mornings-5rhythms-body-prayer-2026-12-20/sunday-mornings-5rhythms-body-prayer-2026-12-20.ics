@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-91e91b1d-49c2-4e06-b2b1-c8a43a3fe4f6@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+SUMMARY:Sunday Mornings 5Rhythms Body Prayer
+LOCATION:Acland Burghley School\, Entrance on Churchill Road\, Tufnell Park
+ \, London\, NW5 1AN
+DESCRIPTION:Ruth Hirst leads a Sunday morning 5Rhythms session where there 
+ are no steps to learn\, only the choreography your body makes in the momen
+ t.\n\nTickets & details: https://soullinkhub.com/event/91e91b1d-49c2-4e06-
+ b2b1-c8a43a3fe4f6?utm_source=psyconnect.london&utm_medium=referral\n\nOn P
+ syConnect: https://psyconnect.london/e/sunday-mornings-5rhythms-body-praye
+ r-2026-12-20/
+URL:https://soullinkhub.com/event/91e91b1d-49c2-4e06-b2b1-c8a43a3fe4f6
+END:VEVENT
+END:VCALENDAR

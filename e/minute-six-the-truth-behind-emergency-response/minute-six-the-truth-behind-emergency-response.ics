@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005083572942@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270227T190000Z
+DTEND:20270227T203000Z
+SUMMARY:Minute six: The truth behind emergency response
+LOCATION:The Royal Institution\, 21 Albemarle Street\, London\, W1S 4BS
+DESCRIPTION:Former Christmas Lecturer Kevin Fong\, a doctor who works major
+  incidents\, unpacks how to think clearly when everything is going wrong.\
+ n\nTickets & details: https://www.eventbrite.co.uk/e/minute-six-the-truth-
+ behind-emergency-response-tickets-2005083572942?utm_source=psyconnect.lond
+ on&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/minut
+ e-six-the-truth-behind-emergency-response/
+URL:https://www.eventbrite.co.uk/e/minute-six-the-truth-behind-emergency-re
+ sponse-tickets-2005083572942
+END:VEVENT
+END:VCALENDAR

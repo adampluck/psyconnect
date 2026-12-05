@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b11a649cd393cfc344efba2@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261219T163000Z
+DTEND:20261219T180000Z
+SUMMARY:Echoes of the soul
+LOCATION:Berkley Grove\, London NW1 8XY\, UK
+DESCRIPTION:A women-only sound bath with sonic bowls\, gentle movement and 
+ reflection\, built to let you simply receive and reconnect with yourself.\
+ n\nTickets & details: https://dandelion.events/events/6b11a649cd393cfc344e
+ fba2?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: ht
+ tps://psyconnect.london/e/echoes-of-the-soul/
+URL:https://dandelion.events/events/6b11a649cd393cfc344efba2
+END:VEVENT
+END:VCALENDAR

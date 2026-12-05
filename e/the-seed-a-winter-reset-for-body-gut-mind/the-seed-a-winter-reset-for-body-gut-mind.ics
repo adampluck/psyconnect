@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b119cd7ffdf2753cab04a33@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20270109T110000Z
+DTEND:20270109T160000Z
+SUMMARY:THE SEED – A Winter Reset for Body\, Gut & Mind
+LOCATION:ARC Collective - Coffee\, Community\, Wellness\, Saint Paul Street
+ \, London\, UK
+DESCRIPTION:A one-day winter reset blending gut-friendly fermentation with 
+ Jelena Belgrave\, breathwork\, and an immersive sound journey in Islington
+ .\n\nTickets & details: https://dandelion.events/events/6b119cd7ffdf2753ca
+ b04a33?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: 
+ https://psyconnect.london/e/the-seed-a-winter-reset-for-body-gut-mind/
+URL:https://dandelion.events/events/6b119cd7ffdf2753cab04a33
+END:VEVENT
+END:VCALENDAR

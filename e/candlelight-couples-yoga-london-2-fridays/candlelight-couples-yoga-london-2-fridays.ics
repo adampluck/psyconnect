@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b144d1ab78c494dd275491b@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20270115T190000Z
+DTEND:20270212T210000Z
+SUMMARY:Candlelight Couples Yoga ~ London (2 Fridays)
+LOCATION:Tara Yoga Centre\, Ironmonger Row\, London\, UK
+DESCRIPTION:Two evenings of partner yoga by candlelight\, where you communi
+ cate beyond words with the person beside you.\n\nTickets & details: https:
+ //dandelion.events/events/6b144d1ab78c494dd275491b?utm_source=psyconnect.l
+ ondon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/ca
+ ndlelight-couples-yoga-london-2-fridays/
+URL:https://dandelion.events/events/6b144d1ab78c494dd275491b
+END:VEVENT
+END:VCALENDAR

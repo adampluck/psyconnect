@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005689690857@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270208T200000Z
+DTEND:20270208T213000Z
+SUMMARY:Talks in the Pub: Attachment Styles & Breaking Bad Habits in Relati
+ onships
+LOCATION:The Star By Liverpool Street\, 94 Middlesex Street\, London\, E1 7
+ EZ
+DESCRIPTION:Pint in hand\, learn why you repeat the same relationship patte
+ rns and how attachment styles shape them\, with Seed Talks at The Star.\n\
+ nTickets & details: https://www.eventbrite.co.uk/e/talks-in-the-pub-attach
+ ment-styles-breaking-bad-habits-in-relationships-tickets-2005689690857?utm
+ _source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://ps
+ yconnect.london/e/talks-in-the-pub-attachment-styles-breaking-bad-habits-i
+ n-relationships/
+URL:https://www.eventbrite.co.uk/e/talks-in-the-pub-attachment-styles-break
+ ing-bad-habits-in-relationships-tickets-2005689690857
+END:VEVENT
+END:VCALENDAR

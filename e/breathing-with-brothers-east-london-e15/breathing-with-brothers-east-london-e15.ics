@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2004776788341@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261209T190000Z
+DTEND:20261209T210000Z
+SUMMARY:Breathing with Brothers - East London (E15)
+LOCATION:E15\, Chant Square\, London\, E15
+DESCRIPTION:Dirk Plas leads a men-only breathwork circle in E15 to help you
+  breathe deeper\, feel more\, and come home to yourself.\n\nTickets & deta
+ ils: https://www.eventbrite.co.uk/e/breathing-with-brothers-east-london-e1
+ 5-tickets-2004776788341?utm_source=psyconnect.london&utm_medium=referral\n
+ \nOn PsyConnect: https://psyconnect.london/e/breathing-with-brothers-east-
+ london-e15/
+URL:https://www.eventbrite.co.uk/e/breathing-with-brothers-east-london-e15-
+ tickets-2004776788341
+END:VEVENT
+END:VCALENDAR

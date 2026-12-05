@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b11a809cd393cfc344efffd@psyconnect.london
+DTSTAMP:20261205T232405Z
+DTSTART:20261213T123000Z
+DTEND:20261213T143000Z
+SUMMARY:A Gift to Our Community: Kundalini & Yin Yoga\, Gong & Mantra ~Boun
+ tiful Beings~ Turns One! * A complimentary gathering in celebration of our
+  first year
+LOCATION:ARC Collective - Coffee\, Community\, Wellness\, Saint Paul Street
+ \, London\, UK
+DESCRIPTION:A free first-anniversary afternoon of Kundalini and Yin yoga\, 
+ gong and mantra in Islington\, with props provided and a shared meal after
+ .\n\nTickets & details: https://dandelion.events/events/6b11a809cd393cfc34
+ 4efffd?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: 
+ https://psyconnect.london/e/a-gift-to-our-community-kundalini-yin-yoga-gon
+ g-mantra-bountiful-beings/
+URL:https://dandelion.events/events/6b11a809cd393cfc344efffd
+END:VEVENT
+END:VCALENDAR

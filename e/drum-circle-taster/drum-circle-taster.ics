@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-5b258e74-377e-4c08-b36d-3f33e4311a44-2027-01-07@psyconnect
+ .london
+DTSTAMP:20261205T232405Z
+DTSTART:20270107T193000Z
+DTEND:20270107T210000Z
+SUMMARY:Drum Circle Taster
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Try djembe with Kay Smith\, who has played for 15 years\, and f
+ eel the bass\, tone and slap of African drumming before committing to a co
+ urse.\n\nTickets & details: https://www.tickettailor.com/events/thestudyso
+ ciety/2540578?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCo
+ nnect: https://psyconnect.london/e/drum-circle-taster/
+URL:https://www.tickettailor.com/events/thestudysociety/2540578
+END:VEVENT
+END:VCALENDAR

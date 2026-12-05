@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005462083076@psyconnect.london
+DTSTAMP:20261205T232406Z
+DTSTART:20270322T190000Z
+DTEND:20270322T203000Z
+SUMMARY:Beyond forgetting: How dementia changes the conscious mind
+LOCATION:The Royal Institution\, 21 Albemarle Street\, London\, W1S 4BS
+DESCRIPTION:Neuroscientist Daniel Bor asks what dementia reveals about the 
+ nature of consciousness itself\, at the Royal Institution.\n\nTickets & de
+ tails: https://www.eventbrite.co.uk/e/beyond-forgetting-how-dementia-chang
+ es-the-conscious-mind-tickets-2005462083076?utm_source=psyconnect.london&u
+ tm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/beyond-fo
+ rgetting-how-dementia-changes-the-conscious-mind/
+URL:https://www.eventbrite.co.uk/e/beyond-forgetting-how-dementia-changes-t
+ he-conscious-mind-tickets-2005462083076
+END:VEVENT
+END:VCALENDAR
