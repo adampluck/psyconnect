@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b1b109c6477a564438fc966@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261216T184500Z
+DTEND:20261216T213000Z
+SUMMARY:Men's Circle: What We Celebrate
+LOCATION:OMUK\, Studio 1\, Pakenham Street\, London\, UK
+DESCRIPTION:An end-of-year men's circle where stories\, laughter and ritual
+  turn the small victories of the year into something worth celebrating tog
+ ethe\n\nTickets & details: https://dandelion.events/events/6b1b109c6477a56
+ 4438fc966?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnec
+ t: https://psyconnect.london/e/men-s-circle-what-we-celebrate/
+URL:https://dandelion.events/events/6b1b109c6477a564438fc966
+END:VEVENT
+END:VCALENDAR

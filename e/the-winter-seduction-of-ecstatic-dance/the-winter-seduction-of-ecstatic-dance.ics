@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-67d537ba-7cb4-4ad6-8da7-004fb99a76b6@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:The Winter Seduction of Ecstatic Dance
+LOCATION:W10\, GB
+DESCRIPTION:Women-only ecstatic dance\, DJ-curated and wordless\, to find t
+ he seductress in you.\n\nTickets & details: https://soullinkhub.com/event/
+ 67d537ba-7cb4-4ad6-8da7-004fb99a76b6?utm_source=psyconnect.london&utm_medi
+ um=referral\n\nOn PsyConnect: https://psyconnect.london/e/the-winter-seduc
+ tion-of-ecstatic-dance/
+URL:https://soullinkhub.com/event/67d537ba-7cb4-4ad6-8da7-004fb99a76b6
+END:VEVENT
+END:VCALENDAR

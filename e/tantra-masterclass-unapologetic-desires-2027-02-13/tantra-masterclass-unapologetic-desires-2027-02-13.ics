@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006253949570@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270213T140000Z
+DTEND:20270213T170000Z
+SUMMARY:Tantra Masterclass: Unapologetic Desires
+LOCATION:OMNOM Islington\, 116N Upper Street\, London\, N1 1QP
+DESCRIPTION:Demystify tantra with the London School of Tantra and leave won
+ dering why everyone isn't exploring intimacy this way.\n\nTickets & detail
+ s: https://www.eventbrite.co.uk/e/tantra-masterclass-unapologetic-desires-
+ tickets-2006253949570?utm_source=psyconnect.london&utm_medium=referral\n\n
+ On PsyConnect: https://psyconnect.london/e/tantra-masterclass-unapologetic
+ -desires-2027-02-13/
+URL:https://www.eventbrite.co.uk/e/tantra-masterclass-unapologetic-desires-
+ tickets-2006253949570
+END:VEVENT
+END:VCALENDAR

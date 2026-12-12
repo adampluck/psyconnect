@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2004903387001@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270226T192000Z
+DTEND:20270226T204500Z
+SUMMARY:Discourse: Rare disease diagnosis in the age of big data (Theatre)
+LOCATION:The Royal Institution of Great Britain\, 21 Albemarle Street\, Lon
+ don\, W1S 4BS
+DESCRIPTION:Nicola Whiffin reveals how just 145 letters of DNA hid a diagno
+ sis from over 100\,000 families\, and where rare disease diagnosis goes ne
+ xt.\n\nTickets & details: https://www.eventbrite.co.uk/e/discourse-rare-di
+ sease-diagnosis-in-the-age-of-big-data-theatre-tickets-2004903387001?utm_s
+ ource=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyc
+ onnect.london/e/discourse-rare-disease-diagnosis-in-the-age-of-big-data-th
+ eatre/
+URL:https://www.eventbrite.co.uk/e/discourse-rare-disease-diagnosis-in-the-
+ age-of-big-data-theatre-tickets-2004903387001
+END:VEVENT
+END:VCALENDAR

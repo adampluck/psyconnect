@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006253728910@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270213T110000Z
+DTEND:20270213T130000Z
+SUMMARY:Tantra Fundamentals
+LOCATION:OMNOM Islington\, 116N Upper Street\, London\, N1 1QP
+DESCRIPTION:A Tantra Fundamentals series from the London School of Tantra\,
+  aiming to deepen your connection with yourself and others.\n\nTickets & d
+ etails: https://www.eventbrite.co.uk/e/tantra-fundamentals-tickets-2006253
+ 728910?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: 
+ https://psyconnect.london/e/tantra-fundamentals-2027-02-13/
+URL:https://www.eventbrite.co.uk/e/tantra-fundamentals-tickets-200625372891
+ 0
+END:VEVENT
+END:VCALENDAR

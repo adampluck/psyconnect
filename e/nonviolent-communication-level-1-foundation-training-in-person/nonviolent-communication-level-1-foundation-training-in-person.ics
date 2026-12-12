@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b1949ad17e39f856b2e0d53@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270313T100000Z
+DTEND:20270314T171500Z
+SUMMARY:Nonviolent Communication - Level 1 - Foundation Training - In Perso
+ n
+LOCATION:73-81 Southwark Bridge Rd\, London\, SE1 0NQ\, UK
+DESCRIPTION:Learn to hear what's really being said\, with NVC trainer Pauli
+ ne Doohan\, over two experiential days.\n\nTickets & details: https://dand
+ elion.events/events/6b1949ad17e39f856b2e0d53?utm_source=psyconnect.london&
+ utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/nonviole
+ nt-communication-level-1-foundation-training-in-person/
+URL:https://dandelion.events/events/6b1949ad17e39f856b2e0d53
+END:VEVENT
+END:VCALENDAR

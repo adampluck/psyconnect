@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-1f2ee4cf-8436-4346-9890-a27a119638f9@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270219T193000Z
+DTEND:20270219T213000Z
+SUMMARY:5Rhythms Dance – Dance Kew
+LOCATION:Kew Community Centre\, TW9 2AJ
+DESCRIPTION:Ruth Hirst leads a Friday night 5Rhythms wave in Kew\, where th
+ ere are no steps to learn and no way to get it wrong.\n\nTickets & details
+ : https://soullinkhub.com/event/1f2ee4cf-8436-4346-9890-a27a119638f9?utm_s
+ ource=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyc
+ onnect.london/e/5rhythms-dance-dance-kew-2027-02-19/
+URL:https://soullinkhub.com/event/1f2ee4cf-8436-4346-9890-a27a119638f9
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b142aa120ad070503a6df94@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270116T103000Z
+DTEND:20270116T123000Z
+SUMMARY:Free monthly circle: The Space In Between - Men and Women in Circle
+LOCATION:Plot 9\, Restell Cl\, London\, UK
+DESCRIPTION:A monthly fire circle where men and women finally sit facing ea
+ ch other\, listening without blame\, debate or fixing.\n\nTickets & detail
+ s: https://dandelion.events/events/6b142aa120ad070503a6df94?utm_source=psy
+ connect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.lo
+ ndon/e/free-monthly-circle-the-space-in-between-men-and-women-in-circle/
+URL:https://dandelion.events/events/6b142aa120ad070503a6df94
+END:VEVENT
+END:VCALENDAR

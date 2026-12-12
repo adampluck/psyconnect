@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-c8360732-d544-42a9-b875-a22fa7dd7f58@psyconnect.london
+DTSTAMP:20261212T133814Z
+DTSTART:20261213T140000Z
+DTEND:20261213T183000Z
+SUMMARY:Primal Play London - Live Music End of Year Special
+LOCATION:Here + Now Centre (formerly Soma H0me) Studio 2\, 231 Stoke Newing
+ ton Church St
+DESCRIPTION:Seven minutes face to face on a mat\, moving in sync with a str
+ anger while Oliver Sandham's live soundscapes carry the room.\n\nTickets &
+  details: https://soullinkhub.com/event/c8360732-d544-42a9-b875-a22fa7dd7f
+ 58?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: http
+ s://psyconnect.london/e/primal-play-london-live-music-end-of-year-special/
+URL:https://soullinkhub.com/event/c8360732-d544-42a9-b875-a22fa7dd7f58
+END:VEVENT
+END:VCALENDAR

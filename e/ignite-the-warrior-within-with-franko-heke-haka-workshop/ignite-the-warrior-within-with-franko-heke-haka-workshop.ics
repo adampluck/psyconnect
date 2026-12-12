@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b1805ecbaacfdc2be357363@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270214T134500Z
+DTEND:20270214T160000Z
+SUMMARY:Ignite the Warrior Within with Franko Heke | Haka Workshop
+LOCATION:AndSoul Sanctuary Sauna and Wellness Studio\, Cheshire Street\, Lo
+ ndon\, UK
+DESCRIPTION:Franko Heke teaches you to learn and raise a haka with a group\
+ , joining breath\, voice and movement.\n\nTickets & details: https://dande
+ lion.events/events/6b1805ecbaacfdc2be357363?utm_source=psyconnect.london&u
+ tm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/ignite-th
+ e-warrior-within-with-franko-heke-haka-workshop/
+URL:https://dandelion.events/events/6b1805ecbaacfdc2be357363
+END:VEVENT
+END:VCALENDAR

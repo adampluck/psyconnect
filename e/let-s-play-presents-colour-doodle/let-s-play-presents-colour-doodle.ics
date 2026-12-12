@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-RnntiSYysCB1Z4B@psyconnect.london
+DTSTAMP:20261212T133814Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:Let’s Play presents COLOUR + DOODLE
+LOCATION:Mason & Fifth\, Westbourne Park\, Mason & Fifth\, Westbourne Park\
+ , 11 Woodfield Rd\, London W9 2BA\, UK
+DESCRIPTION:Pens out\, phones down: an afternoon of doodling and colouring 
+ with Vanessa Brown's Let's Play\, no talent required.\n\nTickets & details
+ : https://luma.com/tpccdm3d?utm_source=psyconnect.london&utm_medium=referr
+ al\n\nOn PsyConnect: https://psyconnect.london/e/let-s-play-presents-colou
+ r-doodle/
+URL:https://luma.com/tpccdm3d
+END:VEVENT
+END:VCALENDAR

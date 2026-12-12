@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-db8bdf4e-8c69-43bd-a7b9-0e9e43fb9b86-2027-01-08@psyconnect
+ .london
+DTSTAMP:20261212T133815Z
+DTSTART:20270108T200000Z
+DTEND:20270108T211500Z
+SUMMARY:Whirling Dervish Mukabele
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Witness Mevlevi whirling at Colet House\, a 13th-century Rumi c
+ eremony of inner stillness and an opening heart.\n\nTickets & details: htt
+ ps://www.studysociety.org/whats-on/?utm_source=psyconnect.london&utm_mediu
+ m=referral\n\nOn PsyConnect: https://psyconnect.london/e/whirling-dervish-
+ mukabele/
+URL:https://www.studysociety.org/whats-on/
+END:VEVENT
+END:VCALENDAR

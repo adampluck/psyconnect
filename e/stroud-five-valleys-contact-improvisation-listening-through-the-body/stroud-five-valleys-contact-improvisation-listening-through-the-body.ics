@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-a0760771-290a-40a1-8353-aace3dbd2ddf@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270116T140000Z
+DTEND:20270116T213000Z
+SUMMARY:Stroud Five Valleys Contact Improvisation — Listening Through the
+  Body
+LOCATION:Maypole Hall\, Stratford Road\, Paganhill\, Stroud GL5 4AN
+DESCRIPTION:Two afternoon bodywork workshops lead into a Contact Improvisat
+ ion jam with live cello in Stroud\, open to newcomers.\n\nTickets & detail
+ s: https://soullinkhub.com/event/a0760771-290a-40a1-8353-aace3dbd2ddf?utm_
+ source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psy
+ connect.london/e/stroud-five-valleys-contact-improvisation-listening-throu
+ gh-the-body/
+URL:https://soullinkhub.com/event/a0760771-290a-40a1-8353-aace3dbd2ddf
+END:VEVENT
+END:VCALENDAR

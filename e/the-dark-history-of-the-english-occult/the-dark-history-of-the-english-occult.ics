@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006248694853@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270223T190000Z
+DTEND:20270223T213000Z
+SUMMARY:The Dark History of the English Occult
+LOCATION:The Blues Kitchen Brixton\, 40 Acre Lane\, London\, SW2 5SP
+DESCRIPTION:Trace England's hidden lineage of magic\, ghosts and the supern
+ atural\, and learn why those old beliefs still haunt us today.\n\nTickets 
+ & details: https://www.eventbrite.co.uk/e/the-dark-history-of-the-english-
+ occult-tickets-2006248694853?utm_source=psyconnect.london&utm_medium=refer
+ ral\n\nOn PsyConnect: https://psyconnect.london/e/the-dark-history-of-the-
+ english-occult/
+URL:https://www.eventbrite.co.uk/e/the-dark-history-of-the-english-occult-t
+ ickets-2006248694853
+END:VEVENT
+END:VCALENDAR

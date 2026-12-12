@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meetup-event_317772885-meetup.com@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270118T185000Z
+DTEND:20270118T210000Z
+SUMMARY:Plato: 'Noble Lie' or 'Magnificent Myth'? - Philosophy Cafe
+LOCATION:London\, UK
+DESCRIPTION:Is Plato's 'noble lie' a deception or a myth that shows how rel
+ igious belief holds a society together? Bring a question and find out.\n\n
+ Tickets & details: https://www.meetup.com/the-philosophy-cafe-london/event
+ s/317772885/?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCon
+ nect: https://psyconnect.london/e/plato-noble-lie-or-magnificent-myth-phil
+ osophy-cafe/
+URL:https://www.meetup.com/the-philosophy-cafe-london/events/317772885/
+END:VEVENT
+END:VCALENDAR

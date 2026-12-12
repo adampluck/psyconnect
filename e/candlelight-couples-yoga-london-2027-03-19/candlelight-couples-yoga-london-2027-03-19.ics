@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b1bd938a3def9e7bb6b2806@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270319T190000Z
+DTEND:20270319T210000Z
+SUMMARY:Candlelight Couples Yoga ~ London
+LOCATION:Tara Yoga Centre\, 25-31 Ironmonger Row\, London EC1V 3QW\, UK
+DESCRIPTION:Partner yoga by candlelight at Tara Yoga Centre\, where two peo
+ ple tune into each other through shared postures and heart-connection exer
+ cise\n\nTickets & details: https://dandelion.events/events/6b1bd938a3def9e
+ 7bb6b2806?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnec
+ t: https://psyconnect.london/e/candlelight-couples-yoga-london-2027-03-19/
+URL:https://dandelion.events/events/6b1bd938a3def9e7bb6b2806
+END:VEVENT
+END:VCALENDAR

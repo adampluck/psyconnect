@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b05c09ca22621f0ed48c8a3@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261220T140000Z
+DTEND:20261221T000100Z
+SUMMARY:Fountayne · Fire Society · Yuletide Solstice
+LOCATION:Tottenham\, London\, UK
+DESCRIPTION:Sing\, tell a story\, and welcome the new year by the fire with
+  a Cailleach-facing Winter Solstice ceremony in Tottenham.\n\nTickets & de
+ tails: https://dandelion.events/events/6b05c09ca22621f0ed48c8a3?utm_source
+ =psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnec
+ t.london/e/fountayne-fire-society-yuletide-solstice/
+URL:https://dandelion.events/events/6b05c09ca22621f0ed48c8a3
+END:VEVENT
+END:VCALENDAR

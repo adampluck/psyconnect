@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-JtLxYQBE5RCwFuk@psyconnect.london
+DTSTAMP:20261212T133814Z
+DTSTART:20261215T180000Z
+DTEND:20261215T210000Z
+SUMMARY:Hurdling presents: A Toast to Everything We Got Over in 2026
+LOCATION:London\, United Kingdom
+DESCRIPTION:A New Year's toast with Emily Ash Powell of Hurdling\, for ever
+ yone who cleared\, dodged or is still facing a few hurdles in 2026.\n\nTic
+ kets & details: https://luma.com/ddposqvf?utm_source=psyconnect.london&utm
+ _medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/hurdling-pr
+ esents-a-toast-to-everything-we-got-over-in-2026/
+URL:https://luma.com/ddposqvf
+END:VEVENT
+END:VCALENDAR

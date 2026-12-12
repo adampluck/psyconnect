@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b17e79bd22a4bacd266aac7@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270214T170000Z
+DTEND:20270214T213000Z
+SUMMARY:The Ceremony of Aroha With Franko Heke
+LOCATION:AndSoul Sanctuary Sauna and Wellness Studio\, Cheshire Street\, Lo
+ ndon\, UK
+DESCRIPTION:Franko Heke leads a Valentine's ceremony of Māori karakia\, ki
+ rtan and ecstatic mantra dance to open your heart\, partner or not.\n\nTic
+ kets & details: https://dandelion.events/events/6b17e79bd22a4bacd266aac7?u
+ tm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://
+ psyconnect.london/e/the-ceremony-of-aroha-with-franko-heke/
+URL:https://dandelion.events/events/6b17e79bd22a4bacd266aac7
+END:VEVENT
+END:VCALENDAR

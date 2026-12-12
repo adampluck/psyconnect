@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006515004392@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270222T180000Z
+DTEND:20270222T193000Z
+SUMMARY:Talks in the Pub: The Psychology of Sleep Paralysis
+LOCATION:The Star By Liverpool Street\, 94 Middlesex Street\, London\, E1 7
+ EZ
+DESCRIPTION:A pub talk unpacking why your body can freeze while your mind i
+ s awake\, from the team behind Seed Talks.\n\nTickets & details: https://w
+ ww.eventbrite.co.uk/e/talks-in-the-pub-the-psychology-of-sleep-paralysis-t
+ ickets-2006515004392?utm_source=psyconnect.london&utm_medium=referral\n\nO
+ n PsyConnect: https://psyconnect.london/e/talks-in-the-pub-the-psychology-
+ of-sleep-paralysis/
+URL:https://www.eventbrite.co.uk/e/talks-in-the-pub-the-psychology-of-sleep
+ -paralysis-tickets-2006515004392
+END:VEVENT
+END:VCALENDAR

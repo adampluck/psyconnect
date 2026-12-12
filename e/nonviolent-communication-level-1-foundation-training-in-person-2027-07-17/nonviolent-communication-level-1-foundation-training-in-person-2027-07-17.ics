@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b194cc117e39f856b2e17a3@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270717T090000Z
+DTEND:20270718T161500Z
+SUMMARY:Nonviolent Communication - Level 1 - Foundation Training - In Perso
+ n
+LOCATION:73-81 Southwark Bridge Rd\, London\, SE1 0NQ\, UK
+DESCRIPTION:Two days with NVC-certified trainer Pauline Doohan to hear what
+ 's really being said\, in yourself and others\, and find ways through conf
+ lict.\n\nTickets & details: https://dandelion.events/events/6b194cc117e39f
+ 856b2e17a3?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConne
+ ct: https://psyconnect.london/e/nonviolent-communication-level-1-foundatio
+ n-training-in-person-2027-07-17/
+URL:https://dandelion.events/events/6b194cc117e39f856b2e17a3
+END:VEVENT
+END:VCALENDAR

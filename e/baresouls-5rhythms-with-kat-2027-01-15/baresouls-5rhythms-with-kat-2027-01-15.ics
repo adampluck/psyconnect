@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-5b9e1353-b124-496b-9a34-3124b5af0c81@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270115T193000Z
+DTEND:20270115T213000Z
+SUMMARY:BareSouls 5Rhythms® with Kat
+LOCATION:Haverstock school 24 Haverstock Hill\, Chalk Farm / Camden\, NW3 2
+ BQ
+DESCRIPTION:Kat leads a 5Rhythms® wave\, moving through Flow\, Staccato\, 
+ Chaos\, Lyrical and Stillness\, no experience needed.\n\nTickets & details
+ : https://soullinkhub.com/event/5b9e1353-b124-496b-9a34-3124b5af0c81?utm_s
+ ource=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyc
+ onnect.london/e/baresouls-5rhythms-with-kat-2027-01-15/
+URL:https://soullinkhub.com/event/5b9e1353-b124-496b-9a34-3124b5af0c81
+END:VEVENT
+END:VCALENDAR

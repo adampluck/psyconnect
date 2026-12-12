@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-31148c27-9a02-49ee-b76e-d80d1b3a59cc@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270102T183000Z
+DTEND:20270102T213000Z
+SUMMARY:5Rhythms Deep Dive with Flow
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Three hours of 5Rhythms moving through Gabrielle Roth's wave\, 
+ from slow flow to stillness\, with no dance experience needed.\n\nTickets 
+ & details: https://www.tickettailor.com/events/thestudysociety/1974276?utm
+ _source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://ps
+ yconnect.london/e/5rhythms-deep-dive-with-flow/
+URL:https://www.tickettailor.com/events/thestudysociety/1974276
+END:VEVENT
+END:VCALENDAR

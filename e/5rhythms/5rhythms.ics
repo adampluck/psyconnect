@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-f302454e-7e7c-4e45-93fa-1b2e757d992c@psyconnect.london
+DTSTAMP:20261212T133814Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:5Rhythms
+LOCATION:Phoenix Yoga\, 230 Upper Richmond Road (SW15 6TG)
+DESCRIPTION:Follow what moves through you in a 5Rhythms dance gathering in 
+ Putney\, no steps to learn\, just Flowing to Stillness.\n\nTickets & detai
+ ls: https://soullinkhub.com/event/f302454e-7e7c-4e45-93fa-1b2e757d992c?utm
+ _source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://ps
+ yconnect.london/e/5rhythms/
+URL:https://soullinkhub.com/event/f302454e-7e7c-4e45-93fa-1b2e757d992c
+END:VEVENT
+END:VCALENDAR

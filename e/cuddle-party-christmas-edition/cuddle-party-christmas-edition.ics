@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006085881875@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261220T170000Z
+DTEND:20261220T200000Z
+SUMMARY:Cuddle Party - Christmas Edition
+LOCATION:Convent Gardens\, Convent Gardens\, London\, W5 4UT
+DESCRIPTION:A Christmas cuddle party where consent-led safe touch and share
+ d hugs offer a warm antidote to the festive season's loneliness.\n\nTicket
+ s & details: https://www.eventbrite.co.uk/e/cuddle-party-christmas-edition
+ -tickets-2006085881875?utm_source=psyconnect.london&utm_medium=referral\n\
+ nOn PsyConnect: https://psyconnect.london/e/cuddle-party-christmas-edition
+ /
+URL:https://www.eventbrite.co.uk/e/cuddle-party-christmas-edition-tickets-2
+ 006085881875
+END:VEVENT
+END:VCALENDAR

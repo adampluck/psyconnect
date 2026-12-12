@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005627280185@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261219T163000Z
+DTEND:20261219T203000Z
+SUMMARY:Seasonal Songs of Light & Love
+LOCATION:School of Sufi Teaching\, 253 Globe Road\, London\, E2 0JD
+DESCRIPTION:Sing seasonal songs from many faith traditions together in the 
+ intimate hall of the School of Sufi Teaching.\n\nTickets & details: https:
+ //www.eventbrite.co.uk/e/seasonal-songs-of-light-love-tickets-200562728018
+ 5?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https
+ ://psyconnect.london/e/seasonal-songs-of-light-love/
+URL:https://www.eventbrite.co.uk/e/seasonal-songs-of-light-love-tickets-200
+ 5627280185
+END:VEVENT
+END:VCALENDAR

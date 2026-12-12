@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b128e52a717187285dedb1d@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270123T103000Z
+DTEND:20270124T163000Z
+SUMMARY:We are nature - mindfulness\, somatics\, permaculture
+LOCATION:Paper Garden\, Teredo Street\, London\, UK
+DESCRIPTION:A two-day retreat where meditation\, playful movement and guide
+ d dialogue bring you back into your body and the more-than-human world.\n\
+ nTickets & details: https://dandelion.events/events/6b128e52a717187285dedb
+ 1d?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: http
+ s://psyconnect.london/e/we-are-nature-mindfulness-somatics-permaculture/
+URL:https://dandelion.events/events/6b128e52a717187285dedb1d
+END:VEVENT
+END:VCALENDAR

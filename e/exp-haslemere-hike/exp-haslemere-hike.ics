@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-OlIGOIFnem6SFE1@psyconnect.london
+DTSTAMP:20261212T133814Z
+DTSTART:20261213T080000Z
+DTEND:20261213T164400Z
+SUMMARY:EXP: Haslemere Hike
+LOCATION:London\, United Kingdom
+DESCRIPTION:A 10.9 km circular hike through the Surrey hills from Haslemere
+ \, closing out the year with a group train day from Waterloo.\n\nTickets &
+  details: https://luma.com/c5njaex5?utm_source=psyconnect.london&utm_mediu
+ m=referral\n\nOn PsyConnect: https://psyconnect.london/e/exp-haslemere-hik
+ e/
+URL:https://luma.com/c5njaex5
+END:VEVENT
+END:VCALENDAR

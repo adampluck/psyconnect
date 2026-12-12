@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006254137131@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270214T140000Z
+DTEND:20270214T170000Z
+SUMMARY:Tantric Lover Masterclass
+LOCATION:OMNOM Islington\, 116N Upper Street\, London\, N1 1QP
+DESCRIPTION:Learn tantric approaches to intimacy with The London School of 
+ Tantra\, a hands-on masterclass in Islington.\n\nTickets & details: https:
+ //www.eventbrite.co.uk/e/tantric-lover-masterclass-tickets-2006254137131?u
+ tm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://
+ psyconnect.london/e/tantric-lover-masterclass/
+URL:https://www.eventbrite.co.uk/e/tantric-lover-masterclass-tickets-200625
+ 4137131
+END:VEVENT
+END:VCALENDAR

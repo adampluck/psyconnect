@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-m35s190b-2027-01-11@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270111T200000Z
+DTEND:20270111T220000Z
+SUMMARY:The Movements
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Gurdjieff's sacred movements\, taught unchanged since the 1930s
+ \, danced free at Colet House.\n\nTickets & details: https://www.studysoci
+ ety.org/whats-on/?utm_source=psyconnect.london&utm_medium=referral\n\nOn P
+ syConnect: https://psyconnect.london/e/the-movements-2027-01-11/
+URL:https://www.studysociety.org/whats-on/
+END:VEVENT
+END:VCALENDAR

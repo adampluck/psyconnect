@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6ab6499bcfeea1dc1d024cfd@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270306T110000Z
+DTEND:20270306T193000Z
+SUMMARY:Tantric Sisterhood | A Women's-Only Full-Day Tantra Workshop | 6th 
+ March
+LOCATION:Roots And Wings Studio\, Kentish Town Road\, London\, UK
+DESCRIPTION:Explore tantric sensuality and deep sisterhood in a women-only 
+ container with Ellinor Madeland.\n\nTickets & details: https://dandelion.e
+ vents/events/6ab6499bcfeea1dc1d024cfd?utm_source=psyconnect.london&utm_med
+ ium=referral\n\nOn PsyConnect: https://psyconnect.london/e/tantric-sisterh
+ ood-a-women-s-only-full-day-tantra-workshop-6th-march/
+URL:https://dandelion.events/events/6ab6499bcfeea1dc1d024cfd
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005704722818@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270131T140000Z
+DTEND:20270131T170000Z
+SUMMARY:Tantra Masterclass: Soul Dripping Devotion
+LOCATION:Roots And Wings Studio\, 49 Kentish Town Road\, London\, NW1 8NX
+DESCRIPTION:Learn tantric practices for soulful intimacy with yourself and 
+ others\, led by the London School of Tantra at Roots And Wings Studio.\n\n
+ Tickets & details: https://www.eventbrite.co.uk/e/tantra-masterclass-soul-
+ dripping-devotion-tickets-2005704722818?utm_source=psyconnect.london&utm_m
+ edium=referral\n\nOn PsyConnect: https://psyconnect.london/e/tantra-master
+ class-soul-dripping-devotion/
+URL:https://www.eventbrite.co.uk/e/tantra-masterclass-soul-dripping-devotio
+ n-tickets-2005704722818
+END:VEVENT
+END:VCALENDAR

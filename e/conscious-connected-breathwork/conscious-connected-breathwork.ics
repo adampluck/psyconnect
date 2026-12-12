@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b0eab0623c023b727d31765@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261219T110000Z
+DTEND:20261219T123000Z
+SUMMARY:Conscious Connected Breathwork
+LOCATION:Church House\, 2 Wood St\, Chipping Barnet\, Barnet EN5 4BW\, UK
+DESCRIPTION:Angela guides you through conscious connected breathwork to rel
+ ease stress and find calm in a safe\, supportive Barnet space.\n\nTickets 
+ & details: https://dandelion.events/events/6b0eab0623c023b727d31765?utm_so
+ urce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyco
+ nnect.london/e/conscious-connected-breathwork/
+URL:https://dandelion.events/events/6b0eab0623c023b727d31765
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006122199502@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270104T190000Z
+DTEND:20270104T210000Z
+SUMMARY:Circling drop in evening
+LOCATION:London SE1\, elephant and castle\, London\, SE1
+DESCRIPTION:Robyn Wilford opens a drop-in circling evening in SE1\, where c
+ onversation and presence replace small talk for one night.\n\nTickets & de
+ tails: https://www.eventbrite.co.uk/e/circling-drop-in-evening-tickets-200
+ 6122163394?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConne
+ ct: https://psyconnect.london/e/circling-drop-in-evening/
+URL:https://www.eventbrite.co.uk/e/circling-drop-in-evening-tickets-2006122
+ 163394
+END:VEVENT
+END:VCALENDAR

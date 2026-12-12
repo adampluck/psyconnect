@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-b6733711-f73d-4f06-beea-f0e4243636f0@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270409T183000Z
+DTEND:20270409T203000Z
+SUMMARY:5Rhythms Dance – Dance Kew
+LOCATION:Kew Community Centre\, TW9 2AJ
+DESCRIPTION:Shake off the week with a Friday 5Rhythms session in Kew\, wher
+ e no steps are needed and no way to move is wrong.\n\nTickets & details: h
+ ttps://soullinkhub.com/event/b6733711-f73d-4f06-beea-f0e4243636f0?utm_sour
+ ce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconn
+ ect.london/e/5rhythms-dance-dance-kew-2027-04-09/
+URL:https://soullinkhub.com/event/b6733711-f73d-4f06-beea-f0e4243636f0
+END:VEVENT
+END:VCALENDAR

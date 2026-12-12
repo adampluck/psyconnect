@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:consciouscafe-9919@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270125T183000Z
+DTEND:20270125T204500Z
+SUMMARY:Hampstead & Highgate: January 2027 Meeting
+LOCATION:Lauderdale House\, N6 5HG\, Waterlow Park\, Highgate Hill\, London
+ \, N6 5HG
+DESCRIPTION:A facilitated circle over tea and biscuits in Lauderdale House\
+ , asking what success really means\, with no gurus in the room.\n\nTickets
+  & details: https://consciouscafe.org/event/hampstead-highgate-january-202
+ 7-meeting/?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConne
+ ct: https://psyconnect.london/e/hampstead-highgate-january-2027-meeting/
+URL:https://consciouscafe.org/event/hampstead-highgate-january-2027-meeting
+ /
+END:VEVENT
+END:VCALENDAR

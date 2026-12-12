@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005858089542@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270309T181500Z
+DTEND:20270309T203000Z
+SUMMARY:Dopamine\, Distraction & The Brain
+LOCATION:Genesis Cinema\, 93-95 Mile End Road\, London\, E1 4UJ
+DESCRIPTION:Neuroscientist Nicole Vignola unpacks why attention drains us a
+ nd how to get it back\, followed by open Q&A.\n\nTickets & details: https:
+ //www.eventbrite.co.uk/e/dopamine-distraction-the-brain-tickets-2005858089
+ 542?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: htt
+ ps://psyconnect.london/e/dopamine-distraction-the-brain/
+URL:https://www.eventbrite.co.uk/e/dopamine-distraction-the-brain-tickets-2
+ 005858089542
+END:VEVENT
+END:VCALENDAR

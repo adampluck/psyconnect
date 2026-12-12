@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b16cb2e279a5b9bc520cd45@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261217T190000Z
+DTEND:20270729T203000Z
+SUMMARY:Song Circle Meditation – Thursday series
+LOCATION:50 Lamb Lane\, London E8 3PJ\, United Kingdom
+DESCRIPTION:Rafie Faruq leads candlelit mantras and freeform sound in Londo
+ n Fields\, no singing experience needed.\n\nTickets & details: https://dan
+ delion.events/events/6b16cb2e279a5b9bc520cd45?utm_source=psyconnect.london
+ &utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/song-ci
+ rcle-meditation-thursday-series/
+URL:https://dandelion.events/events/6b16cb2e279a5b9bc520cd45
+END:VEVENT
+END:VCALENDAR

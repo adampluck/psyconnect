@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meetup-event_317774869-meetup.com@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270129T185000Z
+DTEND:20270129T210000Z
+SUMMARY:Free Friday Philosophy: Desire
+LOCATION:London\, UK
+DESCRIPTION:Ask what you really want and what it wants from you\, then vote
+  on the questions the room tackles together over a free Friday evening.\n\
+ nTickets & details: https://www.meetup.com/the-philosophy-cafe-london/even
+ ts/317774869/?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCo
+ nnect: https://psyconnect.london/e/free-friday-philosophy-desire/
+URL:https://www.meetup.com/the-philosophy-cafe-london/events/317774869/
+END:VEVENT
+END:VCALENDAR

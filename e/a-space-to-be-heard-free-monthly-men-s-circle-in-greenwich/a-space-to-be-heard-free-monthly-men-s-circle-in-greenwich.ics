@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b142b2e20ad070503a6e1df@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+SUMMARY:A Space to be heard: Free Monthly Men's Circle in Greenwich
+LOCATION:Plot 9\, Restell Cl\, London\, UK
+DESCRIPTION:A monthly\, free circle around a fire in Maze Hill where men sp
+ eak honestly and are heard\, with no advice and no fixing.\n\nTickets & de
+ tails: https://dandelion.events/events/6b142b2e20ad070503a6e1df?utm_source
+ =psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnec
+ t.london/e/a-space-to-be-heard-free-monthly-men-s-circle-in-greenwich/
+URL:https://dandelion.events/events/6b142b2e20ad070503a6e1df
+END:VEVENT
+END:VCALENDAR

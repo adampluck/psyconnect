@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b1696c9ad0679ad0d99a0fa@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270122T180000Z
+DTEND:20270122T200000Z
+SUMMARY:Heart Circle - a place to pause\, reconnect & explore what it means
+  to be alive in these changing times
+LOCATION:Paper Garden\, Teredo Street\, London\, UK
+DESCRIPTION:Slow down with Ariyanandā and Michel in a heart circle that bl
+ ends meditation\, somatics and shared inquiry into how we feel alive now.\
+ n\nTickets & details: https://dandelion.events/events/6b1696c9ad0679ad0d99
+ a0fa?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: ht
+ tps://psyconnect.london/e/heart-circle-a-place-to-pause-reconnect-explore-
+ what-it-means-to-be-aliv/
+URL:https://dandelion.events/events/6b1696c9ad0679ad0d99a0fa
+END:VEVENT
+END:VCALENDAR

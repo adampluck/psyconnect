@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005590464067@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270107T193000Z
+DTEND:20270107T211500Z
+SUMMARY:Floating Sound Journey Gong Bath Meditation in Hammocks (EXTENDED s
+ essions)
+LOCATION:The Skylight Centre\, 49 Corsica Street (please arrive only 5 min 
+ before the start of the session as there is no waiting room\, thanks)\, Lo
+ ndon\, N5 1JT
+DESCRIPTION:Float in a hammock while gongs\, crystal bowls and live vocals 
+ wash over you in an extended sound bath.\n\nTickets & details: https://www
+ .eventbrite.co.uk/e/floating-sound-journey-gong-bath-meditation-in-hammock
+ s-extended-sessions-tickets-1059692642219?utm_source=psyconnect.london&utm
+ _medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/floating-so
+ und-journey-gong-bath-meditation-in-hammocks-extended-session/
+URL:https://www.eventbrite.co.uk/e/floating-sound-journey-gong-bath-meditat
+ ion-in-hammocks-extended-sessions-tickets-1059692642219
+END:VEVENT
+END:VCALENDAR

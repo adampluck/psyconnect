@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-e92e2158-0839-461a-89c3-d60fb3b4deb4@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261218T190000Z
+DTEND:20261218T213000Z
+SUMMARY:Heart of Darkness
+LOCATION:Old School Rooms\, 2a Powerscroft Rd\, Lower Clapton\, London E5 0
+ PU\, UK
+DESCRIPTION:A candlelit winter solstice ritual in Lower Clapton that invite
+ s you to meet your shadow and let old parts of yourself decompose.\n\nTick
+ ets & details: https://soullinkhub.com/event/e92e2158-0839-461a-89c3-d60fb
+ 3b4deb4?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect:
+  https://psyconnect.london/e/heart-of-darkness/
+URL:https://soullinkhub.com/event/e92e2158-0839-461a-89c3-d60fb3b4deb4
+END:VEVENT
+END:VCALENDAR

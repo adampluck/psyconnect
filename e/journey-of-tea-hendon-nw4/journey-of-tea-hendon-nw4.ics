@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b13f0250d5a1cfc8c556bde@psyconnect.london
+DTSTAMP:20261212T133814Z
+DTSTART:20261213T140000Z
+DTEND:20261213T173000Z
+SUMMARY:Journey of Tea - Hendon NW4
+LOCATION:42 Allington Road\, London NW4 3DE\, UK
+DESCRIPTION:Four strangers\, one table\, 20-year-old raw Pu-erh and chalk: 
+ a meditation with your eyes open that draws your afternoon.\n\nTickets & d
+ etails: https://dandelion.events/events/6b13f0250d5a1cfc8c556bde?utm_sourc
+ e=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconne
+ ct.london/e/journey-of-tea-hendon-nw4/
+URL:https://dandelion.events/events/6b13f0250d5a1cfc8c556bde
+END:VEVENT
+END:VCALENDAR

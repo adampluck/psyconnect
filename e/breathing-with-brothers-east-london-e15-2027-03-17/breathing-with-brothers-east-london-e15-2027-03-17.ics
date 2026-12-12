@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006374731833@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270317T190000Z
+DTEND:20270317T210000Z
+SUMMARY:Breathing with Brothers - East London (E15)
+LOCATION:E15\, Chant Square\, London\, E15
+DESCRIPTION:A men-only breathwork session in Stratford with facilitator Dir
+ k Plas\, to breathe deeper and feel more alongside other men.\n\nTickets &
+  details: https://www.eventbrite.co.uk/e/breathing-with-brothers-east-lond
+ on-e15-tickets-2006374731833?utm_source=psyconnect.london&utm_medium=refer
+ ral\n\nOn PsyConnect: https://psyconnect.london/e/breathing-with-brothers-
+ east-london-e15-2027-03-17/
+URL:https://www.eventbrite.co.uk/e/breathing-with-brothers-east-london-e15-
+ tickets-2006374731833
+END:VEVENT
+END:VCALENDAR

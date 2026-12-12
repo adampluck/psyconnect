@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005703101970@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270131T110000Z
+DTEND:20270131T130000Z
+SUMMARY:Tantra Fundamentals
+LOCATION:Roots And Wings Studio\, 49 Kentish Town Road\, London\, NW1 8NX
+DESCRIPTION:A structured introduction to Tantra from the London School of T
+ antra\, aimed at deeper connection with yourself and others.\n\nTickets & 
+ details: https://www.eventbrite.co.uk/e/tantra-fundamentals-tickets-200570
+ 3101970?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect:
+  https://psyconnect.london/e/tantra-fundamentals/
+URL:https://www.eventbrite.co.uk/e/tantra-fundamentals-tickets-200570310197
+ 0
+END:VEVENT
+END:VCALENDAR

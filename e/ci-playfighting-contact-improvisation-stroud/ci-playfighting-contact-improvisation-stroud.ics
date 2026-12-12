@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-b61b0716-772e-4afb-8534-9b56b0f32402@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270227T140000Z
+DTEND:20270227T190000Z
+SUMMARY:CI Playfighting & Contact Improvisation — Stroud
+LOCATION:Maypole Hall\, Stratford Road\, Paganhill\, Stroud GL5 4AN
+DESCRIPTION:Trade weight\, roll and fall with a partner in a Stroud hall\, 
+ learning to trust your body's instant responses over habit.\n\nTickets & d
+ etails: https://soullinkhub.com/event/b61b0716-772e-4afb-8534-9b56b0f32402
+ ?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https:
+ //psyconnect.london/e/ci-playfighting-contact-improvisation-stroud/
+URL:https://soullinkhub.com/event/b61b0716-772e-4afb-8534-9b56b0f32402
+END:VEVENT
+END:VCALENDAR

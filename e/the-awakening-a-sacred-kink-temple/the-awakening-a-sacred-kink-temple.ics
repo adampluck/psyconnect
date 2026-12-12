@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b1ab9428b7a07b170cc15af@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270130T140000Z
+DTEND:20270130T200000Z
+SUMMARY:The Awakening- A Sacred Kink Temple
+LOCATION:Anatomie Studio London\, Station Passage\, London\, UK
+DESCRIPTION:A sacred kink temple opening with ritual and guided practice\, 
+ exploring the edges between pleasure\, vulnerability\, control and surrend
+ er.\n\nTickets & details: https://dandelion.events/events/6b1ab9428b7a07b1
+ 70cc15af?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect
+ : https://psyconnect.london/e/the-awakening-a-sacred-kink-temple/
+URL:https://dandelion.events/events/6b1ab9428b7a07b170cc15af
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006520223001@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270222T190000Z
+DTEND:20270222T213000Z
+SUMMARY:The History of Death: Grave robbing\, rituals\, funeral practices
+LOCATION:21 Soho\, 3-5 Sutton Row\, London W1D 4NR\, London\, W1D 4NR
+DESCRIPTION:Dig into grave robbing\, funeral rites and centuries of human a
+ ttitudes to death\, with a live talk and Q&A from Seed Talks.\n\nTickets &
+  details: https://www.eventbrite.co.uk/e/the-history-of-death-grave-robbin
+ g-rituals-funeral-practices-tickets-2006520223001?utm_source=psyconnect.lo
+ ndon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/the
+ -history-of-death-grave-robbing-rituals-funeral-practices/
+URL:https://www.eventbrite.co.uk/e/the-history-of-death-grave-robbing-ritua
+ ls-funeral-practices-tickets-2006520223001
+END:VEVENT
+END:VCALENDAR

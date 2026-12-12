@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meetup-event_317774737-meetup.com@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20261221T190000Z
+DTEND:20261221T210000Z
+SUMMARY:Christmas & Winter Solstice Meal – Mumbai Square
+LOCATION:London\, UK
+DESCRIPTION:An end-of-year Philosophy Cafe supper at Mumbai Square in Aldga
+ te\, timed to the winter solstice\, with vegetarian and vegan options.\n\n
+ Tickets & details: https://www.meetup.com/the-philosophy-cafe-london/event
+ s/317774737/?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCon
+ nect: https://psyconnect.london/e/christmas-winter-solstice-meal-mumbai-sq
+ uare/
+URL:https://www.meetup.com/the-philosophy-cafe-london/events/317774737/
+END:VEVENT
+END:VCALENDAR

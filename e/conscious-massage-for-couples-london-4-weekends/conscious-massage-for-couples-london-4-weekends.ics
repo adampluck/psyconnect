@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6ac788b12d522980d9388243@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20270116T100000Z
+DTEND:20270418T180000Z
+SUMMARY:Conscious Massage for Couples ~ London (4 weekends)
+LOCATION:Tara Yoga Centre\, Ironmonger Row\, London\, UK
+DESCRIPTION:Learn conscious touch and tantric massage strokes with your par
+ tner over four guided weekends with Ben and Iulia.\n\nTickets & details: h
+ ttps://dandelion.events/events/6ac788b12d522980d9388243?utm_source=psyconn
+ ect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london
+ /e/conscious-massage-for-couples-london-4-weekends/
+URL:https://dandelion.events/events/6ac788b12d522980d9388243
+END:VEVENT
+END:VCALENDAR

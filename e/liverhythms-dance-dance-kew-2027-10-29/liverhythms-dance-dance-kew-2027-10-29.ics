@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-b01381ed-93a8-40e4-a512-437763fd165e@psyconnect.london
+DTSTAMP:20261212T133815Z
+DTSTART:20271029T183000Z
+DTEND:20271029T203000Z
+SUMMARY:LiveRhythms Dance – Dance Kew
+LOCATION:Kew Community Centre\, TW9 2AJ
+DESCRIPTION:Drums\, strings and live melodies respond to your every move in
+  a 5Rhythms session that turns Kew community hall into a heart-opening dan
+ ce f\n\nTickets & details: https://soullinkhub.com/event/b01381ed-93a8-40e
+ 4-a512-437763fd165e?utm_source=psyconnect.london&utm_medium=referral\n\nOn
+  PsyConnect: https://psyconnect.london/e/liverhythms-dance-dance-kew-2027-
+ 10-29/
+URL:https://soullinkhub.com/event/b01381ed-93a8-40e4-a512-437763fd165e
+END:VEVENT
+END:VCALENDAR
