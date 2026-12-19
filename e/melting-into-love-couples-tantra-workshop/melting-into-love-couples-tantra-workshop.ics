@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006059190039@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270116T103000Z
+DTEND:20270116T130000Z
+SUMMARY:Melting into Love - Couples Tantra Workshop
+LOCATION:Akasa\, Prince Edward Road\, London\, E9 5LX
+DESCRIPTION:Laura Walter guides couples through playful tantra practices to
+  amplify love and presence with each other.\n\nTickets & details: https://
+ www.eventbrite.co.uk/e/melting-into-love-couples-tantra-workshop-tickets-2
+ 006059190039?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCon
+ nect: https://psyconnect.london/e/melting-into-love-couples-tantra-worksho
+ p/
+URL:https://www.eventbrite.co.uk/e/melting-into-love-couples-tantra-worksho
+ p-tickets-2006059190039
+END:VEVENT
+END:VCALENDAR

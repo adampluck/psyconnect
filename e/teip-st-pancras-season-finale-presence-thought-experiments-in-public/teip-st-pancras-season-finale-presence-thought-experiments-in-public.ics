@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meetup-event_317872807-meetup.com@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270118T190000Z
+DTEND:20270118T210000Z
+SUMMARY:TEiP ST PANCRAS • Season Finale: PRESENCE | Thought Experiments i
+ n Public
+LOCATION:London\, UK
+DESCRIPTION:Three original thought experiments by author Valentyna\, debate
+ d in small rotating groups in the Betjeman Arms private dining room at St 
+ Panc\n\nTickets & details: https://www.meetup.com/thought-experiments-in-p
+ ubs/events/317872807/?utm_source=psyconnect.london&utm_medium=referral\n\n
+ On PsyConnect: https://psyconnect.london/e/teip-st-pancras-season-finale-p
+ resence-thought-experiments-in-public/
+URL:https://www.meetup.com/thought-experiments-in-pubs/events/317872807/
+END:VEVENT
+END:VCALENDAR

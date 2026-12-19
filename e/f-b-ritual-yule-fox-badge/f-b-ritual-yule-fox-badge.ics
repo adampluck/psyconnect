@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:other-6b1160ab37cdb32d@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20261221T190000Z
+DTEND:20261221T210000Z
+SUMMARY:F&B RITUAL: Yule — Fox&Badge
+LOCATION:The Skylight Centre\, 49 Corsica Street\nLondon\, England\, N5 1JT
+ \nUnited Kingdom
+DESCRIPTION:A Yule ritual from Fox&Badge at The Skylight Centre\, marking t
+ he turn of the year with ceremony and intention.\n\nTickets & details: htt
+ ps://www.foxandbadge.com/intimate-events/ritual-yule?utm_source=psyconnect
+ .london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/
+ f-b-ritual-yule-fox-badge/
+URL:https://www.foxandbadge.com/intimate-events/ritual-yule
+END:VEVENT
+END:VCALENDAR

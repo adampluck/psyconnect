@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-148657807@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270108T100000Z
+DTEND:20270108T113000Z
+SUMMARY:Cacao Community
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Dominic Dorin's informal cacao circle around the sofa\, a slow 
+ hour to drop out of your overthinking mind.\n\nTickets & details: https://
+ momence.com/s/148657807?utm_source=psyconnect.london&utm_medium=referral\n
+ \nOn PsyConnect: https://psyconnect.london/e/cacao-community-2027-01-08/
+URL:https://momence.com/s/148657807
+END:VEVENT
+END:VCALENDAR

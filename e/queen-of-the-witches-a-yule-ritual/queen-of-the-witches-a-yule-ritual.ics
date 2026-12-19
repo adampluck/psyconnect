@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tickettailor-2571498-2026-12-19@psyconnect.london
+DTSTAMP:20261219T105418Z
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
+SUMMARY:Queen of the Witches: A Yule Ritual
+LOCATION:SW16
+DESCRIPTION:A women's Yule circle with herbal tea ceremony and a plant-infu
+ sed womb steam\, closing the longest night of the year in ritual.\n\nTicke
+ ts & details: https://www.tickettailor.com/events/divinedarkness/2571498?d
+ ate=2026-12-19&utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyC
+ onnect: https://psyconnect.london/e/queen-of-the-witches-a-yule-ritual/
+URL:https://www.tickettailor.com/events/divinedarkness/2571498?date=2026-12
+ -19
+END:VEVENT
+END:VCALENDAR

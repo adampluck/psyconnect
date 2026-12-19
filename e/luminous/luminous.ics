@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whatsapp-321fa6d6f5343f8d@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270115T183000Z
+DTEND:20270115T220000Z
+SUMMARY:Luminous
+LOCATION:Next to Camden Town station\, London
+DESCRIPTION:Sandrine Bettinelli guides an evening of breath\, sound and Tan
+ tric energy work in the dark next to Camden Town station.\n\nTickets & det
+ ails: https://www.sandrinebettinelli.com/luminous?utm_source=psyconnect.lo
+ ndon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/lum
+ inous/
+URL:https://www.sandrinebettinelli.com/luminous
+END:VEVENT
+END:VCALENDAR

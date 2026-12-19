@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6ad8e483979c2dd951872dcc@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270115T180000Z
+DTEND:20270115T210000Z
+SUMMARY:Breathwork\, Harmonizing Sound and Sacred Cacao Ceremony
+LOCATION: AHO\, Iron Works\, 58 Dace Road\, London\,  E3 2NX 
+DESCRIPTION:Lani Rocillo guides deep breathwork and sound healing with cere
+ monial cacao in a safe container.\n\nTickets & details: https://dandelion.
+ events/events/6ad8e483979c2dd951872dcc?utm_source=psyconnect.london&utm_me
+ dium=referral\n\nOn PsyConnect: https://psyconnect.london/e/breathwork-har
+ monizing-sound-and-sacred-cacao-ceremony/
+URL:https://dandelion.events/events/6ad8e483979c2dd951872dcc
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whatsapp-10fed9fdf9509a04@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270123T140000Z
+DTEND:20270123T220000Z
+SUMMARY:Rope Ritual & Sacred Play
+LOCATION:N19\, London
+DESCRIPTION:Rope\, breath and sacred play through the spirit of Leela\, wit
+ h no prior rope or BDSM experience needed.\n\nTickets & details: https://s
+ acred-mischief.theglassveil.com?utm_source=psyconnect.london&utm_medium=re
+ ferral\n\nOn PsyConnect: https://psyconnect.london/e/rope-ritual-sacred-pl
+ ay/
+URL:https://sacred-mischief.theglassveil.com
+END:VEVENT
+END:VCALENDAR

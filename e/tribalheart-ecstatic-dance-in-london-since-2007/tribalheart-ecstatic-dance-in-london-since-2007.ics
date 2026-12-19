@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2004896357977@psyconnect.london
+DTSTAMP:20261219T105418Z
+DTSTART:20261219T183000Z
+DTEND:20261219T220000Z
+SUMMARY:Tribalheart · Ecstatic dance in London since 2007!
+LOCATION:Clarence Hall\, Bradfield Court Hawley Road\, Camden Town\,\, Lond
+ on\, NW1 8RN
+DESCRIPTION:Tribalheart's ecstatic dance returns to Clarence Hall near Camd
+ en for a winter solstice night of free-moving\, music and cacao.\n\nTicket
+ s & details: https://www.eventbrite.co.uk/e/tribalheart-ecstatic-dance-in-
+ london-since-2007-tickets-2004896295791?utm_source=psyconnect.london&utm_m
+ edium=referral\n\nOn PsyConnect: https://psyconnect.london/e/tribalheart-e
+ cstatic-dance-in-london-since-2007/
+URL:https://www.eventbrite.co.uk/e/tribalheart-ecstatic-dance-in-london-sin
+ ce-2007-tickets-2004896295791
+END:VEVENT
+END:VCALENDAR

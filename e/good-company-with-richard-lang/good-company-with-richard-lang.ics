@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-2613c654-61c1-4b6e-b56a-cd2930fbe283@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270125T180000Z
+DTEND:20270125T200000Z
+SUMMARY:Good Company with Richard Lang
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Richard Lang leads a Voyage of Discovery into non-dual teaching
+ s\, opened by kirtan and a half hour of shared silent meditation at Colet 
+ Hous\n\nTickets & details: https://www.tickettailor.com/events/thestudysoc
+ iety/996871/select-date?utm_source=psyconnect.london&utm_medium=referral\n
+ \nOn PsyConnect: https://psyconnect.london/e/good-company-with-richard-lan
+ g/
+URL:https://www.tickettailor.com/events/thestudysociety/996871/select-date
+END:VEVENT
+END:VCALENDAR

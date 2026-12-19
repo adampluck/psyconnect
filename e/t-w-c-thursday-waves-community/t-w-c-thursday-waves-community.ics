@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-bc524251-697a-4c3d-b4d4-14b0ed14adcc@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:T.W.C (Thursday Waves Community)
+LOCATION:St Luke's Holloway Hillmarton Rd\, London N7 9JE
+DESCRIPTION:Jason Rowe's weekly 5Rhythms wave since 2011: flowing\, staccat
+ o\, chaos\, lyrical\, stillness\, in a sprung oak floor church hall in Hol
+ loway.\n\nTickets & details: https://soullinkhub.com/event/bc524251-697a-4
+ c3d-b4d4-14b0ed14adcc?utm_source=psyconnect.london&utm_medium=referral\n\n
+ On PsyConnect: https://psyconnect.london/e/t-w-c-thursday-waves-community/
+URL:https://soullinkhub.com/event/bc524251-697a-4c3d-b4d4-14b0ed14adcc
+END:VEVENT
+END:VCALENDAR

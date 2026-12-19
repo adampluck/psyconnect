@@ -1,0 +1,39 @@
+# Candlelight Couples Yoga ~ London (2 Fridays)
+
+> Two evenings of partner yoga by candlelight, where you communicate beyond words with the person beside you.
+
+- **When:** Friday 15 January 2027, 19:00 – 21:00 (London time)
+- **Where:** [Tara Yoga Centre](https://psyconnect.london/v/tara-yoga-centre/), Ironmonger Row, London, UK
+- **Host:** [Tara Yoga Centre](https://psyconnect.london/o/tara-yoga-centre/)
+- **Tickets & details:** https://dandelion.events/events/6b144d1ab78c494dd275491b
+- **Add to calendar:** https://psyconnect.london/e/candlelight-couples-yoga-london-2-fridays/candlelight-couples-yoga-london-2-fridays.ics
+- **Page:** https://psyconnect.london/e/candlelight-couples-yoga-london-2-fridays/
+
+## About
+
+Deepen connection through yoga, in the intimate ambience of candlelight.
+
+Often we practise yoga postures on our own, but have you ever considered practising together with a friend or a significant other?
+
+Couples Yoga, or yoga practised in pairs, is a way of deepening connection with both our own being and another. This practice offers a beautiful opportunity to communicate beyond words with your partner. Practised in the intimate ambience of candlelight, Couples Yoga can offer profound insights and transformation, whether experienced as a romantic couple or as close friends. It is a unique practice and a nourishing way to spend quality time together!
+
+Each session will include:
+
+• A short introduction and explanation
+• Heart-connection exercises
+• Warming up exercises
+• Couples Yoga postures
+• A profound relaxation
+
+Whilst Couples Yoga is beneficial for couples, it is also suitable for two friends. You must come already with a partner. You do not need to be flexible for this practice. All that is needed is to wear comfortable clothing and bring an open heart and mind.
+
+Dates: Fridays 15th January and 12th February 2027, 7:00-9:00pm
+
+Price (per couple): £20 members / £25 non-members per session.
+
+Tara Yoga Centre, Export House, 25-31 Ironmonger Row, London EC1V 3QW
+
+Full details and booking: tarayogacentre.co.uk/event/candlelight-couples-yoga
+
+---
+Listed on [PsyConnect](https://psyconnect.london/), consciousness, connection, ceremony & psychedelics — in person in london. Details come from the host's own listing; check the ticket page before travelling.

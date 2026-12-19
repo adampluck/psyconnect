@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005278090750@psyconnect.london
+DTSTAMP:20261219T105418Z
+DTSTART:20261219T180000Z
+DTEND:20261219T190000Z
+SUMMARY:Kirtan - meditative vocal release
+LOCATION:The Sunflower Centre\, 81 Tressillian Road\, London\, SE4 1XZ
+DESCRIPTION:Slow down on a Saturday evening with Light of Wan Sin's kirtan\
+ , where call-and-response chanting lets your nervous system unwind.\n\nTic
+ kets & details: https://www.eventbrite.co.uk/e/kirtan-meditative-vocal-rel
+ ease-tickets-2005278090750?utm_source=psyconnect.london&utm_medium=referra
+ l\n\nOn PsyConnect: https://psyconnect.london/e/kirtan-meditative-vocal-re
+ lease/
+URL:https://www.eventbrite.co.uk/e/kirtan-meditative-vocal-release-tickets-
+ 2005278090750
+END:VEVENT
+END:VCALENDAR

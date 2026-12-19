@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005590319635@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270109T190000Z
+DTEND:20270109T221500Z
+SUMMARY:Ecstatic Dance London - Ecstatic Rave: Saturday Night Wellness Rave
+  & Cacao
+LOCATION:Near Tufnell Park\, Entrance between nr 51 & 53 Croftdown Road (fo
+ llow the signs)\, London\, NW5 1EL
+DESCRIPTION:A sober Saturday night rave where you dance freely to epic musi
+ c\, then close with a cacao ceremony and fruit social.\n\nTickets & detail
+ s: https://www.eventbrite.co.uk/e/ecstatic-dance-london-ecstatic-rave-satu
+ rday-night-wellness-rave-cacao-tickets-120615336719?utm_source=psyconnect.
+ london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/e
+ cstatic-dance-london-ecstatic-rave-saturday-night-wellness-rave-cacao-2027
+ -01-09/
+URL:https://www.eventbrite.co.uk/e/ecstatic-dance-london-ecstatic-rave-satu
+ rday-night-wellness-rave-cacao-tickets-120615336719
+END:VEVENT
+END:VCALENDAR

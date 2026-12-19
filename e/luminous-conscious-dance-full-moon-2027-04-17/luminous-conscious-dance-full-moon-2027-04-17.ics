@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2520a4b8d616aa1a28a835@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270417T170000Z
+DTEND:20270417T200000Z
+SUMMARY:Luminous Conscious Dance Full Moon
+LOCATION:St Mary's Hornsey Rise\, Ashley Road\, London\, UK
+DESCRIPTION:Dance under the Full Pink Moon with DJ Gumbo's afro-global groo
+ ves in a sober\, heart-centred room built for all.\n\nTickets & details: h
+ ttps://dandelion.events/events/6b2520a4b8d616aa1a28a835?utm_source=psyconn
+ ect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london
+ /e/luminous-conscious-dance-full-moon-2027-04-17/
+URL:https://dandelion.events/events/6b2520a4b8d616aa1a28a835
+END:VEVENT
+END:VCALENDAR

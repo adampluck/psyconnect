@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-7058893b-e6cd-406f-905f-a49a684757b9-2027-01-19@psyconnect
+ .london
+DTSTAMP:20261219T105419Z
+DTSTART:20270119T190000Z
+DTEND:20270119T203000Z
+SUMMARY:Human Garage Fascia Maneuver Workshop
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Release stored tension from your connective tissue with self-ap
+ plied movement and breathwork on a mat.\n\nTickets & details: https://www.
+ eventbrite.co.uk/e/fascia-maneuvers-by-human-garage-workshop-november-tues
+ day-series-tickets-1995947637112?utm_source=psyconnect.london&utm_medium=r
+ eferral\n\nOn PsyConnect: https://psyconnect.london/e/human-garage-fascia-
+ maneuver-workshop-2027-01-19/
+URL:https://www.eventbrite.co.uk/e/fascia-maneuvers-by-human-garage-worksho
+ p-november-tuesday-series-tickets-1995947637112
+END:VEVENT
+END:VCALENDAR

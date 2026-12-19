@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b252364b8d616aa1a28aeb1@psyconnect.london
+DTSTAMP:20261219T105420Z
+DTSTART:20270515T170000Z
+DTEND:20270515T200000Z
+SUMMARY:Luminous Conscious Dance Full Moon
+LOCATION:St Mary's Hornsey Rise\, Ashley Road\, London\, UK
+DESCRIPTION:Dance under the Full Flower Moon to DJ Gumbo's afro-inspired gl
+ obal grooves in a sober\, heart-centred circle in Hornsey.\n\nTickets & de
+ tails: https://dandelion.events/events/6b252364b8d616aa1a28aeb1?utm_source
+ =psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnec
+ t.london/e/luminous-conscious-dance-full-moon-2027-05-15/
+URL:https://dandelion.events/events/6b252364b8d616aa1a28aeb1
+END:VEVENT
+END:VCALENDAR

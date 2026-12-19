@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-147745102@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270212T200000Z
+DTEND:20270212T230000Z
+SUMMARY:Special | Deep Listening Room w/ Tauceti
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Lie back in a dark chamber with a hi-fi system and let Tauceti'
+ s layered techno textures carry you somewhere quiet and deep.\n\nTickets &
+  details: https://momence.com/s/147745102?utm_source=psyconnect.london&utm
+ _medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/special-dee
+ p-listening-room-w-tauceti/
+URL:https://momence.com/s/147745102
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-148905003@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270306T140000Z
+DTEND:20270306T160000Z
+SUMMARY:Monthly | Sounding Circle w/ NYX
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Sustained drone voices and collective listening with Sian O'Gor
+ man and the NYX collective\, no performing required.\n\nTickets & details:
+  https://momence.com/s/148905003?utm_source=psyconnect.london&utm_medium=r
+ eferral\n\nOn PsyConnect: https://psyconnect.london/e/monthly-sounding-cir
+ cle-w-nyx-2027-03-06/
+URL:https://momence.com/s/148905003
+END:VEVENT
+END:VCALENDAR

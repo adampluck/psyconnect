@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b251a93b8d616aa1a289969@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270220T180000Z
+DTEND:20270220T210000Z
+SUMMARY:Luminous Conscious Dance Full Moon
+LOCATION:St Mary's Hornsey Rise\, Ashley Road\, London\, UK
+DESCRIPTION:Dance under the Full Snow Moon to DJ Gumbo's afro-inspired glob
+ al grooves in a sober\, heart-centred circle in Hornsey.\n\nTickets & deta
+ ils: https://dandelion.events/events/6b251a93b8d616aa1a289969?utm_source=p
+ syconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.
+ london/e/luminous-conscious-dance-full-moon-2027-02-20/
+URL:https://dandelion.events/events/6b251a93b8d616aa1a289969
+END:VEVENT
+END:VCALENDAR

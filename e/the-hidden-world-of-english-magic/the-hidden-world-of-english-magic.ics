@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006248694853@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270223T190000Z
+DTEND:20270223T213000Z
+SUMMARY:The Hidden World of English Magic
+LOCATION:The Blues Kitchen Brixton\, 40 Acre Lane\, London\, SW2 5SP
+DESCRIPTION:Trace England's hidden lineage of magic\, ghosts and the supern
+ atural\, and learn why those old beliefs still haunt us today.\n\nTickets 
+ & details: https://www.eventbrite.co.uk/e/the-hidden-world-of-english-magi
+ c-tickets-2006248694853?utm_source=psyconnect.london&utm_medium=referral\n
+ \nOn PsyConnect: https://psyconnect.london/e/the-hidden-world-of-english-m
+ agic/
+URL:https://www.eventbrite.co.uk/e/the-hidden-world-of-english-magic-ticket
+ s-2006248694853
+END:VEVENT
+END:VCALENDAR

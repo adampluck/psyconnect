@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:numinity-2006674083201@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:Rapé\, Sananga & Cacao Ceremony
+LOCATION:flat 6\, 4 Torriano Mews\, 4 Torriano Mews #flat 6\, London\, NW5 
+ 2SD
+DESCRIPTION:Rapé\, sananga and cacao under Numinity's guidance\, with live
+  kirtan to carry you through a shamanic healing evening.\n\nTickets & deta
+ ils: https://www.eventbrite.co.uk/e/rape-sananga-cacao-ceremony-tickets-19
+ 89226219170?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConn
+ ect: https://psyconnect.london/e/rape-sananga-cacao-ceremony/
+URL:https://www.eventbrite.co.uk/e/rape-sananga-cacao-ceremony-tickets-1989
+ 226219170
+END:VEVENT
+END:VCALENDAR

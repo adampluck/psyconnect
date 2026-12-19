@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-147669292@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270108T210000Z
+DTEND:20270109T030000Z
+SUMMARY:Space Club X (Om Being 3rd birthday)
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:A shoe-free\, alcohol-free techno listening night on a hi-fi sy
+ stem built for dance music played with intention\, not intensity.\n\nTicke
+ ts & details: https://momence.com/s/147669292?utm_source=psyconnect.london
+ &utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/space-c
+ lub-x-om-being-3rd-birthday/
+URL:https://momence.com/s/147669292
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2005590474097@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270105T190000Z
+DTEND:20270105T201500Z
+SUMMARY:Aerial Relaxation Pods®- Sound Journey Gong Bath Meditation in Ham
+ mocks
+LOCATION:The Skylight Centre\, 49 Corsica Street (please arrive only 5 min 
+ before the start of the session as there is no waiting room\, thanks)\, Lo
+ ndon\, N5 1JT
+DESCRIPTION:Lie back in suspended hammocks while live gongs and ambient sou
+ nd wash over you in London's first aerial relaxation experience.\n\nTicket
+ s & details: https://www.eventbrite.co.uk/e/aerial-relaxation-pods-sound-j
+ ourney-gong-bath-meditation-in-hammocks-tickets-84883457707?utm_source=psy
+ connect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.lo
+ ndon/e/aerial-relaxation-pods-sound-journey-gong-bath-meditation-in-hammoc
+ ks-2027-01-05/
+URL:https://www.eventbrite.co.uk/e/aerial-relaxation-pods-sound-journey-gon
+ g-bath-meditation-in-hammocks-tickets-84883457707
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-7ded7e45-f031-47c0-8724-3a3e7720ad3f@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270111T180000Z
+DTEND:20270111T200000Z
+SUMMARY:Good Company with Chika Robertson
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Kirtan\, silent meditation and a violin-led Voyage of Discovery
+  at Colet House\, grounded in non-dual teachings from a Royal Academy prof
+ essor\n\nTickets & details: https://www.tickettailor.com/events/thestudyso
+ ciety/996871/select-date?utm_source=psyconnect.london&utm_medium=referral\
+ n\nOn PsyConnect: https://psyconnect.london/e/good-company-with-chika-robe
+ rtson/
+URL:https://www.tickettailor.com/events/thestudysociety/996871/select-date
+END:VEVENT
+END:VCALENDAR

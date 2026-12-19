@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-fcca0bc4-9c7c-4c50-b2c6-5f14f5b4de90@psyconnect.london
+DTSTAMP:20261219T105418Z
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
+SUMMARY:Queen of the Witches: A Yule Ritual
+LOCATION:SW16\, GB
+DESCRIPTION:A Yule circle for women honouring the Dark Goddess\, with tea c
+ eremony\, herbal yoni steam and a feast as the longest night turns.\n\nTic
+ kets & details: https://soullinkhub.com/event/fcca0bc4-9c7c-4c50-b2c6-5f14
+ f5b4de90?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect
+ : https://psyconnect.london/e/queen-of-the-witches-a-yule-ritual-2026-12-1
+ 9/
+URL:https://soullinkhub.com/event/fcca0bc4-9c7c-4c50-b2c6-5f14f5b4de90
+END:VEVENT
+END:VCALENDAR

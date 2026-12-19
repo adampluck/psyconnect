@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b22dd6902a91979dcfeafee@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270124T150000Z
+DTEND:20270124T203000Z
+SUMMARY:Naked Techno Ceilidh
+LOCATION:The Bath House\, Hackney Wick\, London
+DESCRIPTION:Traditional folk tunes meet deep techno in a naked ceilidh\, th
+ en a sauna and cuddle puddles at Hackney Wick's Bath House.\n\nTickets & d
+ etails: https://dandelion.events/events/6b22dd6902a91979dcfeafee?utm_sourc
+ e=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconne
+ ct.london/e/naked-techno-ceilidh/
+URL:https://dandelion.events/events/6b22dd6902a91979dcfeafee
+END:VEVENT
+END:VCALENDAR

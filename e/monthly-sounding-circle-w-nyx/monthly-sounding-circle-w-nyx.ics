@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-148905002@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270206T140000Z
+DTEND:20270206T160000Z
+SUMMARY:Monthly | Sounding Circle w/ NYX
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Sian O'Gorman leads a monthly drone choir where sustained voice
+ s merge\, breath syncs\, and nobody is asked to perform.\n\nTickets & deta
+ ils: https://momence.com/s/148905002?utm_source=psyconnect.london&utm_medi
+ um=referral\n\nOn PsyConnect: https://psyconnect.london/e/monthly-sounding
+ -circle-w-nyx/
+URL:https://momence.com/s/148905002
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6a75b562680e43d42ec35e60@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270110T093000Z
+DTEND:20270314T103000Z
+SUMMARY:Nia Class - Sunday Morning
+LOCATION:The Archer Academy Upper School (years 10-11)\, Beaumont Close\, L
+ ondon\, UK
+DESCRIPTION:Joyful fusion of dance\, yoga and martial arts designed to cond
+ ition your body and calm your nervous system.\n\nTickets & details: https:
+ //dandelion.events/events/6a75b562680e43d42ec35e60?utm_source=psyconnect.l
+ ondon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/ni
+ a-class-sunday-morning/
+URL:https://dandelion.events/events/6a75b562680e43d42ec35e60
+END:VEVENT
+END:VCALENDAR

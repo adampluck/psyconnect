@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2515f8b8d616aa1a288eb0@psyconnect.london
+DTSTAMP:20261219T105419Z
+DTSTART:20270116T190000Z
+DTEND:20270116T213000Z
+SUMMARY:Luminous Conscious Dance Full Moon
+LOCATION:St Mary's Hornsey Rise\, Ashley Road\, London\, UK
+DESCRIPTION:Dance under the Full Wolf Super-Moon to DJ Gumbo's afro-inspire
+ d global grooves in a sober\, heart-centred circle.\n\nTickets & details: 
+ https://dandelion.events/events/6b2515f8b8d616aa1a288eb0?utm_source=psycon
+ nect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.londo
+ n/e/luminous-conscious-dance-full-moon/
+URL:https://dandelion.events/events/6b2515f8b8d616aa1a288eb0
+END:VEVENT
+END:VCALENDAR
