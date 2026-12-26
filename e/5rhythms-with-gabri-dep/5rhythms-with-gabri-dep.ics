@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-5b31fb5f-bb03-4262-b687-7472127bee2e@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:5Rhythms with Gabri Dep
+LOCATION:Phoenix Yoga Studio\, 230 Upper Richmond rd. London SW15 6TG
+DESCRIPTION:Move through Flowing\, Staccato\, Chaos\, Lyrical and Stillness
+  with Gabri Dep\, a guided 5Rhythms journey to feel grounded and free.\n\n
+ Tickets & details: https://soullinkhub.com/event/5b31fb5f-bb03-4262-b687-7
+ 472127bee2e?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConn
+ ect: https://psyconnect.london/e/5rhythms-with-gabri-dep/
+URL:https://soullinkhub.com/event/5b31fb5f-bb03-4262-b687-7472127bee2e
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-76TLnKYFC6HdSle@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270130T150000Z
+DTEND:20270130T173000Z
+SUMMARY:Knit + Cha
+LOCATION:ESEA Community Centre\, ESEA Community Centre\, 12-14 Englefield R
+ d\, London N1 4LS\, UK
+DESCRIPTION:Bring your half-finished knitting or crochet and a bake to shar
+ e at a Saturday circle raising funds for Englefield Road's community centr
+ e.\n\nTickets & details: https://luma.com/4htqo7w0?utm_source=psyconnect.l
+ ondon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/kn
+ it-cha/
+URL:https://luma.com/4htqo7w0
+END:VEVENT
+END:VCALENDAR

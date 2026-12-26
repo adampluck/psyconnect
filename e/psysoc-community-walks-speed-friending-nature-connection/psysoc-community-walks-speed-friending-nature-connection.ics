@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2a5147bc0ed718716d39dc@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270213T113000Z
+DTEND:20270213T133000Z
+SUMMARY:PsySoc Community Walks\, Speed-Friending & Nature Connection
+LOCATION:Hampstead Heath\, London\, UK
+DESCRIPTION:A mindful walk through Hampstead Heath's ancient trees\, pausin
+ g for guided meditation and speed-friending with strangers along the way.\
+ n\nTickets & details: https://dandelion.events/events/6b2a5147bc0ed718716d
+ 39dc?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: ht
+ tps://psyconnect.london/e/psysoc-community-walks-speed-friending-nature-co
+ nnection/
+URL:https://dandelion.events/events/6b2a5147bc0ed718716d39dc
+END:VEVENT
+END:VCALENDAR

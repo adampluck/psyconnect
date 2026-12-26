@@ -1,0 +1,625 @@
+# PsyConnect — every upcoming event
+
+> consciousness, connection, ceremony & psychedelics — in person in london. 276 in-person events, gathered from the hosts' own listings and refreshed several times a day. Generated Saturday 26 December 2026, 11:48 London time.
+
+Each line: name (linked to its page), time, venue or area, price, kind. Every event page has a Markdown version at its URL + `index.md`, with the full address, host, description and ticket link. Times are London time.
+
+Site guide: https://psyconnect.london/llms.txt
+
+## Sunday 27 December
+
+- [Hampstead Heath Spiritual Gathering & Walk](https://psyconnect.london/e/hampstead-heath-spiritual-gathering-walk/) — 11:00 – 14:00 · east London
+- [Cuddle Party - New Years Eve Edition](https://psyconnect.london/e/cuddle-party-new-years-eve-edition/) — 17:00 – 20:00 · Convent Gardens · £11.55–£44.04
+- [Breaking Generational Patterns, Family Constellations in West London](https://psyconnect.london/e/breaking-generational-patterns-family-constellations-in-west-london/) — 17:00 – 19:30 · Hetley Road · family constellations
+
+## Monday 28 December
+
+- [Temple of JOYn: PLAY & PRAY](https://psyconnect.london/e/temple-of-joyn-play-pray/) — 13:00 – 20:00 · Here + Now N16 · £0–£180 · somatic practice
+
+## Wednesday 30 December
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+## Thursday 31 December
+
+- [Open Futures 2026](https://psyconnect.london/e/open-futures-2026/) — 16:00 – 17:30 · All Saints Church, Kingston upon Thames · Free
+- [NEW YEAR'S EVE - 5Rhythms Extended Dance With Irem Luqman & LIVE Rhythms (Live Band) - Dance Kew](https://psyconnect.london/e/new-year-s-eve-5rhythms-extended-dance-with-irem-luqman-live-rhythms-liv/) — 20:30 – 00:30 · west London · £22–£35 · ecstatic dance, 5Rhythms
+- [New Years Eve Celebration Ecstatic Dance London - Sober Conscious Clubbing](https://psyconnect.london/e/new-years-eve-celebration-ecstatic-dance-london-sober-conscious-clubbing/) — 21:30 – 01:30 · £44.04–£65.71 · ecstatic dance
+
+## Friday 1 January 2027
+
+- [Şifa Whirling Dance NYD special](https://psyconnect.london/e/sifa-whirling-dance-nyd-special/) — 14:00 – 16:30 · Om Being · £30 · Sufi whirling
+- [Gong Frequencies w/ Hems NYD special](https://psyconnect.london/e/gong-frequencies-w-hems-nyd-special/) — 19:30 – 21:00 · Om Being · £25
+
+## Saturday 2 January 2027
+
+- [Introduction to Sufi Meditation - Saturday morning class](https://psyconnect.london/e/introduction-to-sufi-meditation-saturday-morning-class/) — 10:30 – 12:30 · School of Sufi Teaching · Free · Sufi whirling
+- [Monthly | Sounding Circle w/ Trans Chorus](https://psyconnect.london/e/monthly-sounding-circle-w-trans-chorus/) — 14:00 – 16:00 · Om Being · £25
+- [5Rhythms Deep Dive with Flow](https://psyconnect.london/e/5rhythms-deep-dive-with-flow/) — 18:30 – 21:30 · Colet House · ecstatic dance, 5Rhythms
+- [Ecstatic Rave: Saturday Night Wellness Rave & Cacao in North London (Different Music Genres Each Week)](https://psyconnect.london/e/ecstatic-rave-saturday-night-wellness-rave-cacao-in-north-london-differe/) — 19:00 – 22:15 · Near Tufnell Park · £16.50–£26.50 · ecstatic dance, cacao ceremony
+- [MY Ecstatic Odyssey: Euphoric House & Heart-Opening EDM - Ecstatic Dance](https://psyconnect.london/e/my-ecstatic-odyssey-euphoric-house-heart-opening-edm-ecstatic-dance/) — 19:00 – 22:15 · Near Tufnell Park · £16.96–£27.80 · ecstatic dance, cacao ceremony
+
+## Sunday 3 January 2027
+
+- [2027 Reset: New Year Gong Bath & Guided Journaling.](https://psyconnect.london/e/2027-reset-new-year-gong-bath-guided-journaling/) — 14:00 – 17:15 · north London · £40–£70 · sound bath
+- [Sunday Jam](https://psyconnect.london/e/sunday-jam/) — 16:00 – 20:00 · 42 Allington Road
+
+## Monday 4 January 2027
+
+- [Circling drop in evening](https://psyconnect.london/e/circling-drop-in-evening/) — 19:00 – 21:00 · London SE1 · authentic relating
+
+## Tuesday 5 January 2027
+
+- [Vedic Chanting with Sulekh Ruparell](https://psyconnect.london/e/vedic-chanting-with-sulekh-ruparell/) — 19:00 – 20:00 · Colet House · kirtan & chanting
+- [Aerial Relaxation Pods® Floating Sound Journey Gong Bath Meditation in Hammocks or on Padded Floor Mats (1h 15 min session 7pm-8:15pm)](https://psyconnect.london/e/aerial-relaxation-pods-floating-sound-journey-gong-bath-meditation-in-ha/) — 19:00 – 20:30 · Skylight Centre · £15.50–£24 · ecstatic dance, sound bath
+
+## Wednesday 6 January 2027
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2027-01-06/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+## Thursday 7 January 2027
+
+- [Free Your Body with Qigong](https://psyconnect.london/e/free-your-body-with-qigong/) — 18:30 – 19:30 · Colet House · qigong
+- [Drum Circle Taster](https://psyconnect.london/e/drum-circle-taster/) — 19:30 – 21:00 · Colet House · shamanic journeys
+- [Floating Sound Journey Gong Bath Meditation in Hammocks (EXTENDED 1h 45 min session)](https://psyconnect.london/e/floating-sound-journey-gong-bath-meditation-in-hammocks-extended-1h-45-m/) — 19:30 – 21:15 · Skylight Centre · £22.50–£36 · ecstatic dance, sound bath
+- [T.W.C (Thursday Waves Community)](https://psyconnect.london/e/t-w-c-thursday-waves-community/) — 20:00 – 22:00 · north London · ecstatic dance, 5Rhythms
+
+## Friday 8 January 2027
+
+- [Cacao Community](https://psyconnect.london/e/cacao-community/) — 10:00 – 11:30 · Om Being · £10 · cacao ceremony
+- [Masnavi Inner Reading](https://psyconnect.london/e/masnavi-inner-reading/) — 18:00 – 19:30 · Colet House · Free
+- [Rapé, Sananga & Cacao Ceremony](https://psyconnect.london/e/rape-sananga-cacao-ceremony/) — 19:00 – 21:00 · flat 6, 4 Torriano Mews · £30.50–£48.38 · cacao ceremony
+- [Cacao Dance Tribe - Friday Night Ecstatic Dance & Cacao Ceremony in North London](https://psyconnect.london/e/cacao-dance-tribe-friday-night-ecstatic-dance-cacao-ceremony-in-north-lo/) — 19:00 – 22:15 · Near Tufnell Park · £16.50–£26.50 · ecstatic dance, cacao ceremony
+- [Gong Bath Healing Circle](https://psyconnect.london/e/gong-bath-healing-circle/) — 19:00 – 20:10 · Prana Voice - Holistic Well-Being · £22 · sound bath
+- [BareSouls 5Rhythms® with Kat](https://psyconnect.london/e/baresouls-5rhythms-with-kat/) — 19:30 – 21:30 · north London · ecstatic dance, 5Rhythms
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+- [Whirling Dervish Mukabele](https://psyconnect.london/e/whirling-dervish-mukabele/) — 20:00 – 21:15 · Colet House · Sufi whirling
+- [Space Club X (Om Being 3rd birthday)](https://psyconnect.london/e/space-club-x-om-being-3rd-birthday/) — 21:00 – 03:00 · Om Being · £10
+
+## Saturday 9 January 2027
+
+- [THE SEED – A Winter Reset for Body, Gut & Mind](https://psyconnect.london/e/the-seed-a-winter-reset-for-body-gut-mind/) — 11:00 – 16:00 · ARC Collective - Coffee · £111–£150 · sound bath, breathwork
+- [Inner Rainbow Rise Ecstatic Dance](https://psyconnect.london/e/inner-rainbow-rise-ecstatic-dance/) — 13:00 – 15:30 · North London · £8.88–£33.33 · ecstatic dance
+- [Ecstatic Disco: Ecstatic Dance / Wellness Rave & Cacao Ceremony](https://psyconnect.london/e/ecstatic-disco-ecstatic-dance-wellness-rave-cacao-ceremony/) — 19:00 – 22:00 · Near Tufnell Park · £16.96–£27.80 · ecstatic dance, cacao ceremony
+- [Ecstatic Dance London - Ecstatic Rave: Saturday Night Wellness Rave & Cacao](https://psyconnect.london/e/ecstatic-dance-london-ecstatic-rave-saturday-night-wellness-rave-cacao/) — 19:00 – 22:15 · Near Tufnell Park · £16.76–£27.54 · ecstatic dance, cacao ceremony
+- [Tantric Slow Dating (over 40's)](https://psyconnect.london/e/tantric-slow-dating-over-40-s/) — 19:00 – 22:00 · Skylight Centre · £22.38–£50 · tantra
+
+## Sunday 10 January 2027
+
+- [Nia Class - Sunday Morning](https://psyconnect.london/e/nia-class-sunday-morning/) — 09:30 – 10:30 · north London · £8–£130
+- [a little room... with Ania Koscianska](https://psyconnect.london/e/a-little-room-with-ania-koscianska/) — 13:45 – 16:00 · north London
+
+## Monday 11 January 2027
+
+- [Choice, Fate & Change: How to live the life you want - Talks in the Pub](https://psyconnect.london/e/choice-fate-change-how-to-live-the-life-you-want-talks-in-the-pub/) — 18:00 – 19:30 · The Star By Liverpool Street · £14–£34.72
+- [Good Company with Chika Robertson](https://psyconnect.london/e/good-company-with-chika-robertson/) — 18:00 – 20:00 · Colet House
+- [Circling drop in evening](https://psyconnect.london/e/circling-drop-in-evening-2027-01-11/) — 19:00 – 21:00 · London SE1 · authentic relating
+- [The Movements](https://psyconnect.london/e/the-movements/) — 20:00 · Colet House · Free
+- [New beginnings - a KC DC dance](https://psyconnect.london/e/new-beginnings-a-kc-dc-dance/) — 20:15 – 22:15 · west London · £15–£20 · ecstatic dance
+
+## Tuesday 12 January 2027
+
+- [In-Person Systemic & Family Constellations Evening Workshop](https://psyconnect.london/e/in-person-systemic-family-constellations-evening-workshop/) — 18:30 – 21:45 · 9 Broadhurst Mansions · £35 · family constellations
+- [Human Garage Fascia Maneuver Workshop](https://psyconnect.london/e/human-garage-fascia-maneuver-workshop/) — 19:00 – 20:30 · Colet House
+
+## Wednesday 13 January 2027
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2027-01-13/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+## Thursday 14 January 2027
+
+- [Conscious Connected Breathwork - Breath of Remembrance](https://psyconnect.london/e/conscious-connected-breathwork-breath-of-remembrance/) — 18:10 – 21:10 · Colet House · breathwork
+- [Free Your Body with Qigong](https://psyconnect.london/e/free-your-body-with-qigong-2027-01-14/) — 18:30 – 19:30 · Colet House · qigong
+- [System Reset - Grounding Exercises, Guided Meditation, Gong Sound Journey in Hammocks or on Padded Floor Mats](https://psyconnect.london/e/system-reset-grounding-exercises-guided-meditation-gong-sound-journey-in/) — 19:15 – 22:00 · Skylight Centre · £26.50–£41.50 · ecstatic dance, sound bath
+- [T.W.C (Thursday Waves Community)](https://psyconnect.london/e/t-w-c-thursday-waves-community-2027-01-14/) — 20:00 – 22:00 · north London · ecstatic dance, 5Rhythms
+
+## Friday 15 January 2027
+
+- [Cacao Community](https://psyconnect.london/e/cacao-community-2027-01-15/) — 10:00 – 11:30 · Om Being · £10 · cacao ceremony
+- [This Deep, Between Us](https://psyconnect.london/e/this-deep-between-us/) — 14:30 – 17:00 · Chisenhale Dance Space · £15–£30
+- [Masnavi Inner Reading](https://psyconnect.london/e/masnavi-inner-reading-2027-01-15/) — 18:00 – 19:30 · Colet House · Free
+- [A Space to be heard: Free Monthly Men's Circle in Greenwich](https://psyconnect.london/e/a-space-to-be-heard-free-monthly-men-s-circle-in-greenwich/) — 18:00 – 20:00 · Plot 9 · Free
+- [Breathwork, Harmonizing Sound and Sacred Cacao Ceremony](https://psyconnect.london/e/breathwork-harmonizing-sound-and-sacred-cacao-ceremony/) — 18:00 – 21:00 · AHO · £30–£38 · sound bath, cacao ceremony, breathwork
+- [Luminous](https://psyconnect.london/e/luminous/) — 18:30 – 22:00 · north London · £29
+- [Candlelight Couples Yoga ~ London (2 Fridays)](https://psyconnect.london/e/candlelight-couples-yoga-london-2-fridays/) — 19:00 – 21:00 · Tara Yoga Centre
+- [BareSouls 5Rhythms® with Kat](https://psyconnect.london/e/baresouls-5rhythms-with-kat-2027-01-15/) — 19:30 – 21:30 · north London · ecstatic dance, 5Rhythms
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-01-15/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+- [Monthly | Film Night (Free Party - A Folk History)](https://psyconnect.london/e/monthly-film-night-free-party-a-folk-history/) — 20:00 – 22:00 · Om Being · £5
+
+## Saturday 16 January 2027
+
+- [REMEMBER (Live London Event w/ Dane Tomas)](https://psyconnect.london/e/remember-live-london-event-w-dane-tomas/) — 10:00 – 17:00 · House of Transformation · £150
+- [Conscious Massage for Couples ~ London (4 weekends)](https://psyconnect.london/e/conscious-massage-for-couples-london-4-weekends/) — 10:00 – 19:00 · Tara Yoga Centre
+- [Embracing Grief: A Weekend Community Journey (London)](https://psyconnect.london/e/embracing-grief-a-weekend-community-journey-london/) — 10:00 – 18:00 · Clapton Square · £0–£255
+- [Sound Healing Facilitation Training London](https://psyconnect.london/e/sound-healing-facilitation-training-london/) — 10:00 – 17:00 · AHO · £350–£500 · sound bath, cacao ceremony, breathwork
+- [Free monthly circle: The Space In Between - Men and Women in Circle](https://psyconnect.london/e/free-monthly-circle-the-space-in-between-men-and-women-in-circle/) — 10:30 – 12:30 · Plot 9 · Free · authentic relating
+- [Melting into Love - Couples Tantra Workshop](https://psyconnect.london/e/melting-into-love-couples-tantra-workshop/) — 10:30 – 13:00 · Akasa · £28 · tantra
+- [Circling and Surrendered Leadership Day](https://psyconnect.london/e/circling-and-surrendered-leadership-day/) — 10:30 – 17:30 · Bonnington Cafe and Community Centre · authentic relating
+- [Caring for the Deceased: Janazah Ghusl (Islamic Ritual Washing) Workshop](https://psyconnect.london/e/caring-for-the-deceased-janazah-ghusl-islamic-ritual-washing-workshop/) — 13:30 – 16:00 · School of Sufi Teaching · Free · Sufi whirling
+- [Melting into Bliss - Couples Tantra Massage Workshop](https://psyconnect.london/e/melting-into-bliss-couples-tantra-massage-workshop/) — 14:00 – 17:00 · Akasa · £33 · tantra
+- [Stroud Five Valleys Contact Improvisation — Listening Through the Body](https://psyconnect.london/e/stroud-five-valleys-contact-improvisation-listening-through-the-body/) — 14:00 – 21:30 · west London · contact improvisation
+- [5Rhythms with Gabri Dep](https://psyconnect.london/e/5rhythms-with-gabri-dep/) — 17:00 – 19:00 · south London · £10–£20 · ecstatic dance, 5Rhythms
+- [Immersive Meditation Experience | London, 16 & 17 January Introducing our new programme: The Transcendental Garden](https://psyconnect.london/e/immersive-meditation-experience-london-16-17-january-introducing-our-new/) — 19:00 – 21:00 · Porchester Hall · £10–£20
+- [Luminous Conscious Dance Full Moon](https://psyconnect.london/e/luminous-conscious-dance-full-moon/) — 19:00 – 21:30 · St Mary's Hornsey Rise · £15.87–£21.29 · ecstatic dance
+- [Desert Grooves: Ecstatic Dance & Cacao Ceremony with Ecstatic Dance London](https://psyconnect.london/e/desert-grooves-ecstatic-dance-cacao-ceremony-with-ecstatic-dance-london/) — 19:00 – 21:45 · Near Tufnell Park · £22.38–£33.22 · ecstatic dance, cacao ceremony
+- [Cocoon Ecstatic Dance 2nd Birthday!](https://psyconnect.london/e/cocoon-ecstatic-dance-2nd-birthday/) — 19:15 – 23:00 · Ealing Green Church · £16.96–£27.80 · ecstatic dance, cacao ceremony
+- [Special | Deep Listening Room w/ Shunyä](https://psyconnect.london/e/special-deep-listening-room-w-shunya/) — 20:00 – 23:00 · Om Being · £25
+
+## Sunday 17 January 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+- [Monthly | Book Club](https://psyconnect.london/e/monthly-book-club/) — 14:00 – 16:00 · Om Being · £5
+- [Resonance Rising II](https://psyconnect.london/e/resonance-rising-ii/) — 14:00 – 16:00 · south London · sound bath
+- [Voice DNA: Transformation - Collaborative Vocal Improv Series with Uran Apak](https://psyconnect.london/e/voice-dna-transformation-collaborative-vocal-improv-series-with-uran-apa/) — 15:00 – 17:30 · 51 Barnsbury Street · £25–£45 · somatic practice
+- [Immersive Meditation Experience | London, 16 & 17 January Introducing our new programme: The Transcendental Garden](https://psyconnect.london/e/immersive-meditation-experience-london-16-17-january-introducing-our-new-2027-01-17/) — 17:00 – 19:00 · Porchester Hall · £10–£20 · ecstatic dance
+- [Restorative Breathwork & Sound Bath](https://psyconnect.london/e/restorative-breathwork-sound-bath/) — 18:00 – 19:30 · Prana Voice - Holistic Well-Being · £29 · sound bath, breathwork
+- [Backgammon Social x KINZ](https://psyconnect.london/e/backgammon-social-x-kinz/) — 19:00 – 22:00 · KINZ Restaurant
+
+## Monday 18 January 2027
+
+- [Good Company with Ailon Freedman](https://psyconnect.london/e/good-company-with-ailon-freedman/) — 18:00 – 20:00 · Colet House
+- [Plato: 'Noble Lie' or 'Magnificent Myth'? - Philosophy Cafe](https://psyconnect.london/e/plato-noble-lie-or-magnificent-myth-philosophy-cafe/) — 18:50 – 21:00 · central London
+- [An Evening of Winter Folklore](https://psyconnect.london/e/an-evening-of-winter-folklore/) — 19:00 – 21:30 · 21 Soho · £14–£37
+- [TEiP ST PANCRAS • Season Finale: PRESENCE | Thought Experiments in Public](https://psyconnect.london/e/teip-st-pancras-season-finale-presence-thought-experiments-in-public/) — 19:00 – 21:00 · Betjeman Arms
+- [Closed Group](https://psyconnect.london/e/closed-group/) — 19:00 – 21:00 · Bonnington Cafe and Community Centre
+- [The Movements](https://psyconnect.london/e/the-movements-2027-01-18/) — 20:00 · Colet House · Free
+
+## Tuesday 19 January 2027
+
+- [Human Garage Fascia Maneuver Workshop](https://psyconnect.london/e/human-garage-fascia-maneuver-workshop-2027-01-19/) — 19:00 – 20:30 · Colet House
+
+## Wednesday 20 January 2027
+
+- [Embodied play fighting](https://psyconnect.london/e/embodied-play-fighting/) — 18:30 – 21:30 · Anatomie Studio London · £29–£70
+- [London Midweek Embodied Play-Fight](https://psyconnect.london/e/london-midweek-embodied-play-fight/) — 18:30 – 21:30 · east London · £25–£40
+- [Breathing with Brothers - East London (E15)](https://psyconnect.london/e/breathing-with-brothers-east-london-e15/) — 19:00 – 21:00 · E15
+- [Introduction to Sufi Meditation](https://psyconnect.london/e/introduction-to-sufi-meditation/) — 19:00 – 21:00 · School of Sufi Teaching · Free · Sufi whirling
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2027-01-20/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+## Thursday 21 January 2027
+
+- [Free Your Body with Qigong](https://psyconnect.london/e/free-your-body-with-qigong-2027-01-21/) — 18:30 – 19:30 · Colet House · qigong
+- [T.W.C (Thursday Waves Community)](https://psyconnect.london/e/t-w-c-thursday-waves-community-2027-01-21/) — 20:00 – 22:00 · north London · ecstatic dance, 5Rhythms
+
+## Friday 22 January 2027
+
+- [Cacao Community](https://psyconnect.london/e/cacao-community-2027-01-22/) — 10:00 – 11:30 · Om Being · £10 · cacao ceremony
+- [The Enneagram: Know Your Type, Awaken Your Soul ~ London](https://psyconnect.london/e/the-enneagram-know-your-type-awaken-your-soul-london/) — 18:00 – 21:00 · Tara Yoga Centre
+- [Heart Circle - a place to pause, reconnect & explore what it means to be alive in these changing times](https://psyconnect.london/e/heart-circle-a-place-to-pause-reconnect-explore-what-it-means-to-be-aliv/) — 18:00 – 20:00 · Paper Garden · Free · somatic practice
+- [Masnavi Inner Reading](https://psyconnect.london/e/masnavi-inner-reading-2027-01-22/) — 18:00 – 19:30 · Colet House · Free
+- [Women’s Shamanic Breathwork®: An Embodied Journey Back to Yourself](https://psyconnect.london/e/women-s-shamanic-breathwork-an-embodied-journey-back-to-yourself/) — 18:30 – 21:00 · BPM STUDIOS · £25–£45 · breathwork, shamanic journeys
+- [Vocal Improv Medicine - January Singing Workshop & Sound Journey to Rewild our Voice with Kat Bonny](https://psyconnect.london/e/vocal-improv-medicine-january-singing-workshop-sound-journey-to-rewild-o/) — 18:45 – 21:45 · Skylight Centre · £22–£44 · sound bath, somatic practice
+- [Gong Bath Healing Circle](https://psyconnect.london/e/gong-bath-healing-circle-2027-01-22/) — 19:00 – 20:10 · Prana Voice - Holistic Well-Being · £22 · sound bath
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-01-22/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+- [Whirling Dervish Slow Turning Practice](https://psyconnect.london/e/whirling-dervish-slow-turning-practice/) — 19:45 – 20:30 · Colet House · Sufi whirling
+
+## Saturday 23 January 2027
+
+- [Drop-In Tai Chi](https://psyconnect.london/e/drop-in-tai-chi/) — 10:00 – 11:00 · Colet House · qigong
+- [5Rhythms® with Judit Juhasz — Saturday mornings at Eastway Baths](https://psyconnect.london/e/5rhythms-with-judit-juhasz-saturday-mornings-at-eastway-baths/) — 10:30 – 12:30 · east London · £15–£24 · ecstatic dance, 5Rhythms
+- [We are nature - mindfulness, somatics, permaculture](https://psyconnect.london/e/we-are-nature-mindfulness-somatics-permaculture/) — 10:30 – 16:30 · Paper Garden · Free · somatic practice
+- [Embodied Creative Flow Circle](https://psyconnect.london/e/embodied-creative-flow-circle/) — 13:00 – 15:30 · Seven Sisters · £11.11–£22.22 · ecstatic dance, somatic practice
+- [Rope Ritual & Sacred Play](https://psyconnect.london/e/rope-ritual-sacred-play/) — 14:00 – 22:00 · north London
+- [Breathwork for Deep Release](https://psyconnect.london/e/breathwork-for-deep-release/) — 15:00 – 17:30 · Prana Voice - Holistic Well-Being · £39 · breathwork, somatic practice
+- [CATHARSIS - Electronica and Psychedelic Trance - Ecstatic Dance London](https://psyconnect.london/e/catharsis-electronica-and-psychedelic-trance-ecstatic-dance-london/) — 19:00 – 22:00 · Near Tufnell Park · £16.96–£27.80 · ecstatic dance, cacao ceremony
+- [Tantric Slow Dating for Women (London)](https://psyconnect.london/e/tantric-slow-dating-for-women-london/) — 19:00 – 22:00 · Skylight Centre · £22.38–£50 · tantra
+
+## Sunday 24 January 2027
+
+- [Healing Arts Tantric Massage Workshop](https://psyconnect.london/e/healing-arts-tantric-massage-workshop/) — 14:00 – 20:00 · north London · £222–£333 · tantra
+- [Naked Techno Ceilidh](https://psyconnect.london/e/naked-techno-ceilidh/) — 15:00 – 20:30 · The Bath House · £0–£43.50 · sound bath, authentic relating
+
+## Monday 25 January 2027
+
+- [Good Company with Richard Lang](https://psyconnect.london/e/good-company-with-richard-lang/) — 18:00 – 20:00 · Colet House
+- [Hampstead & Highgate: January 2027 Meeting](https://psyconnect.london/e/hampstead-highgate-january-2027-meeting/) — 18:30 – 20:45 · Lauderdale House, N6 5HG · £10
+- [The Movements](https://psyconnect.london/e/the-movements-2027-01-25/) — 20:00 · Colet House · Free
+- [5 Rhythms - a KC DC dance](https://psyconnect.london/e/5-rhythms-a-kc-dc-dance/) — 20:15 – 22:15 · west London · £15–£20 · ecstatic dance, 5Rhythms
+
+## Tuesday 26 January 2027
+
+- [Offline Reading Party | Vibe · Adam Grant | TOC x Penguin Random House | Kindred, Hammersmith](https://psyconnect.london/e/offline-reading-party-vibe-adam-grant-toc-x-penguin-random-house-kindred/) — 18:30 – 20:45 · Kindred
+- [Modal x Dex: Climb with Olympian Molly Thompson-Smith](https://psyconnect.london/e/modal-x-dex-climb-with-olympian-molly-thompson-smith/) — 18:30 – 20:30 · east London · Free
+- [Human Garage Fascia Maneuver Workshop](https://psyconnect.london/e/human-garage-fascia-maneuver-workshop-2027-01-26/) — 19:00 – 20:30 · Colet House
+
+## Wednesday 27 January 2027
+
+- [5Rhythms with Flow](https://psyconnect.london/e/5rhythms-with-flow-2027-01-27/) — 19:00 – 21:00 · Colet House · ecstatic dance, 5Rhythms
+
+## Thursday 28 January 2027
+
+- [Free Your Body with Qigong](https://psyconnect.london/e/free-your-body-with-qigong-2027-01-28/) — 18:30 – 19:30 · Colet House · qigong
+- [T.W.C (Thursday Waves Community)](https://psyconnect.london/e/t-w-c-thursday-waves-community-2027-01-28/) — 20:00 – 22:00 · north London · ecstatic dance, 5Rhythms
+
+## Friday 29 January 2027
+
+- [Masnavi Inner Reading](https://psyconnect.london/e/masnavi-inner-reading-2027-01-29/) — 18:00 – 19:30 · Colet House · Free
+- [Free Friday Philosophy: Desire](https://psyconnect.london/e/free-friday-philosophy-desire/) — 18:50 – 21:00 · central London
+- [LiveRhythms Dance – Dance Kew](https://psyconnect.london/e/liverhythms-dance-dance-kew/) — 19:30 – 21:30 · west London · £7.50–£25 · ecstatic dance, 5Rhythms
+- [Pasta Party at @Lina Stores](https://psyconnect.london/e/pasta-party-at-lina-stores/) — 19:30 – 02:30 · central London
+
+## Saturday 30 January 2027
+
+- [Introduction to Myofascial Energetic Release (MER) London: JANUARY](https://psyconnect.london/e/introduction-to-myofascial-energetic-release-mer-london-january/) — 09:00 – 18:00 · Millers Way Project · £299–£349
+- [Drop-In Tai Chi](https://psyconnect.london/e/drop-in-tai-chi-2027-01-30/) — 10:00 – 11:00 · Colet House · qigong
+- [Headless Way: A day with Richard Lang in London](https://psyconnect.london/e/headless-way-a-day-with-richard-lang-in-london/) — 10:00 – 16:00 · Stoke Newington · £0–£55
+- [Tantric Trance Dance - a blindfolded Tantric-Shamanic Dance Process](https://psyconnect.london/e/tantric-trance-dance-a-blindfolded-tantric-shamanic-dance-process/) — 11:45 – 14:30 · Near Tufnell Park · £33.22–£49.46 · ecstatic dance, cacao ceremony, tantra, shamanic journeys
+- [THE RITUAL: Tantric Trance Dance, Conscious Connections & Ecstatic Dance](https://psyconnect.london/e/the-ritual-tantric-trance-dance-conscious-connections-ecstatic-dance/) — 11:45 – 22:00 · Near Tufnell Park · £16.96–£71.13 · ecstatic dance, cacao ceremony, tantra, shamanic journeys
+- [The Awakening- A Sacred Kink Temple](https://psyconnect.london/e/the-awakening-a-sacred-kink-temple/) — 14:00 – 20:00 · Anatomie Studio London · £0–£99
+- [Knit + Cha](https://psyconnect.london/e/knit-cha/) — 15:00 – 17:30 · ESEA Community Centre
+- [THE GATHERING: Human Connection Ritual & Breathwork](https://psyconnect.london/e/the-gathering-human-connection-ritual-breathwork/) — 15:30 – 17:45 · Near Tufnell Park · £22.38–£33.22 · ecstatic dance, cacao ceremony, breathwork
+- [Shamanic Bass Temple - an Ecstatic Shamanic Dance Journey & Cacao Ceremony](https://psyconnect.london/e/shamanic-bass-temple-an-ecstatic-shamanic-dance-journey-cacao-ceremony/) — 19:00 – 21:00 · Near Tufnell Park · £16.96–£27.80 · ecstatic dance, cacao ceremony, shamanic journeys
+
+## Sunday 31 January 2027
+
+- [Where We Begin - Grounding Through The Root Chakra (Kundalini)](https://psyconnect.london/e/where-we-begin-grounding-through-the-root-chakra-kundalini/) — 09:30 – 11:00 · The ARC Cafe · £22 · breathwork
+- [Tantra Fundamentals](https://psyconnect.london/e/tantra-fundamentals/) — 11:00 – 13:00 · Roots And Wings Studio · £25.19–£35.88 · tantra
+- [Tantra Masterclass: Soul Dripping Devotion](https://psyconnect.london/e/tantra-masterclass-soul-dripping-devotion/) — 14:00 – 17:00 · Roots And Wings Studio · £48.72–£70.11 · tantra
+- [UNINHIBITED](https://psyconnect.london/e/uninhibited/) — 15:00 – 20:00 · central London
+
+## Tuesday 2 February 2027
+
+- [The Psychology of Limerence](https://psyconnect.london/e/the-psychology-of-limerence/) — 19:00 – 21:30 · The Blues Kitchen Brixton · £14–£37
+
+## Wednesday 3 February 2027
+
+- [360° Immersive Sound Bath at Paddington Square, London](https://psyconnect.london/e/360-immersive-sound-bath-at-paddington-square-london/) — 18:30 – 19:30 · 1 Paddington Square · £25–£30 · sound bath
+- [The Mythology of Ancient Egypt](https://psyconnect.london/e/the-mythology-of-ancient-egypt/) — 19:00 – 21:30 · 21 Soho · £14–£37
+
+## Friday 5 February 2027
+
+- [Serpent & The Dove](https://psyconnect.london/e/serpent-the-dove/) — 18:15 – 21:30 · east London · £15–£20 · ecstatic dance, 5Rhythms, somatic practice
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-02-05/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 6 February 2027
+
+- [ConsciousCafe London Lunch](https://psyconnect.london/e/consciouscafe-london-lunch/) — 12:30 – 15:30 · £5
+- [The Goddess Table](https://psyconnect.london/e/the-goddess-table/) — 13:30 – 18:30 · Private home, Catford, London · £80–£140
+- [Monthly | Sounding Circle w/ NYX](https://psyconnect.london/e/monthly-sounding-circle-w-nyx/) — 14:00 – 16:00 · Om Being · £25
+
+## Sunday 7 February 2027
+
+- [Sapphic Salon - SOIREE](https://psyconnect.london/e/sapphic-salon-soiree/) — 14:00 – 20:00 · £55–£130
+
+## Monday 8 February 2027
+
+- [Talks in the Pub: The Art of Loving Without Losing Yourself](https://psyconnect.london/e/talks-in-the-pub-the-art-of-loving-without-losing-yourself/) — 18:00 – 19:30 · The Star By Liverpool Street · £15–£18
+- [How To Thrive At 40: Gemma Atkinson's guide to thriving at 40 and beyond](https://psyconnect.london/e/how-to-thrive-at-40-gemma-atkinson-s-guide-to-thriving-at-40-and-beyond/) — 19:00 – 21:30 · 21Soho · £14–£38
+- [Talks in the Pub: Attachment Styles & Breaking Bad Habits in Relationships](https://psyconnect.london/e/talks-in-the-pub-attachment-styles-breaking-bad-habits-in-relationships/) — 20:00 – 21:30 · The Star By Liverpool Street · £15–£18
+- [Celebration - a KC DC dance](https://psyconnect.london/e/celebration-a-kc-dc-dance/) — 20:15 – 22:15 · west London · £15–£20 · ecstatic dance
+
+## Wednesday 10 February 2027
+
+- [Psychedelics & Relationships: Intimacy, Love and Beyond](https://psyconnect.london/e/psychedelics-relationships-intimacy-love-and-beyond/) — 19:00 – 21:30 · 21Soho · £14–£36
+
+## Thursday 11 February 2027
+
+- [Reinventing Your Life: 21 Questions to Unlock Your True Self](https://psyconnect.london/e/reinventing-your-life-21-questions-to-unlock-your-true-self/) — 19:00 – 21:30 · Cecil Sharp House · £14–£39
+
+## Friday 12 February 2027
+
+- [Double Holotropic Breathwork ® - Experiential Weekend](https://psyconnect.london/e/double-holotropic-breathwork-experiential-weekend/) — 18:00 – 13:30 · Colet House · £350–£565 · breathwork
+- [Candlelight Couples Yoga ~ London](https://psyconnect.london/e/candlelight-couples-yoga-london/) — 19:00 – 21:00 · Tara Yoga Centre
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-02-12/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+- [Special | Deep Listening Room w/ Tauceti](https://psyconnect.london/e/special-deep-listening-room-w-tauceti/) — 20:00 – 23:00 · Om Being · £25
+
+## Saturday 13 February 2027
+
+- [Embracing Grief: A One-Day Community Journey (London)](https://psyconnect.london/e/embracing-grief-a-one-day-community-journey-london/) — 10:00 – 18:00 · Hackney · £0–£140
+- [Tantra Fundamentals](https://psyconnect.london/e/tantra-fundamentals-2027-02-13/) — 11:00 – 13:00 · OMNOM Islington · £25.19–£35.88 · tantra
+- [PsySoc Community Walks, Speed-Friending & Nature Connection](https://psyconnect.london/e/psysoc-community-walks-speed-friending-nature-connection/) — 11:30 – 13:30 · Hampstead Heath · £0–£8
+- [London Authentic Dating | Exploring the Patterns We Bring In Love](https://psyconnect.london/e/london-authentic-dating-exploring-the-patterns-we-bring-in-love/) — 12:45 – 16:15 · Zen Yoga · £32–£38 · authentic relating
+- [Inner Rainbow Rise Ecstatic Dance](https://psyconnect.london/e/inner-rainbow-rise-ecstatic-dance-2027-02-13/) — 13:00 – 15:30 · North London · £8.88–£33.33 · ecstatic dance
+- [Tantric Lover Masterclass](https://psyconnect.london/e/tantric-lover-masterclass/) — 14:00 – 17:00 · OMNOM Islington · £48.72–£70.11 · tantra
+
+## Sunday 14 February 2027
+
+- [Valentine’s Tantric Masterclass](https://psyconnect.london/e/valentine-s-tantric-masterclass/) — 13:00 – 16:00 · OMNOM Islington · £48.72–£70.11 · tantra
+- [Ignite the Warrior Within with Franko Heke | Haka Workshop](https://psyconnect.london/e/ignite-the-warrior-within-with-franko-heke-haka-workshop/) — 13:45 – 16:00 · east London · £40 · breathwork, somatic practice
+- [The Ceremony of Aroha With Franko Heke](https://psyconnect.london/e/the-ceremony-of-aroha-with-franko-heke/) — 17:00 – 21:30 · east London · £29–£39 · ecstatic dance
+
+## Monday 15 February 2027
+
+- [A Farewell to Screen Addictions - A Four Week Course](https://psyconnect.london/e/a-farewell-to-screen-addictions-a-four-week-course/) — 19:00 – 20:30 · Firepit Art Gallery and Studios CIC · £0–£120
+
+## Wednesday 17 February 2027
+
+- [Shroomshop London: Mushroom Cultivation Workshop](https://psyconnect.london/e/shroomshop-london-mushroom-cultivation-workshop/) — 18:00 – 21:30 · Love Shack · £40–£50
+- [London Midweek Embodied Play-Fight](https://psyconnect.london/e/london-midweek-embodied-play-fight-2027-02-17/) — 18:30 – 21:30 · east London · £25–£40
+- [Embodied play fighting](https://psyconnect.london/e/embodied-play-fighting-2027-02-17/) — 18:30 – 21:30 · Anatomie Studio London · £29–£70
+- [Breathing with Brothers - East London (E15)](https://psyconnect.london/e/breathing-with-brothers-east-london-e15-2027-02-17/) — 19:00 – 21:00 · E15
+
+## Thursday 18 February 2027
+
+- [In-Person Systemic & Family Constellations Evening Workshop](https://psyconnect.london/e/in-person-systemic-family-constellations-evening-workshop-2027-02-18/) — 18:30 – 21:45 · 9 Broadhurst Mansions · £35 · family constellations
+
+## Friday 19 February 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-02-19/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+- [Special | Acid Chess Club](https://psyconnect.london/e/special-acid-chess-club/) — 20:00 – 23:00 · Om Being · £7.50
+
+## Saturday 20 February 2027
+
+- [Sharing the Headless Way: A weekend facilitator training with Richard Lang](https://psyconnect.london/e/sharing-the-headless-way-a-weekend-facilitator-training-with-richard-lan/) — 10:00 – 17:00 · Stoke Newington · £0–£140
+- [Music Is the Healing Force of the Universe](https://psyconnect.london/e/music-is-the-healing-force-of-the-universe/) — 14:00 – 21:00 · west London · ecstatic dance, 5Rhythms
+- [Luminous Conscious Dance Full Moon](https://psyconnect.london/e/luminous-conscious-dance-full-moon-2027-02-20/) — 18:00 – 21:00 · St Mary's Hornsey Rise · £15.87–£21.29 · ecstatic dance
+
+## Sunday 21 February 2027
+
+- [Awaken](https://psyconnect.london/e/awaken/) — 10:00 – 14:00 · central London · £60–£70
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-02-21/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Monday 22 February 2027
+
+- [Talks in the Pub: The Psychology of Sleep Paralysis](https://psyconnect.london/e/talks-in-the-pub-the-psychology-of-sleep-paralysis/) — 18:00 – 19:30 · The Star By Liverpool Street · £14–£17
+- [The History of Death: Grave robbing, rituals, funeral practices](https://psyconnect.london/e/the-history-of-death-grave-robbing-rituals-funeral-practices/) — 19:00 – 21:30 · 21 Soho · £14–£37
+- [5 Rhythms - a KC DC dance](https://psyconnect.london/e/5-rhythms-a-kc-dc-dance-2027-02-22/) — 20:15 – 22:15 · west London · £15–£20 · ecstatic dance, 5Rhythms
+
+## Tuesday 23 February 2027
+
+- [The Hidden World of English Magic](https://psyconnect.london/e/the-hidden-world-of-english-magic/) — 19:00 – 21:30 · The Blues Kitchen Brixton · £14–£37
+
+## Wednesday 24 February 2027
+
+- [PsySoc Social: Speed-Friending & Psychedelic Storytelling](https://psyconnect.london/e/psysoc-social-speed-friending-psychedelic-storytelling/) — 18:45 – 21:45 · Love Shack · £0–£20
+
+## Friday 26 February 2027
+
+- [Vocal Improv Medicine - February Singing Workshop & Sound Journey to Rewild our Voice with Kat Bonny](https://psyconnect.london/e/vocal-improv-medicine-february-singing-workshop-sound-journey-to-rewild/) — 18:45 – 21:45 · Skylight Centre · £22–£44 · sound bath, somatic practice
+- [Discourse: Rare disease diagnosis in the age of big data (Theatre)](https://psyconnect.london/e/discourse-rare-disease-diagnosis-in-the-age-of-big-data-theatre/) — 19:20 – 20:45 · The Royal Institution of Great Britain · £0–£21.44
+- [LiveRhythms Dance – Dance Kew](https://psyconnect.london/e/liverhythms-dance-dance-kew-2027-02-26/) — 19:30 – 21:30 · west London · £7.50–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 27 February 2027
+
+- [Sex Club: London - Weekend Retreat II](https://psyconnect.london/e/sex-club-london-weekend-retreat-ii/) — 11:00 – 17:30 · Here + Now N16 · £70–£330
+- [Embodied Creative Flow Circle](https://psyconnect.london/e/embodied-creative-flow-circle-2027-02-27/) — 13:00 – 15:30 · Seven Sisters · £11.11–£22.22 · ecstatic dance, somatic practice
+- [CI Playfighting & Contact Improvisation — Stroud](https://psyconnect.london/e/ci-playfighting-contact-improvisation-stroud/) — 14:00 – 19:00 · west London · contact improvisation
+- [Minute six: The truth behind emergency response](https://psyconnect.london/e/minute-six-the-truth-behind-emergency-response/) — 19:00 – 20:30 · The Royal Institution · £7.90–£21.44
+
+## Sunday 28 February 2027
+
+- [Daylong Meeting with Amoda Maa](https://psyconnect.london/e/daylong-meeting-with-amoda-maa/) — 11:00 – 15:30 · Colet House
+- [Voice DNA: Individuation - Collaborative Vocal Improv Series with Uran Apak](https://psyconnect.london/e/voice-dna-individuation-collaborative-vocal-improv-series-with-uran-apak/) — 15:00 – 17:30 · 51 Barnsbury Street · £25–£45 · somatic practice
+
+## Friday 5 March 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-03-05/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 6 March 2027
+
+- [Tantric Sisterhood | A Women's-Only Full-Day Tantra Workshop | 6th March](https://psyconnect.london/e/tantric-sisterhood-a-women-s-only-full-day-tantra-workshop-6th-march/) — 11:00 – 19:30 · Roots And Wings Studio · £49.50–£115 · ecstatic dance, cacao ceremony, tantra
+- [Monthly | Sounding Circle w/ NYX](https://psyconnect.london/e/monthly-sounding-circle-w-nyx-2027-03-06/) — 14:00 – 16:00 · Om Being · £25
+- [Tending the Heart: A Communal Grief Ritual (London)](https://psyconnect.london/e/tending-the-heart-a-communal-grief-ritual-london/) — 15:00 – 19:00 · Old School Rooms · £0–£80
+- [PNEUMA - a collaboration between Echoes X Deep Sym](https://psyconnect.london/e/pneuma-a-collaboration-between-echoes-x-deep-sym/) — 18:00 – 20:00 · Interlude · £30–£65 · sound bath, breathwork
+
+## Sunday 7 March 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-03-07/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Monday 8 March 2027
+
+- [Equinox - a KC DC dance](https://psyconnect.london/e/equinox-a-kc-dc-dance/) — 20:15 – 22:15 · west London · £15–£20 · ecstatic dance
+
+## Tuesday 9 March 2027
+
+- [Dopamine, Distraction & The Brain](https://psyconnect.london/e/dopamine-distraction-the-brain/) — 18:15 – 20:30 · Genesis Cinema · £14–£36
+
+## Thursday 11 March 2027
+
+- [Conscious Connected Breathwork - Breath of Remembrance](https://psyconnect.london/e/conscious-connected-breathwork-breath-of-remembrance-2027-03-11/) — 18:10 – 21:10 · Colet House · breathwork
+
+## Friday 12 March 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-03-12/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 13 March 2027
+
+- [Love Your Rage: A Day for Womxn to Embody the Wild Within](https://psyconnect.london/e/love-your-rage-a-day-for-womxn-to-embody-the-wild-within/) — 10:00 – 17:00 · A beautiful venue near Alexandra Palace · £95–£145 · sound bath
+- [Nonviolent Communication - Level 1 - Foundation Training - In Person](https://psyconnect.london/e/nonviolent-communication-level-1-foundation-training-in-person/) — 10:00 – 17:15 · 73-81 Southwark Bridge Rd · £290–£430
+- [PsySoc Community Walks, Speed-Friending & Nature Connection](https://psyconnect.london/e/psysoc-community-walks-speed-friending-nature-connection-2027-03-13/) — 11:30 – 13:30 · Hampstead Heath · £0–£8
+- [Inner Rainbow Rise Ecstatic Dance](https://psyconnect.london/e/inner-rainbow-rise-ecstatic-dance-2027-03-13/) — 13:00 – 15:30 · North London · £8.88–£33.33 · ecstatic dance
+
+## Monday 15 March 2027
+
+- [The History of Hangovers and their Healing Remedies - Talks in the Pub](https://psyconnect.london/e/the-history-of-hangovers-and-their-healing-remedies-talks-in-the-pub/) — 20:00 – 21:30 · The Star By Liverpool Street · £14–£17
+
+## Wednesday 17 March 2027
+
+- [Embodied play fighting](https://psyconnect.london/e/embodied-play-fighting-2027-03-17/) — 18:30 – 21:30 · Anatomie Studio London · £29–£70
+- [London Midweek Embodied Play-Fight](https://psyconnect.london/e/london-midweek-embodied-play-fight-2027-03-17/) — 18:30 – 21:30 · east London · £25–£40
+- [Breathing with Brothers - East London (E15)](https://psyconnect.london/e/breathing-with-brothers-east-london-e15-2027-03-17/) — 19:00 – 21:00 · E15
+
+## Friday 19 March 2027
+
+- [Candlelight Couples Yoga ~ London](https://psyconnect.london/e/candlelight-couples-yoga-london-2027-03-19/) — 19:00 – 21:00 · Tara Yoga Centre
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-03-19/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 20 March 2027
+
+- [Being a Man: Weekend Men's Retreat](https://psyconnect.london/e/being-a-man-weekend-men-s-retreat/) — 11:00 – 17:30 · Here and Now · £0–£300
+- [Luminous Conscious Dance Full Moon](https://psyconnect.london/e/luminous-conscious-dance-full-moon-2027-03-20/) — 18:00 – 21:00 · St Mary's Hornsey Rise · £15.87–£21.29 · ecstatic dance
+
+## Monday 22 March 2027
+
+- [Beyond forgetting: How dementia changes the conscious mind](https://psyconnect.london/e/beyond-forgetting-how-dementia-changes-the-conscious-mind/) — 19:00 – 20:30 · The Royal Institution · £7.90–£21.44
+
+## Friday 26 March 2027
+
+- [Kashmiri Massage – A Journey into Deep Connection](https://psyconnect.london/e/kashmiri-massage-a-journey-into-deep-connection/) — 11:00 – 19:00 · Tara Yoga Centre · £295–£335 · tantra, family constellations
+- [Vocal Improv Medicine - March Singing Workshop & Sound Journey to Rewild our Voice with Kat Bonny](https://psyconnect.london/e/vocal-improv-medicine-march-singing-workshop-sound-journey-to-rewild-our/) — 18:45 – 21:45 · Skylight Centre · £22–£44 · sound bath, somatic practice
+- [LiveRhythms Dance – Dance Kew](https://psyconnect.london/e/liverhythms-dance-dance-kew-2027-03-26/) — 19:30 – 21:30 · west London · £7.50–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 27 March 2027
+
+- [Embodied Creative Flow Circle](https://psyconnect.london/e/embodied-creative-flow-circle-2027-03-27/) — 13:00 – 15:30 · Seven Sisters · £11.11–£22.22 · ecstatic dance, somatic practice
+
+## Wednesday 31 March 2027
+
+- [PsySoc Social: Speed-Friending & Psychedelic Storytelling](https://psyconnect.london/e/psysoc-social-speed-friending-psychedelic-storytelling-2027-03-31/) — 18:45 – 21:45 · Love Shack · £0–£20
+
+## Friday 2 April 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-04-02/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 3 April 2027
+
+- [Sex Club: London - Weekend Retreat III](https://psyconnect.london/e/sex-club-london-weekend-retreat-iii/) — 11:00 – 16:30 · soma hOMe · £0–£330
+- [Monthly | Sounding Circle w/ NYX](https://psyconnect.london/e/monthly-sounding-circle-w-nyx-2027-04-03/) — 14:00 – 16:00 · Om Being · £25
+
+## Sunday 4 April 2027
+
+- [KAP One-Day Intensive in Wimbledon](https://psyconnect.london/e/kap-one-day-intensive-in-wimbledon/) — 11:00 – 16:00 · Surya Hot Yoga · £138
+
+## Wednesday 7 April 2027
+
+- [In-Person Systemic & Family Constellations Evening Workshop](https://psyconnect.london/e/in-person-systemic-family-constellations-evening-workshop-2027-04-07/) — 18:30 – 21:45 · 9 Broadhurst Mansions · £35 · family constellations
+
+## Thursday 8 April 2027
+
+- [Conscious Connected Breathwork - Breath of Remembrance](https://psyconnect.london/e/conscious-connected-breathwork-breath-of-remembrance-2027-04-08/) — 18:10 – 21:10 · Colet House · breathwork
+
+## Friday 9 April 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-04-09/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Sunday 11 April 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-04-11/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Friday 16 April 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-04-16/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 17 April 2027
+
+- [Embracing Grief: A One-Day Community Journey (London)](https://psyconnect.london/e/embracing-grief-a-one-day-community-journey-london-2027-04-17/) — 10:00 – 18:00 · Hackney · £0–£140
+- [Luminous Conscious Dance Full Moon](https://psyconnect.london/e/luminous-conscious-dance-full-moon-2027-04-17/) — 18:00 – 21:00 · St Mary's Hornsey Rise · £15.87–£21.29 · ecstatic dance
+
+## Friday 23 April 2027
+
+- [Vocal Improv Medicine - April Singing Workshop & Sound Journey to Rewild our Voice with Kat Bonny](https://psyconnect.london/e/vocal-improv-medicine-april-singing-workshop-sound-journey-to-rewild-our/) — 18:45 – 21:45 · Skylight Centre · £22–£44 · sound bath, somatic practice
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-04-23/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Friday 30 April 2027
+
+- [LiveRhythms Dance – Dance Kew](https://psyconnect.london/e/liverhythms-dance-dance-kew-2027-04-30/) — 19:30 – 21:30 · west London · £7.50–£25 · ecstatic dance, 5Rhythms
+
+## Tuesday 4 May 2027
+
+- [Mapping the Dream in the Field – Dream Constellation Facilitator Training](https://psyconnect.london/e/mapping-the-dream-in-the-field-dream-constellation-facilitator-training/) — 10:00 – 18:00 · Violet Hill Studios · family constellations
+
+## Thursday 6 May 2027
+
+- [Conscious Connected Breathwork - Breath of Remembrance](https://psyconnect.london/e/conscious-connected-breathwork-breath-of-remembrance-2027-05-06/) — 18:10 – 21:10 · Colet House · breathwork
+
+## Friday 7 May 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-05-07/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 8 May 2027
+
+- [Love Your Rage: A Day for Womxn to Embody the Wild Within](https://psyconnect.london/e/love-your-rage-a-day-for-womxn-to-embody-the-wild-within-2027-05-08/) — 10:00 – 17:00 · A beautiful venue near Alexandra Palace · £95–£145 · sound bath
+
+## Sunday 9 May 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-05-09/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Friday 14 May 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-05-14/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 15 May 2027
+
+- [Embracing Grief: A Weekend Community Journey (London)](https://psyconnect.london/e/embracing-grief-a-weekend-community-journey-london-2027-05-15/) — 10:00 – 18:00 · Clapton Square · £0–£255
+- [Luminous Conscious Dance Full Moon](https://psyconnect.london/e/luminous-conscious-dance-full-moon-2027-05-15/) — 18:00 – 21:00 · St Mary's Hornsey Rise · £15.87–£21.29 · ecstatic dance
+
+## Sunday 16 May 2027
+
+- [Mose: Dance Meditation | Spring Tour 2027](https://psyconnect.london/e/mose-dance-meditation-spring-tour-2027/) — 18:00 – 22:00 · Village Underground · £35–£49 · ecstatic dance, cacao ceremony
+
+## Friday 21 May 2027
+
+- [Vocal Improv Medicine - May Singing Workshop & Sound Journey to Rewild our Voice with Kat Bonny](https://psyconnect.london/e/vocal-improv-medicine-may-singing-workshop-sound-journey-to-rewild-our-v/) — 18:45 – 21:45 · Skylight Centre · £22–£44 · sound bath, somatic practice
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-05-21/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Sunday 30 May 2027
+
+- [Holistic Marketplace & Chinese Tea Ceremony](https://psyconnect.london/e/holistic-marketplace-chinese-tea-ceremony/) — 15:00 – 19:00 · The Amadeus · £5–£25
+- [Into Stillness: Christian Dimarco Concert (Sound Journey)](https://psyconnect.london/e/into-stillness-christian-dimarco-concert-sound-journey/) — 16:00 – 18:00 · The Amadeus · £35–£45 · sound bath, breathwork
+
+## Thursday 3 June 2027
+
+- [Conscious Connected Breathwork - Breath of Remembrance](https://psyconnect.london/e/conscious-connected-breathwork-breath-of-remembrance-2027-06-03/) — 18:10 – 21:10 · Colet House · breathwork
+
+## Friday 4 June 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-06-04/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Tuesday 8 June 2027
+
+- [In-Person Systemic & Family Constellations Evening Workshop](https://psyconnect.london/e/in-person-systemic-family-constellations-evening-workshop-2027-06-08/) — 18:30 – 21:45 · 9 Broadhurst Mansions · £35 · family constellations
+
+## Friday 11 June 2027
+
+- [Vocal Improv Medicine - June Singing Workshop & Sound Journey to Rewild our Voice with Kat Bonny](https://psyconnect.london/e/vocal-improv-medicine-june-singing-workshop-sound-journey-to-rewild-our/) — 18:45 – 21:45 · Skylight Centre · £22–£44 · sound bath, somatic practice
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-06-11/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 12 June 2027
+
+- [Embracing Grief: A One-Day Community Journey (London)](https://psyconnect.london/e/embracing-grief-a-one-day-community-journey-london-2027-06-12/) — 10:00 – 18:00 · Hackney · £0–£140
+
+## Sunday 13 June 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-06-13/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Monday 14 June 2027
+
+- [In-Person Systemic & Family Constellations Evening Workshop](https://psyconnect.london/e/in-person-systemic-family-constellations-evening-workshop-2027-06-14/) — 18:30 – 21:45 · 9 Broadhurst Mansions · £35 · family constellations
+
+## Friday 2 July 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-07-02/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Sunday 4 July 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-07-04/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Friday 9 July 2027
+
+- [5Rhythms Dance – Dance Kew](https://psyconnect.london/e/5rhythms-dance-dance-kew-2027-07-09/) — 19:30 – 21:30 · west London · £6–£25 · ecstatic dance, 5Rhythms
+
+## Thursday 15 July 2027
+
+- [Conscious Connected Breathwork - Breath of Remembrance](https://psyconnect.london/e/conscious-connected-breathwork-breath-of-remembrance-2027-07-15/) — 18:10 – 21:10 · Colet House · breathwork
+
+## Saturday 17 July 2027
+
+- [Nonviolent Communication - Level 1 - Foundation Training - In Person](https://psyconnect.london/e/nonviolent-communication-level-1-foundation-training-in-person-2027-07-17/) — 10:00 – 17:15 · 73-81 Southwark Bridge Rd · £290–£430
+
+## Friday 30 July 2027
+
+- [LiveRhythms Dance – Dance Kew](https://psyconnect.london/e/liverhythms-dance-dance-kew-2027-07-30/) — 19:30 – 21:30 · west London · £7.50–£25 · ecstatic dance, 5Rhythms
+
+## Sunday 12 September 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-09-12/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Sunday 10 October 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-10-10/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Friday 29 October 2027
+
+- [LiveRhythms Dance – Dance Kew](https://psyconnect.london/e/liverhythms-dance-dance-kew-2027-10-29/) — 19:30 – 21:30 · west London · £7.50–£25 · ecstatic dance, 5Rhythms
+
+## Saturday 13 November 2027
+
+- [Nonviolent Communication - Level 1 - Foundation Training - In Person](https://psyconnect.london/e/nonviolent-communication-level-1-foundation-training-in-person-2027-11-13/) — 10:00 – 17:15 · 73-81 Southwark Bridge Rd · £290–£430
+
+## Sunday 28 November 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-11-28/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations
+
+## Sunday 5 December 2027
+
+- [Systemic & Family Constellations IN-PERSON Full-Day Workshop](https://psyconnect.london/e/systemic-family-constellations-in-person-full-day-workshop-2027-12-05/) — 10:00 – 18:00 · Kailash Centre · £45 · family constellations

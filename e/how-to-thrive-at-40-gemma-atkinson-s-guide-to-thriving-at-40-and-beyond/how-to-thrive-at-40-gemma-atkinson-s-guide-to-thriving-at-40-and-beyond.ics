@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2007573984831@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270208T190000Z
+DTEND:20270208T213000Z
+SUMMARY:How To Thrive At 40: Gemma Atkinson's guide to thriving at 40 and b
+ eyond
+LOCATION:21Soho\, 3-5 Sutton Row\, London\, W1D 4NR
+DESCRIPTION:Gemma Atkinson shares practical\, evidence-backed advice on nut
+ rition\, fitness and wellbeing for life from your 40s onwards.\n\nTickets 
+ & details: https://www.eventbrite.co.uk/e/how-to-thrive-at-40-gemma-atkins
+ ons-guide-to-thriving-at-40-and-beyond-tickets-2007573984831?utm_source=ps
+ yconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.l
+ ondon/e/how-to-thrive-at-40-gemma-atkinson-s-guide-to-thriving-at-40-and-b
+ eyond/
+URL:https://www.eventbrite.co.uk/e/how-to-thrive-at-40-gemma-atkinsons-guid
+ e-to-thriving-at-40-and-beyond-tickets-2007573984831
+END:VEVENT
+END:VCALENDAR

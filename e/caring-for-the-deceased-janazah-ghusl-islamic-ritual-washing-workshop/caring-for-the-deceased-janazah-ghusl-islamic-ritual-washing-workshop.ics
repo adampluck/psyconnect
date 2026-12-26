@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2007707835181@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T133000Z
+DTEND:20270116T160000Z
+SUMMARY:Caring for the Deceased: Janazah Ghusl (Islamic Ritual Washing) Wor
+ kshop
+LOCATION:School of Sufi Teaching\, 253 Globe Road\, London\, E2 0JD
+DESCRIPTION:Learn the Islamic art of janazah ghusl\, the sacred washing and
+  preparation of the deceased for burial\, in a free practical session.\n\n
+ Tickets & details: https://www.eventbrite.co.uk/e/caring-for-the-deceased-
+ janazah-ghusl-islamic-ritual-washing-workshop-tickets-2007707835181?utm_so
+ urce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyco
+ nnect.london/e/caring-for-the-deceased-janazah-ghusl-islamic-ritual-washin
+ g-workshop/
+URL:https://www.eventbrite.co.uk/e/caring-for-the-deceased-janazah-ghusl-is
+ lamic-ritual-washing-workshop-tickets-2007707835181
+END:VEVENT
+END:VCALENDAR

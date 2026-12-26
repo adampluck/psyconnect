@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2306bdba3bc9eef2faa7df@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270326T110000Z
+DTEND:20270327T190000Z
+SUMMARY:Kashmiri Massage – A Journey into Deep Connection
+LOCATION:Tara Yoga Centre\, Ironmonger Row\, London\, UK
+DESCRIPTION:A two-day Kashmiri Tantra massage workshop with Abhika\, blendi
+ ng asana-led touch\, meditation and ceremony for couples and trusted partn
+ ers.\n\nTickets & details: https://dandelion.events/events/6b2306bdba3bc9e
+ ef2faa7df?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnec
+ t: https://psyconnect.london/e/kashmiri-massage-a-journey-into-deep-connec
+ tion/
+URL:https://dandelion.events/events/6b2306bdba3bc9eef2faa7df
+END:VEVENT
+END:VCALENDAR

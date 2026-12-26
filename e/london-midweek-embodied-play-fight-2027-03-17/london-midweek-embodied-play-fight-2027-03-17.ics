@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-9a8753f5-8661-43c8-b83c-3fafbd6a368c@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270317T183000Z
+DTEND:20270317T213000Z
+SUMMARY:London Midweek Embodied Play-Fight
+LOCATION:Queens Road Peckham\, London
+DESCRIPTION:Learn to play-fight with consent and care in Peckham\, finding 
+ your body's gentleness and wildness through non-verbal connection with str
+ ange\n\nTickets & details: https://soullinkhub.com/event/9a8753f5-8661-43c
+ 8-b83c-3fafbd6a368c?utm_source=psyconnect.london&utm_medium=referral\n\nOn
+  PsyConnect: https://psyconnect.london/e/london-midweek-embodied-play-figh
+ t-2027-03-17/
+URL:https://soullinkhub.com/event/9a8753f5-8661-43c8-b83c-3fafbd6a368c
+END:VEVENT
+END:VCALENDAR

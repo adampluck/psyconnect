@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-e49f5a90-2b2a-4f97-8d3f-bed4975af600-2027-01-07@psyconnect
+ .london
+DTSTAMP:20261226T114841Z
+DTSTART:20270107T183000Z
+DTEND:20270107T193000Z
+SUMMARY:Free Your Body with Qigong
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Eight Thursday evenings learning the Jin Mai Gong system\, a Qi
+ gong flow to loosen tension and get your energy moving.\n\nTickets & detai
+ ls: https://www.tickettailor.com/events/thestudysociety/2584430?utm_source
+ =psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnec
+ t.london/e/free-your-body-with-qigong/
+URL:https://www.tickettailor.com/events/thestudysociety/2584430
+END:VEVENT
+END:VCALENDAR

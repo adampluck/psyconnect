@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-ff73f1bd-de05-4716-bbf0-50741afc0da8@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270123T103000Z
+DTEND:20270123T123000Z
+SUMMARY:5Rhythms® with Judit Juhasz — Saturday mornings at Eastway Baths
+LOCATION:Eastway Baths\, 80 Eastway\, Hackney Wick\, London E9 5JH
+DESCRIPTION:Move through the five 5Rhythms with Judit Juhasz at Eastway Bat
+ hs\, no steps to learn\, just you and the music on a Saturday morning.\n\n
+ Tickets & details: https://soullinkhub.com/event/ff73f1bd-de05-4716-bbf0-5
+ 0741afc0da8?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConn
+ ect: https://psyconnect.london/e/5rhythms-with-judit-juhasz-saturday-morni
+ ngs-at-eastway-baths/
+URL:https://soullinkhub.com/event/ff73f1bd-de05-4716-bbf0-50741afc0da8
+END:VEVENT
+END:VCALENDAR

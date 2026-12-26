@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2007020352903@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270102T103000Z
+DTEND:20270102T123000Z
+SUMMARY:Introduction to Sufi Meditation - Saturday morning class
+LOCATION:School of Sufi Teaching\, 253 Globe Road\, London\, E2 0JD
+DESCRIPTION:A free Saturday morning taster of silent Sufi meditation\, a ge
+ ntle way to try stillness before committing to anything.\n\nTickets & deta
+ ils: https://www.eventbrite.co.uk/e/introduction-to-sufi-meditation-saturd
+ ay-morning-class-tickets-2007020352903?utm_source=psyconnect.london&utm_me
+ dium=referral\n\nOn PsyConnect: https://psyconnect.london/e/introduction-t
+ o-sufi-meditation-saturday-morning-class/
+URL:https://www.eventbrite.co.uk/e/introduction-to-sufi-meditation-saturday
+ -morning-class-tickets-2007020352903
+END:VEVENT
+END:VCALENDAR

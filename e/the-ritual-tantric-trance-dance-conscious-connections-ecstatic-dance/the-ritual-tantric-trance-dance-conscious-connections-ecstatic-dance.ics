@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2007558551670@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270130T114500Z
+DTEND:20270130T220000Z
+SUMMARY:THE RITUAL: Tantric Trance Dance\, Conscious Connections & Ecstatic
+  Dance
+LOCATION:Near Tufnell Park\, Entrance between nr 51 & 53 Croftdown Road (fo
+ llow the signs)\, London\, NW5 1EL
+DESCRIPTION:A tantric trance dance ritual pairing ecstatic movement with ca
+ cao and conscious connection\, set in a Tufnell Park-area venue.\n\nTicket
+ s & details: https://www.eventbrite.co.uk/e/the-ritual-tantric-trance-danc
+ e-conscious-connections-ecstatic-dance-tickets-2007558551670?utm_source=ps
+ yconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.l
+ ondon/e/the-ritual-tantric-trance-dance-conscious-connections-ecstatic-dan
+ ce/
+URL:https://www.eventbrite.co.uk/e/the-ritual-tantric-trance-dance-consciou
+ s-connections-ecstatic-dance-tickets-2007558551670
+END:VEVENT
+END:VCALENDAR

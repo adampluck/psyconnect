@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-79bf51cc-1eff-4f51-bd5a-b1ae18ac11d8@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270118T180000Z
+DTEND:20270118T200000Z
+SUMMARY:Good Company with Ailon Freedman
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Ailon Freedman\, a yogi\, drummer and clown\, leads a stretch a
+ nd a Mandala of You session\, weaving his many paths into one practice.\n\
+ nTickets & details: https://www.tickettailor.com/events/thestudysociety/99
+ 6871/select-date?utm_source=psyconnect.london&utm_medium=referral\n\nOn Ps
+ yConnect: https://psyconnect.london/e/good-company-with-ailon-freedman/
+URL:https://www.tickettailor.com/events/thestudysociety/996871/select-date
+END:VEVENT
+END:VCALENDAR

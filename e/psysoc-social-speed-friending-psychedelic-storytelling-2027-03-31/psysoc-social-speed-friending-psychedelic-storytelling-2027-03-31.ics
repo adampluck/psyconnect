@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2a4fd9bc0ed718716d352e@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270331T174500Z
+DTEND:20270331T204500Z
+SUMMARY:PsySoc Social: Speed-Friending & Psychedelic Storytelling
+LOCATION:Love Shack\, Cambridge Heath Road\, London\, UK
+DESCRIPTION:Ten-minute one-on-one conversations built from the 36 Questions
+  to Intimacy\, then open-mic psychedelic stories told off-the-cuff.\n\nTic
+ kets & details: https://dandelion.events/events/6b2a4fd9bc0ed718716d352e?u
+ tm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://
+ psyconnect.london/e/psysoc-social-speed-friending-psychedelic-storytelling
+ -2027-03-31/
+URL:https://dandelion.events/events/6b2a4fd9bc0ed718716d352e
+END:VEVENT
+END:VCALENDAR

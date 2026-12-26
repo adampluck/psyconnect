@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2007758287084@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270315T200000Z
+DTEND:20270315T213000Z
+SUMMARY:The History of Hangovers and their Healing Remedies - Talks in the 
+ Pub
+LOCATION:The Star By Liverpool Street\, 94 Middlesex Street\, London\, E1 7
+ EZ
+DESCRIPTION:A pint in hand while Seed Talks unpacks how hangover cures and 
+ the history of women and pubs have shaped our drinking.\n\nTickets & detai
+ ls: https://www.eventbrite.co.uk/e/the-history-of-hangovers-and-their-heal
+ ing-remedies-talks-in-the-pub-tickets-2007758287084?utm_source=psyconnect.
+ london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/t
+ he-history-of-hangovers-and-their-healing-remedies-talks-in-the-pub/
+URL:https://www.eventbrite.co.uk/e/the-history-of-hangovers-and-their-heali
+ ng-remedies-talks-in-the-pub-tickets-2007758287084
+END:VEVENT
+END:VCALENDAR

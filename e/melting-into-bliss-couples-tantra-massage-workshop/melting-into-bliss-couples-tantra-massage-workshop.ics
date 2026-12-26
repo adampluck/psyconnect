@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006060571170@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T140000Z
+DTEND:20270116T170000Z
+SUMMARY:Melting into Bliss - Couples Tantra Massage Workshop
+LOCATION:Akasa\, Prince Edward Road\, London\, E9 5LX
+DESCRIPTION:Laura Walter guides couples from grounded calm to heightened bl
+ iss through playful\, hands-on tantra massage.\n\nTickets & details: https
+ ://www.eventbrite.co.uk/e/melting-into-bliss-couples-tantra-massage-worksh
+ op-tickets-2006060571170?utm_source=psyconnect.london&utm_medium=referral\
+ n\nOn PsyConnect: https://psyconnect.london/e/melting-into-bliss-couples-t
+ antra-massage-workshop/
+URL:https://www.eventbrite.co.uk/e/melting-into-bliss-couples-tantra-massag
+ e-workshop-tickets-2006060571170
+END:VEVENT
+END:VCALENDAR

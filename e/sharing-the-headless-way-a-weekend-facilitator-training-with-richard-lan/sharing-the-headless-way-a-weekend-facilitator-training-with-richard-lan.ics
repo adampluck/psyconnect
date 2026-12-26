@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2903b87b4d3cc01824428d@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270220T100000Z
+DTEND:20270221T170000Z
+SUMMARY:Sharing the Headless Way: A weekend facilitator training with Richa
+ rd Lang
+LOCATION:Stoke Newington\, London\, UK
+DESCRIPTION:Learn to share non-dual awareness with Richard Lang\, who has w
+ ielded the Headless Way's experiments for over 50 years\, in his own home.
+ \n\nTickets & details: https://dandelion.events/events/6b2903b87b4d3cc0182
+ 4428d?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: h
+ ttps://psyconnect.london/e/sharing-the-headless-way-a-weekend-facilitator-
+ training-with-richard-lan/
+URL:https://dandelion.events/events/6b2903b87b4d3cc01824428d
+END:VEVENT
+END:VCALENDAR

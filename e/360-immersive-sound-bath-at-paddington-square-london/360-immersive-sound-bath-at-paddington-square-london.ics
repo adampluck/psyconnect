@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2bf13dbc0ed7187170d436@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270203T183000Z
+DTEND:20270203T193000Z
+SUMMARY:360° Immersive Sound Bath at Paddington Square\, London
+LOCATION:1 Paddington Square\, London\, UK
+DESCRIPTION:Two players\, bowls\, handpan and gong move sound around you in
+  a 360° hour at Paddington Square\, no technique needed.\n\nTickets & det
+ ails: https://dandelion.events/events/6b2bf13dbc0ed7187170d436?utm_source=
+ psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect
+ .london/e/360-immersive-sound-bath-at-paddington-square-london/
+URL:https://dandelion.events/events/6b2bf13dbc0ed7187170d436
+END:VEVENT
+END:VCALENDAR

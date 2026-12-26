@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149009874@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270115T200000Z
+DTEND:20270115T220000Z
+SUMMARY:Monthly | Film Night (Free Party - A Folk History)
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Watch Sirāt on a hi-fi sound-treated studio with subs\, then s
+ tay to debate its grief and surrender over snacks.\n\nTickets & details: h
+ ttps://momence.com/s/149009874?utm_source=psyconnect.london&utm_medium=ref
+ erral\n\nOn PsyConnect: https://psyconnect.london/e/monthly-film-night-fre
+ e-party-a-folk-history/
+URL:https://momence.com/s/149009874
+END:VEVENT
+END:VCALENDAR

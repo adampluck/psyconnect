@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-147733214@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270219T200000Z
+DTEND:20270219T230000Z
+SUMMARY:Special | Acid Chess Club
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Chess meets ambient DJ sets at Om Being\, where you can play a 
+ round\, meet strangers\, and drift between games.\n\nTickets & details: ht
+ tps://momence.com/s/147733214?utm_source=psyconnect.london&utm_medium=refe
+ rral\n\nOn PsyConnect: https://psyconnect.london/e/special-acid-chess-club
+ /
+URL:https://momence.com/s/147733214
+END:VEVENT
+END:VCALENDAR

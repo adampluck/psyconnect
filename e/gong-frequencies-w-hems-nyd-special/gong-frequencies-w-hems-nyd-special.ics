@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149429894@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270101T193000Z
+DTEND:20270101T210000Z
+SUMMARY:Gong Frequencies w/ Hems NYD special
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Ninety minutes of gong with Hems to dissolve tension and step i
+ nto the new year on sacred\, resonant waves.\n\nTickets & details: https:/
+ /momence.com/s/149429894?utm_source=psyconnect.london&utm_medium=referral\
+ n\nOn PsyConnect: https://psyconnect.london/e/gong-frequencies-w-hems-nyd-
+ special/
+URL:https://momence.com/s/149429894
+END:VEVENT
+END:VCALENDAR

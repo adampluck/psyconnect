@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149353916@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270101T140000Z
+DTEND:20270101T163000Z
+SUMMARY:Şifa Whirling Dance NYD special
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Whirl through Anatolian dervish and minstrel roots with Eser Ka
+ macı\, a trained Turkish dancer.\n\nTickets & details: https://momence.co
+ m/s/149353916?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCo
+ nnect: https://psyconnect.london/e/sifa-whirling-dance-nyd-special/
+URL:https://momence.com/s/149353916
+END:VEVENT
+END:VCALENDAR

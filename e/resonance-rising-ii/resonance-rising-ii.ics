@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-e4d0470d-9cbb-4db2-b4f2-d2040eb0b9c8@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
+SUMMARY:Resonance Rising II
+LOCATION:Phoenix Yoga\, Putney SW15 6TG
+DESCRIPTION:Lie back as crystal and Himalayan singing bowls\, gong and kosh
+ i chimes wash over you after an iRest Yoga Nidra settle in Putney.\n\nTick
+ ets & details: https://soullinkhub.com/event/e4d0470d-9cbb-4db2-b4f2-d2040
+ eb0b9c8?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect:
+  https://psyconnect.london/e/resonance-rising-ii/
+URL:https://soullinkhub.com/event/e4d0470d-9cbb-4db2-b4f2-d2040eb0b9c8
+END:VEVENT
+END:VCALENDAR

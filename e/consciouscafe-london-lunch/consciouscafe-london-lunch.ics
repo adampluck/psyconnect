@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:consciouscafe-9949@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270206T123000Z
+DTEND:20270206T153000Z
+SUMMARY:ConsciousCafe London Lunch
+LOCATION:London\, UK
+DESCRIPTION:Swap deep conversation over a shared restaurant lunch with peop
+ le who 'get it'\, the regulars who keep asking when the next one is.\n\nTi
+ ckets & details: https://consciouscafe.org/event/consciouscafe-london-lunc
+ h-6/?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: ht
+ tps://psyconnect.london/e/consciouscafe-london-lunch/
+URL:https://consciouscafe.org/event/consciouscafe-london-lunch-6/
+END:VEVENT
+END:VCALENDAR

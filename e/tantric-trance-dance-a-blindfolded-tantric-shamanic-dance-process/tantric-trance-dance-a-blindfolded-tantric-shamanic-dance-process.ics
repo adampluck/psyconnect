@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2007720681605@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270130T114500Z
+DTEND:20270130T143000Z
+SUMMARY:Tantric Trance Dance - a blindfolded Tantric-Shamanic Dance Process
+LOCATION:Near Tufnell Park\, Entrance between nr 51 & 53 Croftdown Road (fo
+ llow the signs)\, London\, NW5 1EL
+DESCRIPTION:Dance blindfolded through a Tantric-shamanic process that strip
+ s away sight so your body can lead you somewhere deeper.\n\nTickets & deta
+ ils: https://www.eventbrite.co.uk/e/tantric-trance-dance-a-blindfolded-tan
+ tric-shamanic-dance-process-tickets-2007720681605?utm_source=psyconnect.lo
+ ndon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/tan
+ tric-trance-dance-a-blindfolded-tantric-shamanic-dance-process/
+URL:https://www.eventbrite.co.uk/e/tantric-trance-dance-a-blindfolded-tantr
+ ic-shamanic-dance-process-tickets-2007720681605
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2f87948dac54c7cd27b25e@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270131T093000Z
+DTEND:20270131T110000Z
+SUMMARY:Where We Begin - Grounding Through The Root Chakra (Kundalini)
+LOCATION:The ARC Cafe\, Saint Paul Street\, London N1 7DF\, UK
+DESCRIPTION:Ground yourself through Root Chakra kundalini practice\, with b
+ reath\, mantra and mudra to find safety and stability in your own I AM.\n\
+ nTickets & details: https://dandelion.events/events/6b2f87948dac54c7cd27b2
+ 5e?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: http
+ s://psyconnect.london/e/where-we-begin-grounding-through-the-root-chakra-k
+ undalini/
+URL:https://dandelion.events/events/6b2f87948dac54c7cd27b25e
+END:VEVENT
+END:VCALENDAR

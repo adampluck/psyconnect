@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-LozEZvd1EE5OPEm@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20261231T160000Z
+DTEND:20261231T173000Z
+SUMMARY:Open Futures 2026
+LOCATION:All Saints Church\, Kingston upon Thames\, All Saints Church\, Kin
+ gston upon Thames\, 14-16 Market Pl\, Kingston upon Thames KT1 1JP\, UK
+DESCRIPTION:A New Year's Eve concert where Korean gayageum\, opera arias an
+ d jazz share one stage\, woven around the theme of fragrance.\n\nTickets &
+  details: https://luma.com/qh3p6yd2?utm_source=psyconnect.london&utm_mediu
+ m=referral\n\nOn PsyConnect: https://psyconnect.london/e/open-futures-2026
+ /
+URL:https://luma.com/qh3p6yd2
+END:VEVENT
+END:VCALENDAR

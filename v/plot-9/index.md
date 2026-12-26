@@ -1,0 +1,20 @@
+# What's on at Plot 9, London
+
+Authentic relating, breathwork, somatic practice and more at Plot 9, in east London — everything on PsyConnect that's held there, with times, prices and tickets.
+
+2 coming up — refreshed several times a day.
+
+Page: https://psyconnect.london/v/plot-9/
+
+## Coming up
+
+### Friday 15 January 2027
+
+- [A Space to be heard: Free Monthly Men's Circle in Greenwich](https://psyconnect.london/e/a-space-to-be-heard-free-monthly-men-s-circle-in-greenwich/) — 18:00 – 20:00 · Plot 9 · Free
+
+### Saturday 16 January 2027
+
+- [Free monthly circle: The Space In Between - Men and Women in Circle](https://psyconnect.london/e/free-monthly-circle-the-space-in-between-men-and-women-in-circle/) — 10:30 – 12:30 · Plot 9 · Free · authentic relating
+
+---
+From [PsyConnect](https://psyconnect.london/) — every upcoming listing: https://psyconnect.london/llms-full.txt

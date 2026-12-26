@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:other-5676d74d6cf00f82@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270206T133000Z
+DTEND:20270206T183000Z
+SUMMARY:The Goddess Table
+LOCATION:Private home\, Catford\, London\, Catford\, London
+DESCRIPTION:A ceremonial Ayurvedic-inspired supper in a private Catford hom
+ e\, where the meal itself is the ritual.\n\nTickets & details: https://god
+ desstable.enchantedlifebymaia.com?utm_source=psyconnect.london&utm_medium=
+ referral\n\nOn PsyConnect: https://psyconnect.london/e/the-goddess-table/
+URL:https://goddesstable.enchantedlifebymaia.com
+END:VEVENT
+END:VCALENDAR

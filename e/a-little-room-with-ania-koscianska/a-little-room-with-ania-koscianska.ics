@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-xsHCsGz41LkV90I@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270110T134500Z
+DTEND:20270110T160000Z
+SUMMARY:a little room… with Ania Koscianska
+LOCATION:London\, United Kingdom
+DESCRIPTION:Shiatsu practitioner Ania Kościańska brings two decades of Ze
+ n and Taoist healing to a January room made for renewal.\n\nTickets & deta
+ ils: https://luma.com/mfjh8ir6?utm_source=psyconnect.london&utm_medium=ref
+ erral\n\nOn PsyConnect: https://psyconnect.london/e/a-little-room-with-ani
+ a-koscianska/
+URL:https://luma.com/mfjh8ir6
+END:VEVENT
+END:VCALENDAR

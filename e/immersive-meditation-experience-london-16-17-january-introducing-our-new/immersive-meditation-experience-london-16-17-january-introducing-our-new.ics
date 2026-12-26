@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2be0fbbc0ed71871709eec@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:Immersive Meditation Experience | London\, 16 & 17 January Introduc
+ ing our new programme: The Transcendental Garden
+LOCATION:Porchester Hall\, London W2 5HS
+DESCRIPTION:Sing a mantra with a live kirtan band while large-scale project
+ ions fill Porchester Hall\, then stay for tea and a chat.\n\nTickets & det
+ ails: https://dandelion.events/events/6b2be0fbbc0ed71871709eec?utm_source=
+ psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect
+ .london/e/immersive-meditation-experience-london-16-17-january-introducing
+ -our-new/
+URL:https://dandelion.events/events/6b2be0fbbc0ed71871709eec
+END:VEVENT
+END:VCALENDAR

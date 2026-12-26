@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-148905445@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270102T140000Z
+DTEND:20270102T160000Z
+SUMMARY:Monthly | Sounding Circle w/ Trans Chorus
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Drop your voice into a shared sound with Millo from Trans Choru
+ s\, where every voice and level of experience is welcome.\n\nTickets & det
+ ails: https://momence.com/s/148905445?utm_source=psyconnect.london&utm_med
+ ium=referral\n\nOn PsyConnect: https://psyconnect.london/e/monthly-soundin
+ g-circle-w-trans-chorus/
+URL:https://momence.com/s/148905445
+END:VEVENT
+END:VCALENDAR

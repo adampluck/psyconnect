@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-NTax8B8yeXnjyo9@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270117T190000Z
+DTEND:20270117T220000Z
+SUMMARY:Backgammon Social x KINZ
+LOCATION:KINZ Restaurant\, KINZ Restaurant\, 50 Notting Hill Gate\, London 
+ W11 3JD\, UK
+DESCRIPTION:Higher stakes\, Arak and Lebanese hospitality on KINZ's mezzani
+ ne\, with hosts pairing you up over backgammon.\n\nTickets & details: http
+ s://luma.com/backga-d2pj?utm_source=psyconnect.london&utm_medium=referral\
+ n\nOn PsyConnect: https://psyconnect.london/e/backgammon-social-x-kinz/
+URL:https://luma.com/backga-d2pj
+END:VEVENT
+END:VCALENDAR

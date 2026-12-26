@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-747kkdE3QZI2DNF@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270126T183000Z
+DTEND:20270126T204500Z
+SUMMARY:Offline Reading Party | Vibe · Adam Grant | TOC x Penguin Random H
+ ouse | Kindred\, Hammersmith
+LOCATION:Kindred\, Kindred\, Bradmore House\, Queen Caroline St\, London W6
+  9BW\, UK
+DESCRIPTION:Read in a room full of strangers with the Offline Club\, then t
+ alk through Adam Grant's ideas over drinks at Kindred in Hammersmith.\n\nT
+ ickets & details: https://luma.com/rv5xoii6?utm_source=psyconnect.london&u
+ tm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/offline-r
+ eading-party-vibe-adam-grant-toc-x-penguin-random-house-kindred/
+URL:https://luma.com/rv5xoii6
+END:VEVENT
+END:VCALENDAR

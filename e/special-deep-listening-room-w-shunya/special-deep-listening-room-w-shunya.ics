@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-145692266@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T200000Z
+DTEND:20270116T230000Z
+SUMMARY:Special | Deep Listening Room w/ Shunyä
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Shunyä fuses sitar with modular synths in a curated deep liste
+ ning chamber designed for complete audio immersion.\n\nTickets & details: 
+ https://momence.com/s/145692266?utm_source=psyconnect.london&utm_medium=re
+ ferral\n\nOn PsyConnect: https://psyconnect.london/e/special-deep-listenin
+ g-room-w-shunya/
+URL:https://momence.com/s/145692266
+END:VEVENT
+END:VCALENDAR

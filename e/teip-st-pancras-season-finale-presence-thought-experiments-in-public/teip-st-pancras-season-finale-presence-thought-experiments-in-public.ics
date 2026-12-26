@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-6hHoyJKLXyLc3rc@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270118T190000Z
+DTEND:20270118T210000Z
+SUMMARY:TEiP ST PANCRAS • Season Finale: PRESENCE | Thought Experiments i
+ n Public
+LOCATION:Betjeman Arms\, Betjeman Arms\, Euston Rd.\, London N1C 4QL\, UK
+DESCRIPTION:Three original thought experiments by author Valentyna\, unpack
+ ed together at the Betjeman Arms in St Pancras on the season finale of TEi
+ P.\n\nTickets & details: https://luma.com/37n14huf?utm_source=psyconnect.l
+ ondon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/te
+ ip-st-pancras-season-finale-presence-thought-experiments-in-public/
+URL:https://luma.com/37n14huf
+END:VEVENT
+END:VCALENDAR

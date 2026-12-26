@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-dIMMoxkz8SC1Lyd@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270129T193000Z
+DTEND:20270130T023000Z
+SUMMARY:Pasta Party at @Lina Stores
+LOCATION:Lina Stores Shoreditch - Italian Restaurant & Bar\, Lina Stores Sh
+ oreditch - Italian Restaurant & Bar\, 180 Shoreditch High St\, London E1 6
+ HY\, UK
+DESCRIPTION:One long table of 40 strangers\, a two-glass pasta dinner\, the
+ n straight downstairs to dance at Bar Lina.\n\nTickets & details: https://
+ luma.com/upclxtg6?utm_source=psyconnect.london&utm_medium=referral\n\nOn P
+ syConnect: https://psyconnect.london/e/pasta-party-at-lina-stores/
+URL:https://luma.com/upclxtg6
+END:VEVENT
+END:VCALENDAR

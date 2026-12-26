@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b28f2ff7b4d3cc018240fe0@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270228T150000Z
+DTEND:20270228T173000Z
+SUMMARY:Voice DNA: Individuation - Collaborative Vocal Improv Series with U
+ ran Apak
+LOCATION:51 Barnsbury Street\, London N1 1TP\, UK
+DESCRIPTION:Uran Apak guides you to find the voice only you can bring\, thr
+ ough playful improv and shared sound\, no experience needed.\n\nTickets & 
+ details: https://dandelion.events/events/6b28f2ff7b4d3cc018240fe0?utm_sour
+ ce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconn
+ ect.london/e/voice-dna-individuation-collaborative-vocal-improv-series-wit
+ h-uran-apak/
+URL:https://dandelion.events/events/6b28f2ff7b4d3cc018240fe0
+END:VEVENT
+END:VCALENDAR

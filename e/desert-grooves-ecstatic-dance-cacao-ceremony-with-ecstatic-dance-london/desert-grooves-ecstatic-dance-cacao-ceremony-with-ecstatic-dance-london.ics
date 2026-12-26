@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2007557360106@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T190000Z
+DTEND:20270116T214500Z
+SUMMARY:Desert Grooves: Ecstatic Dance & Cacao Ceremony with Ecstatic Dance
+  London
+LOCATION:Near Tufnell Park\, Entrance between nr 51 & 53 Croftdown Road (fo
+ llow the signs)\, London\, NW5 1EL
+DESCRIPTION:Mystical Indian and Middle Eastern dance grooves flow into a ca
+ cao ceremony on a Saturday in north London.\n\nTickets & details: https://
+ www.eventbrite.co.uk/e/desert-grooves-ecstatic-dance-cacao-ceremony-with-e
+ cstatic-dance-london-tickets-2007557360106?utm_source=psyconnect.london&ut
+ m_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/desert-gro
+ oves-ecstatic-dance-cacao-ceremony-with-ecstatic-dance-london/
+URL:https://www.eventbrite.co.uk/e/desert-grooves-ecstatic-dance-cacao-cere
+ mony-with-ecstatic-dance-london-tickets-2007557360106
+END:VEVENT
+END:VCALENDAR

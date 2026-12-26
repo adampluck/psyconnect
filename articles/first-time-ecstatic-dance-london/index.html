@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe4">
+  <script>/* Light/dark boot + toggle for psyconnect.
+
+   build_site.py inlines this into the <head> of every page — the SPA shell
+   at its THEME-BOOT marker, the static /e/ /t/ pages in page() — so the
+   saved choice is on <html> before the first paint and there is no flash of
+   the wrong theme. It is deliberately tiny and dependency-free for that
+   reason; the rest of the theming is CSS (light-dark() in theme.css).
+
+   No stored choice means "follow the system", which is the default. */
+(function () {
+  var KEY = "psyconnect-theme";
+  var root = document.documentElement;
+  var media = window.matchMedia("(prefers-color-scheme: dark)");
+  // must match --dusk-0's two values in theme.css
+  var LIGHT = "#f6efe4";
+  var DARK = "#191310";
+
+  var saved = null;
+  try {
+    saved = localStorage.getItem(KEY);
+  } catch (e) {
+    /* private mode / storage disabled — system preference still works */
+  }
+  if (saved === "dark" || saved === "light") root.dataset.theme = saved;
+
+  function isDark() {
+    return root.dataset.theme ? root.dataset.theme === "dark" : media.matches;
+  }
+
+  function sync() {
+    var dark = isDark();
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? DARK : LIGHT);
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      btn.setAttribute(
+        "aria-label",
+        dark ? "Switch to light theme" : "Switch to dark theme"
+      );
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+    }
+  }
+
+  function toggle() {
+    var next = isDark() ? "light" : "dark";
+    root.dataset.theme = next;
+    try {
+      localStorage.setItem(KEY, next);
+    } catch (e) {
+      /* the theme still applies for this page view */
+    }
+    sync();
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = document.getElementById("theme-toggle");
+    if (btn) btn.addEventListener("click", toggle);
+    sync();
+  });
+
+  // while no explicit choice is stored we follow the system live
+  media.addEventListener("change", sync);
+
+  // the backdrop pattern loads once the page has (see .bg-ready in theme.css)
+  window.addEventListener("load", function () {
+    root.classList.add("bg-ready");
+  });
+})();
+</script>
+  <title>First time at ecstatic dance? What to expect in London</title>
+  <meta name="description" content="Can&#x27;t dance, worried people will watch, not sure what to wear? Honest answers for your first ecstatic dance in London, with prices and the nights coming up.">
+  <link rel="canonical" href="https://psyconnect.london/articles/first-time-ecstatic-dance-london/">
+  
+  <link rel="alternate" type="text/markdown" href="https://psyconnect.london/articles/first-time-ecstatic-dance-london/index.md">
+  <meta property="og:site_name" content="PsyConnect">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="First time at ecstatic dance? What to expect in London">
+  <meta property="og:description" content="Can&#x27;t dance, worried people will watch, not sure what to wear? Honest answers for your first ecstatic dance in London, with prices and the nights coming up.">
+  <meta property="og:url" content="https://psyconnect.london/articles/first-time-ecstatic-dance-london/">
+  <meta property="og:image" content="https://psyconnect.london/articles/first-time-ecstatic-dance-london.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../../icons/favicon.png">
+  <link rel="stylesheet" href="../../fonts/fonts.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../theme.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "First time at ecstatic dance in London: what to expect", "description": "Can't dance, worried people will watch, not sure what to wear? Honest answers for your first ecstatic dance in London, with prices and the nights coming up.", "image": ["https://psyconnect.london/articles/first-time-ecstatic-dance-london.jpg"], "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://psyconnect.london/articles/first-time-ecstatic-dance-london/", "author": {"@type": "Person", "name": "Adam", "url": "https://psyconnect.london/about/"}, "publisher": {"@type": "Organization", "name": "PsyConnect", "url": "https://psyconnect.london/", "logo": "https://psyconnect.london/logo.png"}}</script>
+  <script data-goatcounter="https://psyconnect.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="static-page">
+  <div class="sky" aria-hidden="true"><div class="blob blob-a"></div><div class="blob blob-b"></div><div class="grain"></div></div>
+  <header class="topbar static-topbar">
+    <div>
+      <p class="site-title"><a class="home" href="https://psyconnect.london/" aria-label="PsyConnect home"><img src="../../logo.png" alt="PsyConnect" class="static-logo"></a></p>
+      <p class="tagline">consciousness, connection, ceremony &amp; psychedelics — in person in london</p>
+    </div>
+    <div class="topbar-actions"><a class="theme-toggle journeys-toggle" href="https://psyconnect.london/journeys/" aria-label="Journeys: plan a day out together" title="journeys" data-goatcounter-click="static/journeys"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8.2 18H14a3.5 3.5 0 0 0 0-7h-4a3.5 3.5 0 0 1 0-7h5.8"/></svg></a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button></div>
+  </header><script>(function(){try{var l=JSON.parse(localStorage.getItem("jr-mine")||"[]"),t=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/London"}).format(new Date()),n=l.filter(function(x){return x&&x.d>=t}).length;if(!n)return;document.querySelectorAll(".journeys-toggle").forEach(function(e){var b=document.createElement("span");b.className="jr-badge";b.textContent=n;e.appendChild(b);e.setAttribute("aria-label","Journeys: "+n+" saved")})}catch(e){}})();</script>
+  <main class="static-main">
+  
+  <nav class="article-nav" aria-label="Events"><a class="article-nav-all" href="https://psyconnect.london/" data-goatcounter-click="static/article-nav-all">All events in London →</a><span class="article-nav-chips"><a class="static-chip" href="https://psyconnect.london/tonight/" data-goatcounter-click="static/article-nav-tonight">tonight</a><a class="static-chip" href="https://psyconnect.london/this-weekend/" data-goatcounter-click="static/article-nav-this-weekend">this weekend</a><a class="static-chip" href="https://psyconnect.london/p/ecstatic-dance/" data-goatcounter-click="static/article-nav-practice">ecstatic dance</a></span></nav>
+  <nav class="static-crumbs" aria-label="breadcrumb">
+    <a href="https://psyconnect.london/">PsyConnect</a>
+    <span aria-hidden="true">/</span>
+    <a href="https://psyconnect.london/articles/">articles</a>
+  </nav>
+  <article class="article">
+    <header class="static-list-head article-head">
+      <p class="static-kicker">First-timer&#x27;s guide</p>
+      <h1 class="static-title">First time at ecstatic dance in London: what to expect</h1>
+      <p class="article-byline">By <a href="https://psyconnect.london/about/">Adam</a> · <time datetime="2026-12-15">Published 15 December 2026</time></p>
+    </header>
+    <figure class="article-cover"><img src="https://psyconnect.london/articles/first-time-ecstatic-dance-london.jpg" alt="The words &#x27;Your first ecstatic dance&#x27; over a hand-drawn swirl of plum and ochre pencil lines" width="1200" height="630"></figure>
+    <div class="static-prose article-body"><p>Most people&#x27;s first ecstatic dance starts with a worry. What if I can&#x27;t dance? What if everyone&#x27;s watching? What do I wear? This is the guide we&#x27;d give a friend who&#x27;s thinking about going.</p><p>For how a session runs from start to finish and how to pick between nights, see the first-timer&#x27;s guide on our <a href="https://psyconnect.london/p/ecstatic-dance/">ecstatic dance page</a>. This one covers the questions people are too shy to ask.</p><h2>&quot;I can&#x27;t dance&quot;</h2><p>You don&#x27;t need to. There are no steps, nobody leads, and nobody is facing anyone else. Plenty of people spend the first half hour walking, stretching or swaying at the edge of the room, and the music starts slowly for exactly that reason. If moving freely in front of strangers feels like a lot, stand near the back, close your eyes and let the music do the work.</p><h2>&quot;Will people watch me?&quot;</h2><p>Almost nobody is looking. The no-talking agreement turns everyone inward, lots of people dance with their eyes closed, and the room is usually dim. Watching other dancers is seen as bad manners on most floors, and the facilitator will often say so at the start.</p><h2>What to wear</h2><ul><li>Whatever you&#x27;d wear to a yoga class or the gym. You will get warm, even in January.</li><li>Layers: a T-shirt under a jumper, so you can strip down as the music builds and wrap up again for the lie-down at the end.</li><li>Bare feet or socks on most floors. Some people wear dance trainers or barefoot shoes; outdoor shoes stay at the door.</li><li>Beyond that, anything goes. Some people dress up in colour or glitter, most wear leggings or joggers, and nobody notices either way.</li></ul><h2>The agreements, and touch</h2><p>Every floor sets out its agreements before the music starts. The usual ones: no talking on the dance floor (step to the side if you need to), no phones or photos, and no alcohol. Most also ask for no drugs.</p><p>Touch is always optional. If someone dances close and you&#x27;d rather be on your own, a small step away is enough. On many floors, hands pressed together at your chest means &quot;no thanks&quot;, and nobody takes it badly. If you&#x27;d like to dance with someone, catch their eye and see whether they come closer, and let anyone who moves away go.</p><h2>Going on your own</h2><p>Most people do, and it&#x27;s one of the easiest things in London to go to alone: you don&#x27;t have to talk to anyone for two hours, and if you want to, there&#x27;s usually a moment for it. An opening circle is a gentle way in; the closing circle or the tea afterwards is when people chat. If you go with a friend, don&#x27;t expect to dance together much. Most people drift apart once the music starts.</p><h2>Sitting out and leaving early</h2><p>You can stop whenever you like: sit at the side, get some water, lie down. If you need to leave before the end, slip out quietly. The first twenty minutes are usually the most self-conscious part, so give it longer than that before you decide.</p><h2>What it costs and how long it lasts</h2><p>From the 137 ecstatic dance nights PsyConnect listed between June and December 2026, not counting 5Rhythms classes:</p><ul><li>The middle ticket was about £15.50, and half cost between £15 and £17.</li><li>A session usually runs two to two and a half hours, longer when it opens with cacao or breathwork.</li><li>Four in five start in the evening, and 44% fall on a Saturday or Sunday.</li></ul><p>If £15 is a stretch, a <a href="https://psyconnect.london/p/5rhythms/">5Rhythms</a> class is the cheapest way into similar dancing, at a median of about £8.</p><h2>Is it spiritual? Is it a rave?</h2><p>Somewhere between the two, depending on the night. Some open with an intention, a cup of cacao or a short ritual; others are closer to a sober club night with a good sound system. Listings usually tell you which: words like ceremony, cacao or journey suggest the first, and &quot;rave&quot; or a named DJ the second. You don&#x27;t need to believe in anything to go.</p><h2>Your first one</h2><p>Pick a smaller midweek night if you can, arrive a little early, and plan to stay until the end. Here&#x27;s what&#x27;s coming up:</p><section class="day-group article-listing"><h3 class="day-heading"><span>Coming up</span></h3><div class="grid"><a class="card instant" href="https://psyconnect.london/e/new-years-eve-celebration-ecstatic-dance-london-sober-conscious-clubbing/"><div class="banner"><img alt="" loading="lazy" src="https://wsrv.nl/?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198904503%252F62792247299%252F1%252Foriginal.20261130-110713%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dea1c62d028becb795caa09dc3aeb3c49&amp;w=600&amp;output=webp&amp;q=75" onerror="this.onerror=null;this.src='https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198904503%2F62792247299%2F1%2Foriginal.20261130-110713?crop=focalpoint&amp;fit=crop&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.5&amp;fp-y=0.5&amp;s=ea1c62d028becb795caa09dc3aeb3c49'"></div><div class="card-body"><p class="time"><span class="dot dot-evening"></span>Thu 31 Dec · 21:30 – 01:30</p><h3>New Years Eve Celebration Ecstatic Dance London - Sober Conscious Clubbing</h3><p class="hook">A sober New Year&#x27;s Eve ecstatic dance with Ecstatic Dance London and URUBU, for dancing into midnight without the drinks.</p><p class="meta">£44.04–£65.71 · Ecstatic Dance London &amp; URUBU Wellbeing Events</p></div></a><a class="card instant" href="https://psyconnect.london/e/ecstatic-rave-saturday-night-wellness-rave-cacao-in-north-london-differe/"><div class="banner"><img alt="" loading="lazy" src="https://wsrv.nl/?url=https%3A%2F%2Fnhjovwymgfsukpdgvajd.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fevent-images%2Fmirror%2F02e5b312cbbc808ec4d5a60b2dcfc88de2141728.jpg&amp;w=600&amp;output=webp&amp;q=75" onerror="this.onerror=null;this.src='https://nhjovwymgfsukpdgvajd.supabase.co/storage/v1/object/public/event-images/mirror/02e5b312cbbc808ec4d5a60b2dcfc88de2141728.jpg'"></div><div class="card-body"><p class="time"><span class="dot dot-evening"></span>Sat 2 Jan · 19:00 – 22:15</p><h3>Ecstatic Rave: Saturday Night Wellness Rave &amp; Cacao in North London (Different Music Genres Each Week)</h3><p class="hook">Ecstatic rave with a cacao ceremony opener, a genre-shifting soundtrack each week, and a rise-and-return flow through sound and rhythm.</p><p class="venue">Near Tufnell Park</p><p class="meta">£16.50–£26.50 · Ecstatic Dance London · north</p></div></a><a class="card instant" href="https://psyconnect.london/e/my-ecstatic-odyssey-euphoric-house-heart-opening-edm-ecstatic-dance/"><div class="banner"><img alt="" loading="lazy" src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194189186%2F62792247299%2F1%2Foriginal.20260923-132648&amp;w=600&amp;h=300&amp;fit=cover&amp;a=focal&amp;fpx=0.5&amp;fpy=0.5&amp;output=webp&amp;q=75" onerror="this.onerror=null;this.src='https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194189186%2F62792247299%2F1%2Foriginal.20260923-132648?crop=focalpoint&amp;fit=crop&amp;h=230&amp;w=460&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.5&amp;fp-y=0.5&amp;s=55e51bb2291634baee841016b504c3dc'"></div><div class="card-body"><p class="time"><span class="dot dot-evening"></span>Sat 2 Jan · 19:00 – 22:15</p><h3>MY Ecstatic Odyssey: Euphoric House &amp; Heart-Opening EDM - Ecstatic Dance</h3><p class="hook">A Saturday ecstatic dance floor of euphoric house and heart-opening EDM, rounded off with a cacao ceremony and fruit social.</p><p class="venue">Near Tufnell Park</p><p class="meta">£16.96–£27.80 · Ecstatic Dance London &amp; URUBU Wellbeing Events · north</p></div></a><a class="card instant" href="https://psyconnect.london/e/cacao-dance-tribe-friday-night-ecstatic-dance-cacao-ceremony-in-north-lo/"><div class="banner"><img alt="" loading="lazy" src="https://wsrv.nl/?url=https%3A%2F%2Fnhjovwymgfsukpdgvajd.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fevent-images%2Fmirror%2F246ee664294c936868fc5b833f4551708e873926.jpg&amp;w=600&amp;output=webp&amp;q=75" onerror="this.onerror=null;this.src='https://nhjovwymgfsukpdgvajd.supabase.co/storage/v1/object/public/event-images/mirror/246ee664294c936868fc5b833f4551708e873926.jpg'"></div><div class="card-body"><p class="time"><span class="dot dot-evening"></span>Fri 8 Jan · 19:00 – 22:15</p><h3>Cacao Dance Tribe - Friday Night Ecstatic Dance &amp; Cacao Ceremony in North London</h3><p class="hook">A sober Friday night of Afro House and live percussion, opened with a raw cacao ceremony before the dancefloor takes over.</p><p class="venue">Near Tufnell Park</p><p class="meta">£16.50–£26.50 · Ecstatic Dance London · north</p></div></a><a class="card instant" href="https://psyconnect.london/e/inner-rainbow-rise-ecstatic-dance/"><div class="banner"><img alt="" loading="lazy" src="https://wsrv.nl/?url=https%3A%2F%2Fnhjovwymgfsukpdgvajd.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fevent-images%2Fmirror%2Fe9be41f8eabdaf1a54d25c2698e997f8b04e29bf.jpg&amp;w=600&amp;output=webp&amp;q=75" onerror="this.onerror=null;this.src='https://nhjovwymgfsukpdgvajd.supabase.co/storage/v1/object/public/event-images/mirror/e9be41f8eabdaf1a54d25c2698e997f8b04e29bf.jpg'"></div><div class="card-body"><p class="time"><span class="dot dot-afternoon"></span>Sat 9 Jan · 13:00 – 15:30</p><h3>Inner Rainbow Rise Ecstatic Dance</h3><p class="hook">A daytime ecstatic dance in North London led by space holder Nadia Glebovetsa, with DJ Inner Light and optional ceremonial cacao.</p><p class="venue">North London</p><p class="meta">£8.88–£33.33 · Inner_Rainbow_Rise · west</p></div></a><a class="card instant" href="https://psyconnect.london/e/ecstatic-disco-ecstatic-dance-wellness-rave-cacao-ceremony/"><div class="banner"><img alt="" loading="lazy" src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199320905%2F62792247299%2F1%2Foriginal.20231219-105018&amp;w=600&amp;cx=0&amp;cy=0&amp;cw=2160&amp;ch=1080&amp;precrop&amp;output=webp&amp;q=75" onerror="this.onerror=null;this.src='https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199320905%2F62792247299%2F1%2Foriginal.20231219-105018?h=230&amp;w=460&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C0%2C2160%2C1080&amp;s=ce4420bff7ce7b342617530b1b506d90'"></div><div class="card-body"><p class="time"><span class="dot dot-evening"></span>Sat 9 Jan · 19:00 – 22:00</p><h3>Ecstatic Disco: Ecstatic Dance / Wellness Rave &amp; Cacao Ceremony</h3><p class="hook">Dance barefoot and alcohol-free to live music at a Saturday wellness rave, with cacao ceremony to close the night.</p><p class="venue">Near Tufnell Park</p><p class="meta">£16.96–£27.80 · Ecstatic Dance London &amp; URUBU Wellbeing Events · north</p></div></a></div><p class="article-more"><a href="https://psyconnect.london/p/ecstatic-dance/">Every ecstatic dance in London →</a></p></section></div>
+  </article>
+  <section class="article-explore"><h2>Find something on</h2><p class="static-chips"><a class="static-chip" href="https://psyconnect.london/p/ecstatic-dance/" data-goatcounter-click="static/article-foot-practice">ecstatic dance</a><a class="static-chip" href="https://psyconnect.london/p/sound-bath/" data-goatcounter-click="static/article-foot-practice">sound bath</a><a class="static-chip" href="https://psyconnect.london/p/cacao-ceremony/" data-goatcounter-click="static/article-foot-practice">cacao</a><a class="static-chip" href="https://psyconnect.london/p/breathwork/" data-goatcounter-click="static/article-foot-practice">breathwork</a><a class="static-chip" href="https://psyconnect.london/p/somatics/" data-goatcounter-click="static/article-foot-practice">somatic</a><a class="static-chip" href="https://psyconnect.london/p/qigong/" data-goatcounter-click="static/article-foot-practice">qigong</a><a class="static-chip" href="https://psyconnect.london/p/tantra/" data-goatcounter-click="static/article-foot-practice">tantra</a><a class="static-chip" href="https://psyconnect.london/p/family-constellations/" data-goatcounter-click="static/article-foot-practice">family constellations</a><a class="static-chip" href="https://psyconnect.london/p/authentic-relating/" data-goatcounter-click="static/article-foot-practice">relating</a><a class="static-chip" href="https://psyconnect.london/p/contact-improvisation/" data-goatcounter-click="static/article-foot-practice">contact improv</a><a class="static-chip" href="https://psyconnect.london/p/kirtan/" data-goatcounter-click="static/article-foot-practice">kirtan</a><a class="static-chip" href="https://psyconnect.london/p/shamanic/" data-goatcounter-click="static/article-foot-practice">shamanic</a><a class="static-chip" href="https://psyconnect.london/p/sufi-whirling/" data-goatcounter-click="static/article-foot-practice">whirling</a></p><a class="article-nav-all" href="https://psyconnect.london/" data-goatcounter-click="static/article-foot-all">All events in London →</a></section>
+  <section class="article-others"><h2>More articles</h2><ul><li><a href="https://psyconnect.london/articles/meet-people-london-without-alcohol/">Dry January in London: ways to meet people without a drink</a></li><li><a href="https://psyconnect.london/articles/free-and-cheap-events-london/">Free and cheap conscious events in London: under £10</a></li><li><a href="https://psyconnect.london/articles/sound-bath-breathwork-5rhythms/">Sound bath, breathwork or 5Rhythms: which is for you?</a></li></ul></section>
+  <p class="static-back"><a href="https://psyconnect.london/articles/">← all articles</a></p>
+  </main>
+  <footer class="static-footer">
+    <nav class="seo-nav" aria-label="topics"><a href="https://psyconnect.london/t/psychedelics/">psychedelics</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/consciousness/">consciousness</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/connection/">connection &amp; intimacy</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/healing/">healing &amp; wellbeing</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/t/spirituality/">spirituality &amp; ritual</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/ecstatic-dance/">ecstatic dance</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/5rhythms/">5Rhythms</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/sound-bath/">sound bath</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/cacao-ceremony/">cacao ceremony</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/breathwork/">breathwork</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/somatics/">somatic practice</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/qigong/">qigong</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/tantra/">tantra</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/family-constellations/">family constellations</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/authentic-relating/">authentic relating</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/contact-improvisation/">contact improvisation</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/bohm-dialogue/">Bohm dialogue</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/kirtan/">kirtan &amp; chanting</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/shamanic/">shamanic journeys</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/p/sufi-whirling/">Sufi whirling</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/o/">hosts</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/v/">venues</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/tonight/">tonight</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/this-weekend/">this weekend</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/journeys/">journeys</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/articles/">articles</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/new-year/">New Year</a><span class="seo-sep" aria-hidden="true">·</span><a href="https://psyconnect.london/valentines/">Valentine&#x27;s</a></nav>
+    <p class="static-footer-home"><a href="https://psyconnect.london/">PsyConnect</a> — consciousness, connection, ceremony &amp; psychedelics — in person in london · <a href="https://psyconnect.london/about/">about</a> · <a href="https://psyconnect.london/privacy/">privacy</a></p>
+    <p class="static-footer-home credit">Made by your friendly <a href="https://www.digitalhandyman.london" rel="noopener">digital handyman</a></p>
+  </footer>
+  </body>
+</html>

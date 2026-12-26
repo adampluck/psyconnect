@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006805752026@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270123T190000Z
+DTEND:20270123T220000Z
+SUMMARY:Tantric Slow Dating for Women (London)
+LOCATION:Skylight Centre\, 49 Corsica Street\, London\, N5 1JT
+DESCRIPTION:A slow-paced tantra-inspired evening for women to meet one anot
+ her with presence and playful sensuality\, hosted by Alvoré.\n\nTickets &
+  details: https://www.eventbrite.co.uk/e/tantric-slow-dating-for-women-lon
+ don-tickets-2006805752026?utm_source=psyconnect.london&utm_medium=referral
+ \n\nOn PsyConnect: https://psyconnect.london/e/tantric-slow-dating-for-wom
+ en-london/
+URL:https://www.eventbrite.co.uk/e/tantric-slow-dating-for-women-london-tic
+ kets-2006805752026
+END:VEVENT
+END:VCALENDAR

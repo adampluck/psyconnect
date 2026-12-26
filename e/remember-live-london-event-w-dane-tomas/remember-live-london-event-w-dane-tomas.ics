@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:other-0809ac2c350b6472@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T100000Z
+DTEND:20270116T170000Z
+SUMMARY:REMEMBER (Live London Event w/ Dane Tomas)
+LOCATION:House of Transformation\, Unit 4\, 222 Kingsland Rd\, Whitmore Est
+ ate\, London E2 8AX\, UK\, E2 8AX
+DESCRIPTION:A full day of ritual with Dane Tomas to awaken your higher purp
+ ose and turn it into real-world impact.\n\nTickets & details: https://even
+ ts.humanitix.com/remember-london?utm_source=psyconnect.london&utm_medium=r
+ eferral\n\nOn PsyConnect: https://psyconnect.london/e/remember-live-london
+ -event-w-dane-tomas/
+URL:https://events.humanitix.com/remember-london
+END:VEVENT
+END:VCALENDAR

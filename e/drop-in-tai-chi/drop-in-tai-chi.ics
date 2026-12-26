@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-36932a05-f734-4304-866a-bb23582380b4-2027-01-23@psyconnect
+ .london
+DTSTAMP:20261226T114841Z
+DTSTART:20270123T100000Z
+DTEND:20270123T110000Z
+SUMMARY:Drop-In Tai Chi
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Learn the Cheng Man Ching 37 Posture Tai Chi form and Qigong br
+ eathing in a drop-in class that leaves you calmer and clearer.\n\nTickets 
+ & details: https://www.tickettailor.com/events/thestudysociety/1773801?utm
+ _source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://ps
+ yconnect.london/e/drop-in-tai-chi/
+URL:https://www.tickettailor.com/events/thestudysociety/1773801
+END:VEVENT
+END:VCALENDAR

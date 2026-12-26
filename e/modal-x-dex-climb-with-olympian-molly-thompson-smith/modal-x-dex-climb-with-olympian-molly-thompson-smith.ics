@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-BLWdwDyizH9YWvn@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270126T183000Z
+DTEND:20270126T203000Z
+SUMMARY:Modal x Dex: Climb with Olympian Molly Thompson-Smith
+LOCATION:London\, United Kingdom
+DESCRIPTION:Climb with Team GB Olympian Molly Thompson-Smith\, with shoes a
+ nd equipment covered and instructors on hand all evening.\n\nTickets & det
+ ails: https://luma.com/modal-dex?utm_source=psyconnect.london&utm_medium=r
+ eferral\n\nOn PsyConnect: https://psyconnect.london/e/modal-x-dex-climb-wi
+ th-olympian-molly-thompson-smith/
+URL:https://luma.com/modal-dex
+END:VEVENT
+END:VCALENDAR

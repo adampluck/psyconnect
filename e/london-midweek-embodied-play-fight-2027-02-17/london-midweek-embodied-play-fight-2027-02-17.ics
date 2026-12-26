@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-56c405b3-27cb-4240-9ead-fcf4af252db2@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270217T183000Z
+DTEND:20270217T213000Z
+SUMMARY:London Midweek Embodied Play-Fight
+LOCATION:Queens Road Peckham\, London
+DESCRIPTION:Learn to wrestle and play with strangers through consent\, body
+  awareness and non-verbal connection\, then test it in short circle rounds
+ .\n\nTickets & details: https://soullinkhub.com/event/56c405b3-27cb-4240-9
+ ead-fcf4af252db2?utm_source=psyconnect.london&utm_medium=referral\n\nOn Ps
+ yConnect: https://psyconnect.london/e/london-midweek-embodied-play-fight-2
+ 027-02-17/
+URL:https://soullinkhub.com/event/56c405b3-27cb-4240-9ead-fcf4af252db2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b246227cef23e13e4ff352e@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270115T143000Z
+DTEND:20270115T170000Z
+SUMMARY:This Deep\, Between Us
+LOCATION:Chisenhale Dance Space\, 64-84 Chisenhale Road\, London E3 5QZ\, U
+ K
+DESCRIPTION:Drawing and moving with rope to sit close to grief\, dying and 
+ aliveness\, guided by Worldwork and Boal-inspired drawing scores.\n\nTicke
+ ts & details: https://dandelion.events/events/6b246227cef23e13e4ff352e?utm
+ _source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://ps
+ yconnect.london/e/this-deep-between-us/
+URL:https://dandelion.events/events/6b246227cef23e13e4ff352e
+END:VEVENT
+END:VCALENDAR

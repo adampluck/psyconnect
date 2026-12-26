@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-m35s190b-2027-01-18@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270118T200000Z
+DTEND:20270118T220000Z
+SUMMARY:The Movements
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Sacred dances and prayers carried from Gurdjieff's circles\, ta
+ ught unchanged since the 1930s\, as moving meditation at Colet House.\n\nT
+ ickets & details: https://www.studysociety.org/whats-on/?utm_source=psycon
+ nect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.londo
+ n/e/the-movements-2027-01-18/
+URL:https://www.studysociety.org/whats-on/
+END:VEVENT
+END:VCALENDAR

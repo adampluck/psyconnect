@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:other-176feafde2d7088e@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270116T191500Z
+DTEND:20270116T230000Z
+SUMMARY:Cocoon Ecstatic Dance 2nd Birthday!
+LOCATION:Ealing Green Church\, Ealing Green\, London\, W5 5QT\, London
+DESCRIPTION:Cocoon turns two with a heart-opening cacao ceremony\, then an 
+ ecstatic dance and a social to close the night.\n\nTickets & details: http
+ s://shorturl.at/sDGHM?utm_source=psyconnect.london&utm_medium=referral\n\n
+ On PsyConnect: https://psyconnect.london/e/cocoon-ecstatic-dance-2nd-birth
+ day/
+URL:https://shorturl.at/sDGHM
+END:VEVENT
+END:VCALENDAR

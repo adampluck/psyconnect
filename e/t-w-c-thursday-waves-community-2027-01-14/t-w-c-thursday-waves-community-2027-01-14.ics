@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-afc79464-68a1-4d33-9c49-5bbe9b2f9072@psyconnect.london
+DTSTAMP:20261226T114841Z
+DTSTART:20270114T200000Z
+DTEND:20270114T220000Z
+SUMMARY:T.W.C (Thursday Waves Community)
+LOCATION:St Luke's Holloway Hillmarton Rd\, London N7 9JE
+DESCRIPTION:A weekly 5Rhythms wave in a candlelit-feel church hall in Hollo
+ way\, moving through Flowing\, Staccato\, Chaos\, Lyrical and Stillness si
+ nce 201\n\nTickets & details: https://soullinkhub.com/event/afc79464-68a1-
+ 4d33-9c49-5bbe9b2f9072?utm_source=psyconnect.london&utm_medium=referral\n\
+ nOn PsyConnect: https://psyconnect.london/e/t-w-c-thursday-waves-community
+ -2027-01-14/
+URL:https://soullinkhub.com/event/afc79464-68a1-4d33-9c49-5bbe9b2f9072
+END:VEVENT
+END:VCALENDAR
