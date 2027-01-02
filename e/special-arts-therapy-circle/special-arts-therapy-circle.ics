@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149703623@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Special | Arts Therapy Circle
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Kinoko guides a gentle circle where movement and mindful art-ma
+ king give words to feelings that are hard to say aloud.\n\nTickets & detai
+ ls: https://momence.com/s/149703623?utm_source=psyconnect.london&utm_mediu
+ m=referral\n\nOn PsyConnect: https://psyconnect.london/e/special-arts-ther
+ apy-circle/
+URL:https://momence.com/s/149703623
+END:VEVENT
+END:VCALENDAR

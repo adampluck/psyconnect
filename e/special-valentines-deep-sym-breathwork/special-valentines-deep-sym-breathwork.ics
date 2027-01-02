@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149716394@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270213T170000Z
+DTEND:20270213T183000Z
+SUMMARY:Special | Valentines Deep Sym + Breathwork
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Watch your own breath turn into shifting light with Deep Sym fo
+ under Kira Zhigalina\, then let a live DJ set carry the room.\n\nTickets &
+  details: https://momence.com/s/149716394?utm_source=psyconnect.london&utm
+ _medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/special-val
+ entines-deep-sym-breathwork/
+URL:https://momence.com/s/149716394
+END:VEVENT
+END:VCALENDAR

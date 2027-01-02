@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-wUMBtuiPw9Fsatx@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270114T183000Z
+DTEND:20270114T213000Z
+SUMMARY:Padel & Protein with The Gym Kitchen
+LOCATION:Padel Box Bermondsey\, Padel Box Bermondsey\, British Wharf\, Ilde
+ rton Rd\, Rollins St\, London SE15 1EP\, UK
+DESCRIPTION:A padel tournament for all levels at Padel Box Bermondsey\, wit
+ h a quiz\, free food from The Gym Kitchen and easy networking on court.\n\
+ nTickets & details: https://luma.com/8jqvogci?utm_source=psyconnect.london
+ &utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/padel-p
+ rotein-with-the-gym-kitchen/
+URL:https://luma.com/8jqvogci
+END:VEVENT
+END:VCALENDAR

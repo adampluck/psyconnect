@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-a7701080-f0c6-49b4-9427-6110cf66b059-2027-02-03@psyconnect
+ .london
+DTSTAMP:20270102T122003Z
+DTSTART:20270203T190000Z
+DTEND:20270203T210000Z
+SUMMARY:5Rhythms with Flow
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Hand your prayers to the body in a 5Rhythms dance with Flow Vul
+ k\, open to first-timers and old hands.\n\nTickets & details: https://www.
+ tickettailor.com/events/thestudysociety/1506384/select-date?entry_link=%2F
+ all-tickets%2Fthestudysociety%2F%3F%26entry_link%3D%252Fall-tickets%252Fth
+ estudysociety%252F%253F&utm_source=psyconnect.london&utm_medium=referral#t
+ op\n\nOn PsyConnect: https://psyconnect.london/e/5rhythms-with-flow-2027-0
+ 2-03/
+URL:https://www.tickettailor.com/events/thestudysociety/1506384/select-date
+ ?entry_link=%2Fall-tickets%2Fthestudysociety%2F%3F%26entry_link%3D%252Fall
+ -tickets%252Fthestudysociety%252F%253F#top
+END:VEVENT
+END:VCALENDAR

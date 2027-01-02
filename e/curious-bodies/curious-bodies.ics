@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149702404@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270123T140000Z
+DTEND:20270123T160000Z
+SUMMARY:Curious Bodies
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Saffron Inch leads a playful movement workshop on how our bodie
+ s speak beyond words\, drawing on body psychotherapy and bioenergetics.\n\
+ nTickets & details: https://momence.com/s/149702404?utm_source=psyconnect.
+ london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/c
+ urious-bodies/
+URL:https://momence.com/s/149702404
+END:VEVENT
+END:VCALENDAR

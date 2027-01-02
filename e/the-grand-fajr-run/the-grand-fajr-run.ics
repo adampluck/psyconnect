@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-nro5EBOlWGZjygH@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270103T064500Z
+DTEND:20270103T094500Z
+SUMMARY:The Grand Fajr Run
+LOCATION:London Central Mosque & Islamic Cultural Centre (Regents Park Mosq
+ ue)\, London Central Mosque & Islamic Cultural Centre (Regents Park Mosque
+ )\, 146 Park Rd\, London NW8 7RG\, UK
+DESCRIPTION:Pray Fajr together at Regent's Park Mosque\, then run side by s
+ ide across London in solidarity against anti-Muslim hate.\n\nTickets & det
+ ails: https://luma.com/1or9vs47?utm_source=psyconnect.london&utm_medium=re
+ ferral\n\nOn PsyConnect: https://psyconnect.london/e/the-grand-fajr-run/
+URL:https://luma.com/1or9vs47
+END:VEVENT
+END:VCALENDAR

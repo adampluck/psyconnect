@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meetup-event_317989127-meetup.com@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270131T110000Z
+DTEND:20270131T143000Z
+SUMMARY:Hampstead Heath Spiritual Gathering & Walk
+LOCATION:Hampstead Heath Railway Station\, 4 South End Road\, London
+DESCRIPTION:A long winter walk across Hampstead Heath to Kenwood House and 
+ Parliament Hill\, talking spirit and creativity with strangers who become 
+ frie\n\nTickets & details: https://www.meetup.com/spiritualcreatives/event
+ s/317989127/?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCon
+ nect: https://psyconnect.london/e/hampstead-heath-spiritual-gathering-walk
+ /
+URL:https://www.meetup.com/spiritualcreatives/events/317989127/
+END:VEVENT
+END:VCALENDAR

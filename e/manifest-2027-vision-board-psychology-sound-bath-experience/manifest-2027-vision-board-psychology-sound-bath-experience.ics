@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2008039386861@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270108T183000Z
+DTEND:20270108T210000Z
+SUMMARY:MANIFEST 2027: Vision Board\, Psychology & Sound Bath Experience
+LOCATION:Millers Way Project\, Miller's Way\, London\, W6 7NH
+DESCRIPTION:A vision board session followed by a sound bath\, pairing goal-
+ setting with deep listening for a 2027 reset.\n\nTickets & details: https:
+ //www.eventbrite.co.uk/e/manifest-2027-vision-board-psychology-sound-bath-
+ experience-tickets-2008039386861?utm_source=psyconnect.london&utm_medium=r
+ eferral\n\nOn PsyConnect: https://psyconnect.london/e/manifest-2027-vision
+ -board-psychology-sound-bath-experience/
+URL:https://www.eventbrite.co.uk/e/manifest-2027-vision-board-psychology-so
+ und-bath-experience-tickets-2008039386861
+END:VEVENT
+END:VCALENDAR

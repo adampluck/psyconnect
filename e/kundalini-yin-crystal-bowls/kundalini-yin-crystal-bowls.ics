@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149701191@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270116T140000Z
+DTEND:20270116T160000Z
+SUMMARY:Kundalini Yin + Crystal Bowls
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Ana Zoob guides a Kundalini kriya\, Yin stretch and crystal bow
+ l sound bath\, closing on a live DJ set.\n\nTickets & details: https://mom
+ ence.com/s/149701191?utm_source=psyconnect.london&utm_medium=referral\n\nO
+ n PsyConnect: https://psyconnect.london/e/kundalini-yin-crystal-bowls/
+URL:https://momence.com/s/149701191
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-391c40e8-8b1e-4fd5-bef2-cf616c18b5eb-2027-02-02@psyconnect
+ .london
+DTSTAMP:20270102T122003Z
+DTSTART:20270202T190000Z
+DTEND:20270202T200000Z
+SUMMARY:Vedic Chanting with Sulekh Ruparell
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Sulekh Ruparell leads a monthly Vedic chanting circle in Sanskr
+ it\, using precise sound vibrations to lift the mind and turn you inward.\
+ n\nTickets & details: https://buytickets.at/thestudysociety/2443295?utm_so
+ urce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyco
+ nnect.london/e/vedic-chanting-with-sulekh-ruparell-2027-02-02/
+URL:https://buytickets.at/thestudysociety/2443295
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-48e2cdc3-3c56-4f71-abe2-978f928d59f1@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270131T113000Z
+DTEND:20270131T133000Z
+SUMMARY:Sunday Mornings 5Rhythms Body Prayer
+LOCATION:Entrance Opp No's 12 - 14 Croftdown Road London\, NW5 1EH
+DESCRIPTION:A Sunday morning 5Rhythms dance where there are no steps to lea
+ rn\, only the moves your body finds in the moment.\n\nTickets & details: h
+ ttps://soullinkhub.com/event/48e2cdc3-3c56-4f71-abe2-978f928d59f1?utm_sour
+ ce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconn
+ ect.london/e/sunday-mornings-5rhythms-body-prayer-2027-01-31/
+URL:https://soullinkhub.com/event/48e2cdc3-3c56-4f71-abe2-978f928d59f1
+END:VEVENT
+END:VCALENDAR

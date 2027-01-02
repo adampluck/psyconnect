@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149703615@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Somatic Bellydance
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Ground\, set intentions and turn a bellydance routine into pers
+ onal talismans\, with Luna Jamjoom leading a dance circle as prayer.\n\nTi
+ ckets & details: https://momence.com/s/149703615?utm_source=psyconnect.lon
+ don&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/soma
+ tic-bellydance/
+URL:https://momence.com/s/149703615
+END:VEVENT
+END:VCALENDAR

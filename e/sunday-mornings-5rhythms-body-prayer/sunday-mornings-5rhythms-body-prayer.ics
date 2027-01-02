@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-53102455-2bce-42b9-a8b2-3dd2e8b8fc29@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270103T113000Z
+DTEND:20270103T133000Z
+SUMMARY:Sunday Mornings 5Rhythms Body Prayer
+LOCATION:Entrance Opp No's 12 - 14 Croftdown Road London\, NW5 1EH
+DESCRIPTION:Ruth Hirst's Sunday 5Rhythms Body Prayer lets you drop out of y
+ our head and dance your own choreography\, no steps required.\n\nTickets &
+  details: https://soullinkhub.com/event/53102455-2bce-42b9-a8b2-3dd2e8b8fc
+ 29?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: http
+ s://psyconnect.london/e/sunday-mornings-5rhythms-body-prayer/
+URL:https://soullinkhub.com/event/53102455-2bce-42b9-a8b2-3dd2e8b8fc29
+END:VEVENT
+END:VCALENDAR

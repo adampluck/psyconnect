@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b2947847b4d3cc01825044d@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270116T150000Z
+DTEND:20270116T180000Z
+SUMMARY:Indigenous Knowing and the Nature of Healing. An Afternoon with Ona
+ ya Science & IPAT
+LOCATION:Home House Studio\, Private Members' Club\, 44 Great Cumberland Pl
+ ace\, London\, and online
+DESCRIPTION:Hear Jem Stone of IPAT and curanderismo students explore how In
+ digenous healing can inform psychedelic science\, then sing icaros live.\n
+ \nTickets & details: https://dandelion.events/events/6b2947847b4d3cc018250
+ 44d?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: htt
+ ps://psyconnect.london/e/indigenous-knowing-and-the-nature-of-healing-an-a
+ fternoon-with-onaya-sci/
+URL:https://dandelion.events/events/6b2947847b4d3cc01825044d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-3dc7bd4f-a077-4ca6-8d0c-8c1f10bc1316@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270108T190000Z
+DTEND:20270108T213000Z
+SUMMARY:Somatic Movement with Felix Oram
+LOCATION:Old School Rooms\, 2a Powerscroft Rd\, Lower Clapton\, London E5 0
+ PU\, UK
+DESCRIPTION:Slow down on 30 square metres of rubber mats as Felix Oram guid
+ es a spoken meditation into floor work\, rolling and unchoreographed movem
+ ent.\n\nTickets & details: https://soullinkhub.com/event/3dc7bd4f-a077-4ca
+ 6-8d0c-8c1f10bc1316?utm_source=psyconnect.london&utm_medium=referral\n\nOn
+  PsyConnect: https://psyconnect.london/e/somatic-movement-with-felix-oram/
+URL:https://soullinkhub.com/event/3dc7bd4f-a077-4ca6-8d0c-8c1f10bc1316
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b311832b13812d3a87b5e8b@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270220T130000Z
+DTEND:20270220T200000Z
+SUMMARY:Temple of JOYn: Heart
+LOCATION:Here + Now N16\, Stoke Newington Church Street\, London\, UK
+DESCRIPTION:A playful\, group-held temple for melting twenty years of heart
+  armour\, where deep relational work stays light and alive.\n\nTickets & d
+ etails: https://dandelion.events/events/6b311832b13812d3a87b5e8b?utm_sourc
+ e=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconne
+ ct.london/e/temple-of-joyn-heart/
+URL:https://dandelion.events/events/6b311832b13812d3a87b5e8b
+END:VEVENT
+END:VCALENDAR

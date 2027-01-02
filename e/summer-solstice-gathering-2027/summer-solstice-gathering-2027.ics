@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-a416375f-2bac-4ee4-9707-0a9b3c83e334@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270618T160000Z
+DTEND:20270620T150000Z
+SUMMARY:Summer Solstice Gathering 2027
+LOCATION:MANA AND WAK\, Buckettsland Farm\, Buckettsland Ln\, Borehamwood W
+ D6 5PN\, UK
+DESCRIPTION:Conscious dance\, contact improv and a sun ritual by a live fir
+ e on a Borehamwood farm\, capped at 30 people.\n\nTickets & details: https
+ ://soullinkhub.com/event/a416375f-2bac-4ee4-9707-0a9b3c83e334?utm_source=p
+ syconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.
+ london/e/summer-solstice-gathering-2027/
+URL:https://soullinkhub.com/event/a416375f-2bac-4ee4-9707-0a9b3c83e334
+END:VEVENT
+END:VCALENDAR

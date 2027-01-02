@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b376bdfe7ebeb69d36fc492@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270110T153000Z
+DTEND:20270110T173000Z
+SUMMARY:Reset Your Nervous System with TRE
+LOCATION:The Arc Centre\, London\, 98 St Paul Street\, N1 7DF
+DESCRIPTION:Let your body release stored tension through gentle tremors in 
+ a paced TRE workshop near Angel\, no experience needed.\n\nTickets & detai
+ ls: https://dandelion.events/events/6b376bdfe7ebeb69d36fc492?utm_source=ps
+ yconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.l
+ ondon/e/reset-your-nervous-system-with-tre/
+URL:https://dandelion.events/events/6b376bdfe7ebeb69d36fc492
+END:VEVENT
+END:VCALENDAR

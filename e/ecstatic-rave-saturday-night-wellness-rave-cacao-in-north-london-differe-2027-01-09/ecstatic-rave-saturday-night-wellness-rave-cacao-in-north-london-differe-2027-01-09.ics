@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b3860686a64a8cbb58039ab@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270109T190000Z
+DTEND:20270109T221500Z
+SUMMARY:Ecstatic Rave: Saturday Night Wellness Rave & Cacao in North London
+  (Different Music Genres Each Week)
+LOCATION:Near Tufnell Park\, Tufnell Park\, London
+DESCRIPTION:A Saturday night ecstatic rave in North London\, with cacao to 
+ open\, genre-shifting sound journeys\, and live percussion to lift the dan
+ cefloo\n\nTickets & details: https://dandelion.events/events/6b3860686a64a
+ 8cbb58039ab?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConn
+ ect: https://psyconnect.london/e/ecstatic-rave-saturday-night-wellness-rav
+ e-cacao-in-north-london-differe-2027-01-09/
+URL:https://dandelion.events/events/6b3860686a64a8cbb58039ab
+END:VEVENT
+END:VCALENDAR

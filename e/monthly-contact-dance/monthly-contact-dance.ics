@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149727978@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270115T200000Z
+DTEND:20270115T220000Z
+SUMMARY:Monthly | Contact Dance
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Slow\, no-hands contact dance with Juan Sanchez Plaza\, set to 
+ Om Being's immersive mixes\, no partner or experience needed.\n\nTickets &
+  details: https://momence.com/s/149727978?utm_source=psyconnect.london&utm
+ _medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/monthly-con
+ tact-dance/
+URL:https://momence.com/s/149727978
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:studysociety-e49f5a90-2b2a-4f97-8d3f-bed4975af600-2027-02-04@psyconnect
+ .london
+DTSTAMP:20270102T122003Z
+DTSTART:20270204T183000Z
+DTEND:20270204T193000Z
+SUMMARY:Free Your Body with Qigong
+LOCATION:Colet House\, 151 Talgarth Rd\, London W14 9DA
+DESCRIPTION:Eight Thursday evenings learning the JIN MAI GONG Qigong system
+  with Natalia Miralles Huete to loosen tension and get energy flowing.\n\n
+ Tickets & details: https://www.tickettailor.com/events/thestudysociety/258
+ 4430?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: ht
+ tps://psyconnect.london/e/free-your-body-with-qigong-2027-02-04/
+URL:https://www.tickettailor.com/events/thestudysociety/2584430
+END:VEVENT
+END:VCALENDAR

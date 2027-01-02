@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-SBWupa3N9NzbGxq@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270123T100000Z
+DTEND:20270123T170000Z
+SUMMARY:Polesden Lacey Circular
+LOCATION:Denbies Wine Estate\, Denbies Wine Estate\, Bradley Ln\, Dorking R
+ H5 6AA\, UK
+DESCRIPTION:A full day rambling the Polesden Lacey Circular from Denbies Vi
+ neyard\, easy-to-moderate terrain\, with a social over drinks afterwards.\
+ n\nTickets & details: https://luma.com/i3j548wh?utm_source=psyconnect.lond
+ on&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/poles
+ den-lacey-circular/
+URL:https://luma.com/i3j548wh
+END:VEVENT
+END:VCALENDAR

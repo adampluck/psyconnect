@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2006832737741@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270314T150000Z
+DTEND:20270314T180000Z
+SUMMARY:Tantra Masterclass: Sex Magic Level 1
+LOCATION:TBD\, Street\, London\, TBD
+DESCRIPTION:A London School of Tantra masterclass on turning sexual energy 
+ into focused intention\, a first step into sex magic practice.\n\nTickets 
+ & details: https://www.eventbrite.co.uk/e/tantra-masterclass-sex-magic-lev
+ el-1-tickets-2006832737741?utm_source=psyconnect.london&utm_medium=referra
+ l\n\nOn PsyConnect: https://psyconnect.london/e/tantra-masterclass-sex-mag
+ ic-level-1/
+URL:https://www.eventbrite.co.uk/e/tantra-masterclass-sex-magic-level-1-tic
+ kets-2006832737741
+END:VEVENT
+END:VCALENDAR

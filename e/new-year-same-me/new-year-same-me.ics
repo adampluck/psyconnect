@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luma-evt-QfOorJ0aQGh2sSD@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270128T183000Z
+DTEND:20270128T213000Z
+SUMMARY:New Year\, Same Me
+LOCATION:The Common Press Shoreditch\, The Common Press Shoreditch\, 118 Be
+ thnal Grn Rd\, London E2 6DG\, UK
+DESCRIPTION:A candid evening at The Common Press in Shoreditch for anyone t
+ ired of resolutions and ready to stop optimising themselves.\n\nTickets & 
+ details: https://luma.com/psdaq5ar?utm_source=psyconnect.london&utm_medium
+ =referral\n\nOn PsyConnect: https://psyconnect.london/e/new-year-same-me/
+URL:https://luma.com/psdaq5ar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-860d5bc9-10bb-498f-ad27-f548584b4b15@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270510T173000Z
+DTEND:20270510T203000Z
+SUMMARY:Embodied Play-Fight
+LOCATION:Queens Road Peckham\, London
+DESCRIPTION:Learn to play-fight with consent and care\, using your own body
+ 's energy to wrestle\, flow and reconnect with others in a circle.\n\nTick
+ ets & details: https://soullinkhub.com/event/860d5bc9-10bb-498f-ad27-f5485
+ 84b4b15?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect:
+  https://psyconnect.london/e/embodied-play-fight/
+URL:https://soullinkhub.com/event/860d5bc9-10bb-498f-ad27-f548584b4b15
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b33ca29a34959bad3de3e6e@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270125T183000Z
+DTEND:20270125T210000Z
+SUMMARY:Motion London: The New Cycle
+LOCATION:Goldsmiths Great Hall\, Richard Hoggart Building\, Lewisham Way\, 
+ London\, UK
+DESCRIPTION:Dance the full 5Rhythms map on a sprung wooden floor in Goldsmi
+ ths' Great Hall\, no talking\, no phones\, just movement.\n\nTickets & det
+ ails: https://dandelion.events/events/6b33ca29a34959bad3de3e6e?utm_source=
+ psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect
+ .london/e/motion-london-the-new-cycle/
+URL:https://dandelion.events/events/6b33ca29a34959bad3de3e6e
+END:VEVENT
+END:VCALENDAR

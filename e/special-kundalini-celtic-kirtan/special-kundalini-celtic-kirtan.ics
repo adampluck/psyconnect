@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momence-149703625@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270213T140000Z
+DTEND:20270213T160000Z
+SUMMARY:Special | Kundalini + Celtic Kirtan
+LOCATION:Om Being\, Shop 2\, Hackney Downs Studios\, E8 2BT
+DESCRIPTION:Ana Zoob leads Kundalini kriya and breathwork over a live vocal
+  soundscape\, then closes with call and response mantra chanting.\n\nTicke
+ ts & details: https://momence.com/s/149703625?utm_source=psyconnect.london
+ &utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/special
+ -kundalini-celtic-kirtan/
+URL:https://momence.com/s/149703625
+END:VEVENT
+END:VCALENDAR

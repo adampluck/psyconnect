@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:numinity-2007340137387@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270214T130000Z
+DTEND:20270214T160000Z
+SUMMARY:Play Together: A Valentine’s Games Social For Singles Over 30
+LOCATION:Never For Ever\, 79 Highgate Road\, London\, NW5 1TL
+DESCRIPTION:Team games\, laughs and a secret box for your number\, hosted b
+ y Numinity for spiritual singles over 30 who've done the work.\n\nTickets 
+ & details: https://www.eventbrite.co.uk/e/play-together-a-valentines-games
+ -social-for-singles-over-30-tickets-2007340008000?utm_source=psyconnect.lo
+ ndon&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/pla
+ y-together-a-valentine-s-games-social-for-singles-over-30/
+URL:https://www.eventbrite.co.uk/e/play-together-a-valentines-games-social-
+ for-singles-over-30-tickets-2007340008000
+END:VEVENT
+END:VCALENDAR

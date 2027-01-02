@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b3270ab97ac0ddd315aa679@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:New Year Reset | Gentle Yoga\, Breathwork & Sound Bath
+LOCATION:Unite in Fitness\, 9 Oakwood Parade\, Queen Anne’s Place\, Bush 
+ Hill Park\, Enfield EN1 2PX\, UK
+DESCRIPTION:Lie down in Bush Hill Park while The Soul Alchemy's sound bath 
+ moves around you after gentle yoga and guided breathwork.\n\nTickets & det
+ ails: https://dandelion.events/events/6b3270ab97ac0ddd315aa679?utm_source=
+ psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect
+ .london/e/new-year-reset-gentle-yoga-breathwork-sound-bath/
+URL:https://dandelion.events/events/6b3270ab97ac0ddd315aa679
+END:VEVENT
+END:VCALENDAR

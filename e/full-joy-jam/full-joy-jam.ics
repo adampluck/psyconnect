@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eventbrite-2008201488712@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270117T150000Z
+DTEND:20270117T190000Z
+SUMMARY:Full Joy Jam
+LOCATION:Akasa\, Prince Edward Rd\, London\, E9 5LX
+DESCRIPTION:A heart-led\, no-experience-needed jam where anyone can sing\, 
+ play\, and join the harmony at Akasa.\n\nTickets & details: https://www.ev
+ entbrite.co.uk/e/full-joy-jam-tickets-2008201488712?utm_source=psyconnect.
+ london&utm_medium=referral\n\nOn PsyConnect: https://psyconnect.london/e/f
+ ull-joy-jam/
+URL:https://www.eventbrite.co.uk/e/full-joy-jam-tickets-2008201488712
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-b4ba6a77-96b2-45c1-a167-28808198c5ee@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270126T190000Z
+DTEND:20270126T213000Z
+SUMMARY:HUMAN BE:IN
+LOCATION:OMUK\, Unit 1\, 22 Pakenham St\, London WC1X 0LB\, UK
+DESCRIPTION:Slow down on a Tuesday night at OMUK with meditation\, a witnes
+ sing circle and somatic movement set to ambient and deep house.\n\nTickets
+  & details: https://soullinkhub.com/event/b4ba6a77-96b2-45c1-a167-28808198
+ c5ee?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: ht
+ tps://psyconnect.london/e/human-be-in-2027-01-26/
+URL:https://soullinkhub.com/event/b4ba6a77-96b2-45c1-a167-28808198c5ee
+END:VEVENT
+END:VCALENDAR

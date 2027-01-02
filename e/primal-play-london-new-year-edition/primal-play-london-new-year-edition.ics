@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-1eb42333-151f-4b6d-a4e5-2222e8303f42@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270207T140000Z
+DTEND:20270207T180000Z
+SUMMARY:Primal Play London - New Year Edition
+LOCATION:Here + Now Centre (formerly Soma H0me) Studio 2\, 231 Stoke Newing
+ ton Church St
+DESCRIPTION:Seven minutes on a mat\, eyes meeting\, breath matching: Primal
+  Play turns a stranger's gaze into an embodied\, wordless conversation.\n\
+ nTickets & details: https://soullinkhub.com/event/1eb42333-151f-4b6d-a4e5-
+ 2222e8303f42?utm_source=psyconnect.london&utm_medium=referral\n\nOn PsyCon
+ nect: https://psyconnect.london/e/primal-play-london-new-year-edition/
+URL:https://soullinkhub.com/event/1eb42333-151f-4b6d-a4e5-2222e8303f42
+END:VEVENT
+END:VCALENDAR

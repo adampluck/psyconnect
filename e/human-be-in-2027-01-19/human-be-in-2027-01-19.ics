@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soullinkhub-844e27a5-f6e2-4985-a9b5-db0ecf1b0c04@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270119T190000Z
+DTEND:20270119T213000Z
+SUMMARY:HUMAN BE:IN
+LOCATION:OMUK\, Unit 1\, 22 Pakenham St\, London WC1X 0LB\, UK
+DESCRIPTION:A weekly Tuesday evening of somatic movement\, sharing circles 
+ and ambient-to-deep-house music\, built to help you be witnessed and feel 
+ prese\n\nTickets & details: https://soullinkhub.com/event/844e27a5-f6e2-49
+ 85-a9b5-db0ecf1b0c04?utm_source=psyconnect.london&utm_medium=referral\n\nO
+ n PsyConnect: https://psyconnect.london/e/human-be-in-2027-01-19/
+URL:https://soullinkhub.com/event/844e27a5-f6e2-4985-a9b5-db0ecf1b0c04
+END:VEVENT
+END:VCALENDAR

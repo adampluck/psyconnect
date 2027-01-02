@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:numinity-2007349976817@psyconnect.london
+DTSTAMP:20270102T122003Z
+DTSTART:20270130T113000Z
+DTEND:20270130T143000Z
+SUMMARY:Ecstatic Dance London: A Sober Day Rave
+LOCATION:Never For Ever\, 79 Highgate Road\, London\, NW5 1TL
+DESCRIPTION:An afternoon of freestyle movement and connection at Never For 
+ Ever\, hosted by Numinity\, where the music does the leading.\n\nTickets &
+  details: https://www.eventbrite.co.uk/e/ecstatic-dance-london-a-sober-day
+ -rave-tickets-2007340346011?utm_source=psyconnect.london&utm_medium=referr
+ al\n\nOn PsyConnect: https://psyconnect.london/e/ecstatic-dance-london-a-s
+ ober-day-rave/
+URL:https://www.eventbrite.co.uk/e/ecstatic-dance-london-a-sober-day-rave-t
+ ickets-2007340346011
+END:VEVENT
+END:VCALENDAR

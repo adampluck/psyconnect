@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PsyConnect//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dandelion-6b357dd73a98f9654dfae49b@psyconnect.london
+DTSTAMP:20270102T122002Z
+DTSTART:20270110T183000Z
+DTEND:20270110T193000Z
+SUMMARY:Reiki and Sound Bath
+LOCATION:Chantry Studios\, Chantry Lane\, Bromley\, UK
+DESCRIPTION:Lie back while a sound bath washes over you and Reiki energy wo
+ rks through stored tension\, a full reset for body and mind.\n\nTickets & 
+ details: https://dandelion.events/events/6b357dd73a98f9654dfae49b?utm_sour
+ ce=psyconnect.london&utm_medium=referral\n\nOn PsyConnect: https://psyconn
+ ect.london/e/reiki-and-sound-bath/
+URL:https://dandelion.events/events/6b357dd73a98f9654dfae49b
+END:VEVENT
+END:VCALENDAR
